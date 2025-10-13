@@ -3,6 +3,10 @@ from neo4j import GraphDatabase
 import snowflake.connector
 
 class ConnectionManager:
+    """
+    Manages database connections for Neo4j and Snowflake.
+    Provides static methods for connection initialization and management.
+    """
     @staticmethod
     def get_neo4j_driver():
         """
