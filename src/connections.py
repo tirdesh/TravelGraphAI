@@ -7,6 +7,7 @@ class ConnectionManager:
     def get_neo4j_driver():
         """
         Initializes the Neo4j driver (not cached to avoid session issues).
+        Creates a new driver instance for each call to prevent connection pooling issues.
         """
         try:
             uri = st.secrets["neo4j"]["uri"]

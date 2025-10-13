@@ -1,6 +1,7 @@
 """
 Neo4j utility functions for the Travel Recommend application.
 Wrapper around existing src.connections module.
+Provides high-level functions for querying the knowledge graph.
 """
 import streamlit as st
 from src.connections import ConnectionManager

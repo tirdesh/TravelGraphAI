@@ -11,6 +11,7 @@ from langchain_core.callbacks.manager import CallbackManagerForLLMRun
 class SnowflakeCortexLLM(LLM):
     """
     Custom LangChain LLM wrapper for Snowflake Cortex.
+    Provides integration with Snowflake's LLM capabilities.
     """
     model: str = "llama3-70b"
 
