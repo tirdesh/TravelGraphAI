@@ -12,7 +12,7 @@ class SnowflakeCortexLLM(LLM):
     """
     Custom LangChain LLM wrapper for Snowflake Cortex.
     """
-    model: str = "llama3-70b"
+    model: str = "llama3-70b"  # Default model for Snowflake Cortex
 
     @property
     def _llm_type(self) -> str:
