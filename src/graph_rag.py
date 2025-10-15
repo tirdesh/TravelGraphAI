@@ -94,6 +94,7 @@ def hybrid_search_rag(user_query: str, conversation_history: list = None) -> str
         
         # SPECIAL CASE: Detect follow-up questions that reference previous context
         # These can be answered using conversation history without needing KG data
+        # Improves response quality for contextual queries
         if conversation_history and len(conversation_history) > 0:
             query_lower = user_query.lower()
             follow_up_indicators = [

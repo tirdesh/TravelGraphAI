@@ -59,6 +59,7 @@ def hash_password(password: str) -> str:
     Returns:
         str: Hashed password
     """
+    # Use 12 rounds for bcrypt hashing (balance between security and performance)
     salt = bcrypt.gensalt(rounds=12)
     hashed = bcrypt.hashpw(password.encode('utf-8'), salt)
     return hashed.decode('utf-8')
