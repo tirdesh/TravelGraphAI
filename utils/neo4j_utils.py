@@ -7,7 +7,16 @@ from src.connections import ConnectionManager
 
 
 def execute_cypher(query, params=None):
-    """Execute a Cypher query and return results as list of dicts."""
+    """
+    Execute a Cypher query and return results as list of dicts.
+    
+    Args:
+        query: Cypher query string
+        params: Optional dictionary of query parameters
+        
+    Returns:
+        List of dictionaries representing query results
+    """
     driver = ConnectionManager.get_neo4j_driver()
     if not driver:
         raise Exception("Neo4j driver not available")
