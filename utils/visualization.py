@@ -20,7 +20,7 @@ def create_attraction_map(attractions, center_lat, center_lon, title="Attraction
     Returns:
         Plotly figure object
     """
-    # Filter attractions with valid coordinates
+    # Filter attractions with valid coordinates (required for map plotting)
     valid_attractions = [
         a for a in attractions 
         if a.get('latitude') is not None and a.get('longitude') is not None
