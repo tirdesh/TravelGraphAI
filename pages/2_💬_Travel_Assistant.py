@@ -12,7 +12,7 @@ from utils.settings_manager import apply_settings
 # Require authentication to access this page
 require_authentication()
 
-# Apply global settings
+# Apply global user settings (theme, font size, etc.)
 apply_settings()
 
 # Page config

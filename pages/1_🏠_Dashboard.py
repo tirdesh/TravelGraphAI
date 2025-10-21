@@ -27,9 +27,9 @@ user_id = user.get('user_id') if user else None
 user_interests = user.get('preferences', {}).get('interests', '').split(',') if user else []
 
 # Function to get user statistics from Snowflake
-@st.cache_data(ttl=60)
+@st.cache_data(ttl=60)  # Cache for 60 seconds to reduce database queries
 def get_user_stats(user_id):
-    """Fetch user statistics from Snowflake"""
+    """Fetch user statistics from Snowflake including trip and city counts"""
     if not user_id:
         return {'trips': 0, 'cities': 0}
     
