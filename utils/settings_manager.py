@@ -8,10 +8,10 @@ import uuid
 
 # Default settings
 DEFAULT_SETTINGS = {
-    'theme': 'light',
-    'font_size': 'default',
-    'high_contrast': False,
-    'reduce_motion': False
+    'theme': 'light',  # Options: 'light', 'dark'
+    'font_size': 'default',  # Options: 'small', 'default', 'large'
+    'high_contrast': False,  # Accessibility option
+    'reduce_motion': False  # Accessibility option
 }
 
 
