@@ -17,7 +17,7 @@ require_authentication()
 # Apply global settings
 apply_settings()
 
-# Try to import neo4j-viz
+# Try to import neo4j-viz for graph visualization
 NEO4J_VIZ_AVAILABLE = False
 try:
     from neo4j_viz import VisualizationGraph, Layout, Node, Relationship
@@ -25,7 +25,8 @@ try:
     from neo4j import Result
     NEO4J_VIZ_AVAILABLE = True
 except ImportError as e:
-    pass  # Will show error message later
+    # Visualization library not available, will show error message later
+    pass
 
 # Page config
 st.set_page_config(

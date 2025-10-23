@@ -26,7 +26,7 @@ except ImportError:
 st.set_page_config(page_title="Cypher Query Builder", layout="wide", initial_sidebar_state="collapsed")
 
 # -----------------------------------------------------------
-#  NEO4J DRIVER
+#  NEO4J DRIVER INITIALIZATION
 # -----------------------------------------------------------
 driver = None
 error_msg = None
