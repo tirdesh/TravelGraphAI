@@ -45,7 +45,12 @@ class SnowflakeCortexLLM(LLM):
             cur.close()
 
 def get_neo4j_graph():
-    """Get Neo4j graph connection using cached driver."""
+    """
+    Get Neo4j graph connection using cached driver.
+    
+    Returns:
+        Neo4jGraph instance for querying the knowledge graph
+    """
     from src.connections import ConnectionManager
     
     try:
