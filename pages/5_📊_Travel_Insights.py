@@ -41,7 +41,7 @@ st.markdown("""
 st.title("📊 Travel Insights & Analytics")
 st.markdown("Discover trends, popular destinations, and hidden gems")
 
-# Get Neo4j driver
+# Get Neo4j driver for querying the knowledge graph
 driver = ConnectionManager.get_neo4j_driver()
 
 if not driver:
