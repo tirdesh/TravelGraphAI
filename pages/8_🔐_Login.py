@@ -68,7 +68,7 @@ st.markdown("---")
 # Main content - two column layout
 left_col, right_col = st.columns([1.3, 1], gap="large")
 
-# LEFT COLUMN - Information
+# LEFT COLUMN - Product information and features
 with left_col:
     st.markdown("""
     <div style='background: #f3f4f6; padding: 60px 40px; border-radius: 12px; min-height: 700px;'>

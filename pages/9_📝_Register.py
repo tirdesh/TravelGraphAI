@@ -63,7 +63,7 @@ st.markdown("""
 
     .reg-hint {
         font-size: 12px;
-        color: #9CA3AF;
+        color: #9CA3AF;  /* Muted gray for hint text */
         margin-top: 4px;
     }
 

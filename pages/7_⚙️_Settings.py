@@ -20,7 +20,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Get current user
+# Get current authenticated user information
 user = get_current_user()
 user_id = user.get('user_id') if user else None
 user_name = user.get('full_name', 'User') if user else 'User'
