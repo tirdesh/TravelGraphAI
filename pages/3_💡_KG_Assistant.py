@@ -25,7 +25,8 @@ try:
     from neo4j import Result
     NEO4J_VIZ_AVAILABLE = True
 except ImportError as e:
-    pass  # Will show error message later
+    # neo4j-viz not available, will show error message later
+    pass
 
 # Page config
 st.set_page_config(
