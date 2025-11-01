@@ -102,7 +102,7 @@ def generate_response(prompt, context="", model="gemma2:9b"):
     
     return "Could not generate response from any LLM."
 
-# Query cache for instant repeated queries
+# Query cache for instant repeated queries (in-memory cache)
 _query_cache = {}
 
 def generate_cypher_query(natural_language_query):

@@ -153,7 +153,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# Welcome message
+# Welcome message with feature highlights
 st.markdown("""
 <div class="info-box">
     <h4>Welcome to Travel Recommender System</h4>
