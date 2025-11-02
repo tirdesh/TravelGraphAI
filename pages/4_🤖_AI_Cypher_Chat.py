@@ -21,6 +21,7 @@ try:
     from neo4j import Result
     NEO4J_VIZ_AVAILABLE = True
 except ImportError:
+    # neo4j-viz library not installed, visualization will be disabled
     pass
 
 st.set_page_config(page_title="Cypher Query Builder", layout="wide", initial_sidebar_state="collapsed")
