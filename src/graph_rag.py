@@ -103,7 +103,7 @@ def hybrid_search_rag(user_query: str, conversation_history: list = None) -> str
                 'distance', 'travel time', 'journey time', 'driving time'
             ]
             
-            # Check if this looks like a follow-up question
+            # Check if this looks like a follow-up question using indicator keywords
             is_follow_up = any(indicator in query_lower for indicator in follow_up_indicators)
             
             if is_follow_up:

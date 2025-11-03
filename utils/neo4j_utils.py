@@ -132,7 +132,10 @@ def get_cities(limit=100):
 
 
 def get_attraction_types(limit=50):
-    """Get list of attraction types from the knowledge graph."""
+    """
+    Get list of attraction types from the knowledge graph.
+    Returns distinct attraction types excluding the base 'Attraction' label.
+    """
     driver = ConnectionManager.get_neo4j_driver()
     if not driver:
         return []
