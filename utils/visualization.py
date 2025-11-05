@@ -27,7 +27,7 @@ def create_attraction_map(attractions, center_lat, center_lon, title="Attraction
     ]
     
     if not valid_attractions:
-        # Return empty map
+        # Return empty map when no valid attractions are provided
         fig = go.Figure(go.Scattermapbox())
         fig.update_layout(
             mapbox_style="open-street-map",
