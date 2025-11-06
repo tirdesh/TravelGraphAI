@@ -95,7 +95,7 @@ def get_theme_css(theme='light'):
     
     if theme == 'dark':
         return """
-        /* Dark Theme - Enhanced Visibility */
+        /* Dark Theme - Enhanced Visibility with proper contrast ratios */
         :root {
             --bg-primary: #1a1d23;
             --bg-secondary: #23262d;

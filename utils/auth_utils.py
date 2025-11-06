@@ -185,7 +185,7 @@ def register_user(email: str, password: str, full_name: str, country: str = None
         
         cursor = conn.cursor()
         
-        # Check if email already exists
+        # Check if email already exists to prevent duplicates
         check_query = "SELECT email FROM USERS WHERE email = %s"
         cursor.execute(check_query, (email,))
         if cursor.fetchone():
