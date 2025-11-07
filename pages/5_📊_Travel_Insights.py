@@ -21,7 +21,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# Custom CSS for minimal modern UI
+# Custom CSS for minimal modern UI styling
 st.markdown("""
 <style>
     .main .block-container {
