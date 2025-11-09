@@ -155,6 +155,7 @@ def generate_cypher_query(natural_language_query):
             break
     
     # Check if this is a proximity query (contains "near" or "nearby")
+    # Proximity queries require spatial calculations in Cypher
     is_proximity_query = 'near' in query_lower or 'nearby' in query_lower
     
     # Generate template query if we have POI type AND it's NOT a proximity query

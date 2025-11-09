@@ -100,7 +100,7 @@ def create_bar_chart(data, x_col, y_col, title="Bar Chart", color=None):
         color: Column name for color grouping (optional)
     
     Returns:
-        Plotly figure object
+        Plotly figure object for interactive bar chart
     """
     fig = px.bar(
         data,

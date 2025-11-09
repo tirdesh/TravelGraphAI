@@ -35,6 +35,7 @@ class ConnectionManager:
                 account = account.split(".snowflakecomputing.com")[0]
 
             # Priority 1: Key-pair authentication (recommended for service accounts)
+            # Most secure method for production environments
             if "private_key_path" in st.secrets["snowflake"]:
                 from cryptography.hazmat.backends import default_backend
                 from cryptography.hazmat.primitives import serialization
