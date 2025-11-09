@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """
 Day Trip Planner - Interactive Map-Based Itinerary Builder
-Leverages Knowledge Graph for smart recommendations
+
+This module provides an interactive interface for planning day trips
+using the Knowledge Graph for intelligent attraction recommendations.
 """
 import streamlit as st
 import sys
