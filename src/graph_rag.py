@@ -503,7 +503,7 @@ Provide a clear, well-organized answer. If this is a trip planning question, str
 def query_graph_rag(user_query: str, conversation_history: list = None):
     """
     Main entry point for RAG queries.
-    Uses hybrid approach: vector search + graph traversal.
+    Uses hybrid approach: vector search + graph traversal for optimal results.
     Supports conversation context for follow-up questions.
     
     Args:

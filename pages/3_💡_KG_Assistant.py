@@ -61,7 +61,7 @@ st.markdown("""
     
     .kg-title {
         font-size: 32px;
-        font-weight: 700;
+        font-weight: 700;  /* Bold title for knowledge graph page */
         color: #1F2937;
         margin-bottom: 8px;
     }

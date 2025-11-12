@@ -55,7 +55,7 @@ st.markdown("""
         background: transparent;
         padding: 1.5rem 0;
         margin-bottom: 1.5rem;
-        border-bottom: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);  /* Visual separator between sections */
     }
     
     .setting-section:last-child {

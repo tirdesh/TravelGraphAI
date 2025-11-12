@@ -50,7 +50,7 @@ if 'query_history' not in st.session_state:
     st.session_state.query_history = []
 
 if 'active_tab' not in st.session_state:
-    st.session_state.active_tab = "Nodes"
+    st.session_state.active_tab = "Nodes"  # Default tab for graph visualization
 
 def append_to_query(text):
     current = st.session_state.cypher_builder_query

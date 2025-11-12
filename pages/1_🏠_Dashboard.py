@@ -69,7 +69,7 @@ def get_user_stats(user_id):
         st.error(f"Error fetching stats: {str(e)}")
         return {'trips': 0, 'cities': 0}
 
-# Get user stats
+# Get user statistics for display
 user_stats = get_user_stats(user_id)
 
 # Custom CSS

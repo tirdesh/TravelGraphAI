@@ -70,7 +70,7 @@ st.markdown("""
     .reg-button {
         display: inline-block;
         padding: 10px 22px;
-        background: #2563EB;
+        background: #2563EB;  /* Primary blue color */
         color: white;
         border-radius: 10px;
         font-size: 15px;

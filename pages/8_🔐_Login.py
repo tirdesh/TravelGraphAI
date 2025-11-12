@@ -73,7 +73,7 @@ with left_col:
     st.markdown("""
     <div style='background: #f3f4f6; padding: 60px 40px; border-radius: 12px; min-height: 700px;'>
         <span style='background: #dbeafe; color: #1e40af; padding: 6px 14px; border-radius: 6px; font-size: 13px; font-weight: 500;'>
-            AI-powered trip planning
+            AI-powered trip planning  <!-- Feature badge -->
         </span>
         <h1 style='font-size: 42px; font-weight: 700; color: #111827; margin-top: 24px; margin-bottom: 24px; line-height: 1.2;'>
             Travel Recommendation Assistant

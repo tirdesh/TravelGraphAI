@@ -59,7 +59,7 @@ def get_cities():
         MATCH (c:City)
         OPTIONAL MATCH (poi:Entity)-[:LOCATED_IN]->(c)
         WITH c, count(poi) as poi_count
-        WHERE c.latitude IS NOT NULL AND c.longitude IS NOT NULL
+        WHERE c.latitude IS NOT NULL AND c.longitude IS NOT NULL  /* Only cities with coordinates */
         RETURN c.name as name, 
                c.state as state,
                c.latitude as lat,
