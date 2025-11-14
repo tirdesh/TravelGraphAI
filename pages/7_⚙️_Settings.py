@@ -9,7 +9,7 @@ from utils.settings_manager import init_settings, save_user_setting, apply_setti
 # Require authentication
 require_authentication()
 
-# Initialize and apply settings
+# Initialize and apply user settings
 apply_settings()
 
 # Page config
