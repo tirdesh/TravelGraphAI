@@ -95,6 +95,10 @@ class ConnectionManager:
             return None
 
 def test_connections():
+    """
+    Test connections to Neo4j and Snowflake databases.
+    Displays connection status and basic query results.
+    """
     neo4j_driver = ConnectionManager.get_neo4j_driver()
     if neo4j_driver:
         st.success("✅ Neo4j Connected Successfully!")
