@@ -83,7 +83,8 @@ def generate_response(prompt, context="", model="gemma2:9b"):
             response = llm.invoke(full_prompt)
             return response.content if hasattr(response, 'content') else str(response)
         except Exception:
-            pass # Fallback to Ollama
+            # Fallback to Ollama if OpenAI fails
+            pass
 
     # 2. Fallback to Ollama
     try:

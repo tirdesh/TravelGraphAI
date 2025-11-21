@@ -167,7 +167,7 @@ st.markdown("""
 
 # System Status Section
 st.markdown("### 🔌 System Status Check")
-st.markdown("Verify that all required services are connected before proceeding.")
+st.markdown("Verify that all required services (Neo4j and Snowflake) are connected before proceeding.")
 
 # Connection check button
 col1, col2, col3 = st.columns([1, 2, 1])

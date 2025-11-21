@@ -75,7 +75,12 @@ def get_schema_info():
 
 
 def get_total_stats():
-    """Get total statistics from the knowledge graph."""
+    """
+    Get total statistics from the knowledge graph.
+    
+    Returns:
+        dict: Statistics including total nodes, attractions, cities, and relationships
+    """
     driver = ConnectionManager.get_neo4j_driver()
     if not driver:
         return {
