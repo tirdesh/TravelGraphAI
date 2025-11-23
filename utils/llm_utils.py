@@ -129,7 +129,7 @@ def generate_cypher_query(natural_language_query):
                 result = session.run("MATCH (c:City) RETURN c.name as name ORDER BY c.name")
                 available_cities = [record['name'].lower() for record in result if record['name']]
     except Exception:
-        # Fallback to common cities if Neo4j query fails
+        # Fallback to common Massachusetts cities if Neo4j query fails
         available_cities = ['boston', 'cambridge', 'worcester', 'plymouth', 'salem']
     
     # POI types from schema
