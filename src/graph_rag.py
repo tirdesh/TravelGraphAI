@@ -511,7 +511,8 @@ def query_graph_rag(user_query: str, conversation_history: list = None):
     Supports conversation context for follow-up questions.
     
     Args:
-        user_query: The current user question
+        user_query: The current user question (required)
+        conversation_history: Optional list of previous messages for context
         conversation_history: List of previous messages for context
     """
     return hybrid_search_rag(user_query, conversation_history)

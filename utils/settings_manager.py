@@ -54,7 +54,17 @@ def load_user_settings(user_id):
 
 
 def save_user_setting(user_id, key, value):
-    """Save a single setting to Snowflake"""
+    """
+    Save a single user setting to Snowflake USER_PREFERENCES table.
+    
+    Args:
+        user_id: Unique user identifier
+        key: Setting key (e.g., 'theme', 'font_size')
+        value: Setting value (will be converted to string if boolean)
+        
+    Returns:
+        bool: True if saved successfully, False otherwise
+    """
     try:
         conn = ConnectionManager.get_snowflake_connection()
         if not conn:
