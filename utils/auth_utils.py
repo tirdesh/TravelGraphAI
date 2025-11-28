@@ -198,7 +198,7 @@ def register_user(email: str, password: str, full_name: str, country: str = None
         # Hash password
         password_hash = hash_password(password)
         
-        # Insert user
+        # Insert new user into database
         insert_query = """
         INSERT INTO USERS (user_id, email, password_hash, full_name, country, is_active)
         VALUES (%s, %s, %s, %s, %s, TRUE)
@@ -232,7 +232,7 @@ def logout():
     st.session_state.authenticated = False
     st.session_state.user = None
     
-    # Clear any other user-specific data
+    # Clear user-specific session data
     if 'messages' in st.session_state:
         st.session_state.messages = []
     if 'chat_history' in st.session_state:
