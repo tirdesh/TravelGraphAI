@@ -59,7 +59,7 @@ def create_attraction_map(attractions, center_lat, center_lon, title="Attraction
             text += f"Hours: {a['opening_hours']}<br>"
         hover_texts.append(text)
     
-    # Create the map
+    # Create interactive map with Plotly
     fig = go.Figure(go.Scattermapbox(
         lat=lats,
         lon=lons,

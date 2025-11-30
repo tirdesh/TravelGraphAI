@@ -98,7 +98,15 @@ def save_user_setting(user_id, key, value):
 
 
 def get_theme_css(theme='light'):
-    """Return CSS for light or dark theme with minimal, muted colors"""
+    """
+    Return CSS for light or dark theme with minimal, muted colors.
+    
+    Args:
+        theme: 'light' or 'dark' theme option
+        
+    Returns:
+        str: CSS string for the selected theme
+    """
     
     if theme == 'dark':
         return """
