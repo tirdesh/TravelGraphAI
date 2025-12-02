@@ -58,7 +58,7 @@ def get_user_stats(user_id):
         trips_result = cursor.fetchone()
         trips_count = trips_result[0] if trips_result else 0
         
-        # Get unique cities count
+        # Get unique cities visited count
         cursor.execute("""
             SELECT COUNT(DISTINCT city) as city_count
             FROM USER_TRIPS

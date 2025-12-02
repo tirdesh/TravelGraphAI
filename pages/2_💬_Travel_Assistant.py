@@ -73,7 +73,7 @@ st.markdown("""
         color: #6B7280;
     }
     
-    /* Message bubbles */
+    /* Chat message bubble styling */
     .stChatMessage {
         background: transparent !important;
         padding: 12px 0 !important;
