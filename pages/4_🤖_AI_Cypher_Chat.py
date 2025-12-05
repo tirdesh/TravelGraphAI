@@ -38,7 +38,7 @@ try:
 except Exception as e:
     error_msg = str(e)
 
-# Initialize Session State
+# Initialize session state for Cypher builder
 if 'cypher_builder_query' not in st.session_state:
     st.session_state.cypher_builder_query = """// Find attractions in Bedford
 MATCH (a:Attraction)-[:LOCATED_IN]->(c:City {name: 'Bedford'})

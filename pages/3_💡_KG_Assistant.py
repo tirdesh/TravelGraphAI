@@ -54,7 +54,7 @@ st.markdown("""
         margin: 0 auto;
     }
     
-    /* Header section */
+    /* Knowledge Graph header section */
     .kg-header {
         margin-bottom: 2rem;
     }
