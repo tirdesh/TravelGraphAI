@@ -48,10 +48,10 @@ if 'attraction_filters' not in st.session_state:
         'has_hours': False
     }
 
-# Helper functions
+# Helper functions for data retrieval
 @st.cache_data(ttl=300)
 def get_cities():
-    """Get all cities from knowledge graph"""
+    """Get all cities from knowledge graph with POI counts"""
     try:
         driver = ConnectionManager.get_neo4j_driver()
         if not driver:
