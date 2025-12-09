@@ -65,7 +65,7 @@ st.markdown(hide_st_style, unsafe_allow_html=True)
 st.markdown("# Travel Graph")
 st.markdown("---")
 
-# Main content - two column layout
+# Main content - two column layout (info and login form)
 left_col, right_col = st.columns([1.3, 1], gap="large")
 
 # LEFT COLUMN - Information

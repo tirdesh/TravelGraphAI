@@ -48,7 +48,7 @@ st.markdown("""
     .settings-subtitle {
         font-size: 1rem;
         color: var(--text-secondary);
-        opacity: 0.8;
+        opacity: 0.8;  /* Slightly transparent for visual hierarchy */
     }
     
     .setting-section {
