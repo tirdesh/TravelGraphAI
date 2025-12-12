@@ -59,7 +59,7 @@ st.markdown("""
     }
 
     .reg-section {
-        margin-bottom: 24px;
+        margin-bottom: 24px;  /* Spacing between form sections */
     }
 
     .reg-hint {

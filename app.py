@@ -202,7 +202,7 @@ with col2:
             else:
                 st.session_state.connection_status['snowflake'] = False
 
-# Display connection status
+# Display connection status cards
 if st.session_state.connection_status['neo4j'] is not None:
     st.markdown("---")
     
