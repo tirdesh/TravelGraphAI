@@ -8,10 +8,10 @@ import uuid
 
 # Default settings
 DEFAULT_SETTINGS = {
-    'theme': 'light',
-    'font_size': 'default',
-    'high_contrast': False,
-    'reduce_motion': False
+    'theme': 'light',  # Options: 'light', 'dark'
+    'font_size': 'default',  # Options: 'small', 'default', 'large'
+    'high_contrast': False,  # Accessibility option
+    'reduce_motion': False  # Accessibility option
 }
 
 
@@ -54,7 +54,17 @@ def load_user_settings(user_id):
 
 
 def save_user_setting(user_id, key, value):
-    """Save a single setting to Snowflake"""
+    """
+    Save a single user setting to Snowflake USER_PREFERENCES table.
+    
+    Args:
+        user_id: Unique user identifier
+        key: Setting key (e.g., 'theme', 'font_size')
+        value: Setting value (will be converted to string if boolean)
+        
+    Returns:
+        bool: True if saved successfully, False otherwise
+    """
     try:
         conn = ConnectionManager.get_snowflake_connection()
         if not conn:
@@ -88,7 +98,15 @@ def save_user_setting(user_id, key, value):
 
 
 def get_theme_css(theme='light'):
-    """Return CSS for light or dark theme with minimal, muted colors"""
+    """
+    Return CSS for light or dark theme with minimal, muted colors.
+    
+    Args:
+        theme: 'light' or 'dark' theme option
+        
+    Returns:
+        str: CSS string for the selected theme
+    """
     
     if theme == 'dark':
         return """

@@ -12,7 +12,7 @@ class SnowflakeCortexLLM(LLM):
     """
     Custom LangChain LLM wrapper for Snowflake Cortex.
     """
-    model: str = "llama3-70b"
+    model: str = "llama3-70b"  # Default model for Snowflake Cortex
 
     @property
     def _llm_type(self) -> str:
@@ -83,7 +83,8 @@ def generate_response(prompt, context="", model="gemma2:9b"):
             response = llm.invoke(full_prompt)
             return response.content if hasattr(response, 'content') else str(response)
         except Exception:
-            pass # Fallback to Ollama
+            # Fallback to Ollama if OpenAI fails
+            pass
 
     # 2. Fallback to Ollama
     try:
@@ -128,7 +129,7 @@ def generate_cypher_query(natural_language_query):
                 result = session.run("MATCH (c:City) RETURN c.name as name ORDER BY c.name")
                 available_cities = [record['name'].lower() for record in result if record['name']]
     except Exception:
-        # Fallback to common cities if Neo4j query fails
+        # Fallback to common Massachusetts cities if Neo4j query fails
         available_cities = ['boston', 'cambridge', 'worcester', 'plymouth', 'salem']
     
     # POI types from schema

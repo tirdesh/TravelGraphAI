@@ -21,6 +21,7 @@ try:
     from neo4j import Result
     NEO4J_VIZ_AVAILABLE = True
 except ImportError:
+    # neo4j-viz library not installed, visualization will be disabled
     pass
 
 st.set_page_config(page_title="Cypher Query Builder", layout="wide", initial_sidebar_state="collapsed")
@@ -37,7 +38,7 @@ try:
 except Exception as e:
     error_msg = str(e)
 
-# Initialize Session State
+# Initialize session state for Cypher builder
 if 'cypher_builder_query' not in st.session_state:
     st.session_state.cypher_builder_query = """// Find attractions in Bedford
 MATCH (a:Attraction)-[:LOCATED_IN]->(c:City {name: 'Bedford'})

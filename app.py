@@ -167,7 +167,7 @@ st.markdown("""
 
 # System Status Section
 st.markdown("### 🔌 System Status Check")
-st.markdown("Verify that all required services are connected before proceeding.")
+st.markdown("Verify that all required services (Neo4j and Snowflake) are connected before proceeding.")
 
 # Connection check button
 col1, col2, col3 = st.columns([1, 2, 1])
@@ -202,7 +202,7 @@ with col2:
             else:
                 st.session_state.connection_status['snowflake'] = False
 
-# Display connection status
+# Display connection status cards
 if st.session_state.connection_status['neo4j'] is not None:
     st.markdown("---")
     

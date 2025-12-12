@@ -9,7 +9,7 @@ from utils.settings_manager import init_settings, save_user_setting, apply_setti
 # Require authentication
 require_authentication()
 
-# Initialize and apply settings
+# Initialize and apply user settings
 apply_settings()
 
 # Page config
@@ -48,7 +48,7 @@ st.markdown("""
     .settings-subtitle {
         font-size: 1rem;
         color: var(--text-secondary);
-        opacity: 0.8;
+        opacity: 0.8;  /* Slightly transparent for visual hierarchy */
     }
     
     .setting-section {

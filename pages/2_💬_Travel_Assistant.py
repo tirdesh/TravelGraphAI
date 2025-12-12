@@ -3,6 +3,8 @@ import sys
 import os
 from src.graph_rag import query_graph_rag
 import warnings
+
+# Suppress Pydantic V1 deprecation warnings
 warnings.filterwarnings('ignore', message=".*Pydantic V1.*")
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
@@ -71,7 +73,7 @@ st.markdown("""
         color: #6B7280;
     }
     
-    /* Message bubbles */
+    /* Chat message bubble styling */
     .stChatMessage {
         background: transparent !important;
         padding: 12px 0 !important;

@@ -21,7 +21,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# Custom CSS for minimal modern UI
+# Custom CSS for minimal modern UI styling
 st.markdown("""
 <style>
     .main .block-container {
@@ -48,7 +48,7 @@ if not driver:
     st.error("❌ Could not connect to Neo4j database")
     st.stop()
 
-# Helper function
+# Helper function to execute Neo4j queries
 def run_query(query):
     try:
         with driver.session() as session:

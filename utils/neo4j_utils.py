@@ -7,7 +7,16 @@ from src.connections import ConnectionManager
 
 
 def execute_cypher(query, params=None):
-    """Execute a Cypher query and return results as list of dicts."""
+    """
+    Execute a Cypher query and return results as list of dicts.
+    
+    Args:
+        query: Cypher query string
+        params: Optional dictionary of query parameters
+        
+    Returns:
+        List of dictionaries representing query results
+    """
     driver = ConnectionManager.get_neo4j_driver()
     if not driver:
         raise Exception("Neo4j driver not available")
@@ -66,7 +75,12 @@ def get_schema_info():
 
 
 def get_total_stats():
-    """Get total statistics from the knowledge graph."""
+    """
+    Get total statistics from the knowledge graph.
+    
+    Returns:
+        dict: Statistics including total nodes, attractions, cities, and relationships
+    """
     driver = ConnectionManager.get_neo4j_driver()
     if not driver:
         return {
@@ -111,7 +125,15 @@ def get_total_stats():
 
 
 def get_cities(limit=100):
-    """Get list of cities from the knowledge graph."""
+    """
+    Get list of cities from the knowledge graph.
+    
+    Args:
+        limit: Maximum number of cities to return (default: 100)
+        
+    Returns:
+        List of dictionaries with city names
+    """
     driver = ConnectionManager.get_neo4j_driver()
     if not driver:
         return []
@@ -131,7 +153,15 @@ def get_cities(limit=100):
 
 
 def get_attraction_types(limit=50):
-    """Get list of attraction types from the knowledge graph."""
+    """
+    Get list of attraction types from the knowledge graph.
+    
+    Args:
+        limit: Maximum number of types to return (default: 50)
+        
+    Returns:
+        List of attraction type names
+    """
     driver = ConnectionManager.get_neo4j_driver()
     if not driver:
         return []
