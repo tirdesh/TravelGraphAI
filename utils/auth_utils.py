@@ -59,6 +59,7 @@ def hash_password(password: str) -> str:
     Returns:
         str: Hashed password
     """
+    # Use 12 rounds for bcrypt hashing (balance between security and performance)
     salt = bcrypt.gensalt(rounds=12)
     hashed = bcrypt.hashpw(password.encode('utf-8'), salt)
     return hashed.decode('utf-8')
@@ -185,7 +186,7 @@ def register_user(email: str, password: str, full_name: str, country: str = None
         
         cursor = conn.cursor()
         
-        # Check if email already exists
+        # Check if email already exists to prevent duplicates
         check_query = "SELECT email FROM USERS WHERE email = %s"
         cursor.execute(check_query, (email,))
         if cursor.fetchone():

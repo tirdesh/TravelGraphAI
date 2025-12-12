@@ -16,7 +16,10 @@ DEFAULT_SETTINGS = {
 
 
 def init_settings():
-    """Initialize settings in session state with defaults"""
+    """
+    Initialize settings in session state with defaults.
+    Loads user preferences from Snowflake if user is authenticated.
+    """
     if 'settings' not in st.session_state:
         st.session_state.settings = DEFAULT_SETTINGS.copy()
         
@@ -110,7 +113,7 @@ def get_theme_css(theme='light'):
     
     if theme == 'dark':
         return """
-        /* Dark Theme - Enhanced Visibility */
+        /* Dark Theme - Enhanced Visibility with proper contrast ratios */
         :root {
             --bg-primary: #1a1d23;
             --bg-secondary: #23262d;

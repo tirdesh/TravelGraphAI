@@ -14,7 +14,7 @@ from utils.settings_manager import apply_settings
 # Require authentication to access this page
 require_authentication()
 
-# Apply global settings
+# Apply global user settings (theme, font size, etc.)
 apply_settings()
 
 # Page config
@@ -79,7 +79,7 @@ st.markdown("""
         padding: 12px 0 !important;
     }
     
-    /* User message styling */
+    /* User message bubble styling */
     [data-testid="stChatMessageContent"] {
         background: #F3F4F6;
         border-radius: 18px;

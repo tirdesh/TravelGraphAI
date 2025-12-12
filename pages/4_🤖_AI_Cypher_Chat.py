@@ -27,7 +27,7 @@ except ImportError:
 st.set_page_config(page_title="Cypher Query Builder", layout="wide", initial_sidebar_state="collapsed")
 
 # -----------------------------------------------------------
-#  NEO4J DRIVER
+#  NEO4J DRIVER INITIALIZATION
 # -----------------------------------------------------------
 driver = None
 error_msg = None
@@ -51,7 +51,7 @@ if 'query_history' not in st.session_state:
     st.session_state.query_history = []
 
 if 'active_tab' not in st.session_state:
-    st.session_state.active_tab = "Nodes"
+    st.session_state.active_tab = "Nodes"  # Default tab for graph visualization
 
 def append_to_query(text):
     current = st.session_state.cypher_builder_query

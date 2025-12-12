@@ -27,17 +27,9 @@ user_id = user.get('user_id') if user else None
 user_interests = user.get('preferences', {}).get('interests', '').split(',') if user else []
 
 # Function to get user statistics from Snowflake
-@st.cache_data(ttl=60)
+@st.cache_data(ttl=60)  # Cache for 60 seconds to reduce database queries
 def get_user_stats(user_id):
-    """
-    Fetch user statistics from Snowflake.
-    
-    Args:
-        user_id: Unique identifier for the user
-        
-    Returns:
-        Dictionary containing trip and city statistics
-    """
+    """Fetch user statistics from Snowflake including trip and city counts"""
     if not user_id:
         return {'trips': 0, 'cities': 0}
     
@@ -58,7 +50,7 @@ def get_user_stats(user_id):
         trips_result = cursor.fetchone()
         trips_count = trips_result[0] if trips_result else 0
         
-        # Get unique cities visited count
+        # Get unique cities count
         cursor.execute("""
             SELECT COUNT(DISTINCT city) as city_count
             FROM USER_TRIPS
@@ -77,7 +69,7 @@ def get_user_stats(user_id):
         st.error(f"Error fetching stats: {str(e)}")
         return {'trips': 0, 'cities': 0}
 
-# Get user stats
+# Get user statistics for display
 user_stats = get_user_stats(user_id)
 
 # Custom CSS

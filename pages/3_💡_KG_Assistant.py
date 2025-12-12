@@ -17,7 +17,7 @@ require_authentication()
 # Apply global settings
 apply_settings()
 
-# Try to import neo4j-viz
+# Try to import neo4j-viz for graph visualization
 NEO4J_VIZ_AVAILABLE = False
 try:
     from neo4j_viz import VisualizationGraph, Layout, Node, Relationship
@@ -25,7 +25,7 @@ try:
     from neo4j import Result
     NEO4J_VIZ_AVAILABLE = True
 except ImportError as e:
-    # neo4j-viz not available, will show error message later
+    # Visualization library not available, will show error message later
     pass
 
 # Page config
@@ -54,14 +54,14 @@ st.markdown("""
         margin: 0 auto;
     }
     
-    /* Knowledge Graph header section */
+    /* Header section */
     .kg-header {
         margin-bottom: 2rem;
     }
     
     .kg-title {
         font-size: 32px;
-        font-weight: 700;
+        font-weight: 700;  /* Bold title for knowledge graph page */
         color: #1F2937;
         margin-bottom: 8px;
     }

@@ -99,6 +99,7 @@ def hybrid_search_rag(user_query: str, conversation_history: list = None) -> str
         
         # SPECIAL CASE: Detect follow-up questions that reference previous context
         # These can be answered using conversation history without needing KG data
+        # Improves response quality for contextual queries
         if conversation_history and len(conversation_history) > 0:
             query_lower = user_query.lower()
             follow_up_indicators = [
@@ -107,7 +108,7 @@ def hybrid_search_rag(user_query: str, conversation_history: list = None) -> str
                 'distance', 'travel time', 'journey time', 'driving time'
             ]
             
-            # Check if this looks like a follow-up question
+            # Check if this looks like a follow-up question using indicator keywords
             is_follow_up = any(indicator in query_lower for indicator in follow_up_indicators)
             
             if is_follow_up:
@@ -507,7 +508,7 @@ Provide a clear, well-organized answer. If this is a trip planning question, str
 def query_graph_rag(user_query: str, conversation_history: list = None):
     """
     Main entry point for RAG queries.
-    Uses hybrid approach: vector search + graph traversal.
+    Uses hybrid approach: vector search + graph traversal for optimal results.
     Supports conversation context for follow-up questions.
     
     Args:

@@ -153,7 +153,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# Welcome message
+# Welcome message with feature highlights
 st.markdown("""
 <div class="info-box">
     <h4>Welcome to Travel Recommender System</h4>
@@ -174,7 +174,7 @@ col1, col2, col3 = st.columns([1, 2, 1])
 with col2:
     if st.button("🔍 Check Connections", type="primary", use_container_width=True):
         with st.spinner("Checking connections..."):
-            # Test Neo4j
+            # Test Neo4j connection status
             neo4j_driver = ConnectionManager.get_neo4j_driver()
             if neo4j_driver:
                 try:

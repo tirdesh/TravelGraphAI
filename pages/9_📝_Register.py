@@ -64,14 +64,14 @@ st.markdown("""
 
     .reg-hint {
         font-size: 12px;
-        color: #9CA3AF;
+        color: #9CA3AF;  /* Muted gray for hint text */
         margin-top: 4px;
     }
 
     .reg-button {
         display: inline-block;
         padding: 10px 22px;
-        background: #2563EB;
+        background: #2563EB;  /* Primary blue color */
         color: white;
         border-radius: 10px;
         font-size: 15px;

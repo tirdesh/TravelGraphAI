@@ -20,7 +20,7 @@ def create_attraction_map(attractions, center_lat, center_lon, title="Attraction
     Returns:
         Plotly figure object
     """
-    # Filter attractions with valid coordinates
+    # Filter attractions with valid coordinates (required for map plotting)
     valid_attractions = [
         a for a in attractions 
         if a.get('latitude') is not None and a.get('longitude') is not None
@@ -100,7 +100,7 @@ def create_bar_chart(data, x_col, y_col, title="Bar Chart", color=None):
         color: Column name for color grouping (optional)
     
     Returns:
-        Plotly figure object
+        Plotly figure object for interactive bar chart
     """
     fig = px.bar(
         data,

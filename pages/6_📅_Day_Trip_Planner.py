@@ -36,7 +36,7 @@ st.set_page_config(
 user = get_current_user()
 user_id = user.get('user_id') if user else None
 
-# Initialize session state
+# Initialize session state for itinerary management
 if 'itinerary' not in st.session_state:
     st.session_state.itinerary = []
 if 'selected_city' not in st.session_state:
@@ -61,7 +61,7 @@ def get_cities():
         MATCH (c:City)
         OPTIONAL MATCH (poi:Entity)-[:LOCATED_IN]->(c)
         WITH c, count(poi) as poi_count
-        WHERE c.latitude IS NOT NULL AND c.longitude IS NOT NULL
+        WHERE c.latitude IS NOT NULL AND c.longitude IS NOT NULL  /* Only cities with coordinates */
         RETURN c.name as name, 
                c.state as state,
                c.latitude as lat,

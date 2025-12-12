@@ -11,6 +11,7 @@ class ConnectionManager:
     def get_neo4j_driver():
         """
         Initializes the Neo4j driver (not cached to avoid session issues).
+        Creates a new driver instance for each call to prevent connection pooling issues.
         """
         try:
             uri = st.secrets["neo4j"]["uri"]
@@ -38,6 +39,7 @@ class ConnectionManager:
                 account = account.split(".snowflakecomputing.com")[0]
 
             # Priority 1: Key-pair authentication (recommended for service accounts)
+            # Most secure method for production environments
             if "private_key_path" in st.secrets["snowflake"]:
                 from cryptography.hazmat.backends import default_backend
                 from cryptography.hazmat.primitives import serialization

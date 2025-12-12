@@ -11,6 +11,7 @@ from langchain_core.callbacks.manager import CallbackManagerForLLMRun
 class SnowflakeCortexLLM(LLM):
     """
     Custom LangChain LLM wrapper for Snowflake Cortex.
+    Provides integration with Snowflake's LLM capabilities.
     """
     model: str = "llama3-70b"  # Default model for Snowflake Cortex
 
@@ -102,7 +103,7 @@ def generate_response(prompt, context="", model="gemma2:9b"):
     
     return "Could not generate response from any LLM."
 
-# Query cache for instant repeated queries
+# Query cache for instant repeated queries (in-memory cache)
 _query_cache = {}
 
 def generate_cypher_query(natural_language_query):
@@ -155,6 +156,7 @@ def generate_cypher_query(natural_language_query):
             break
     
     # Check if this is a proximity query (contains "near" or "nearby")
+    # Proximity queries require spatial calculations in Cypher
     is_proximity_query = 'near' in query_lower or 'nearby' in query_lower
     
     # Generate template query if we have POI type AND it's NOT a proximity query
