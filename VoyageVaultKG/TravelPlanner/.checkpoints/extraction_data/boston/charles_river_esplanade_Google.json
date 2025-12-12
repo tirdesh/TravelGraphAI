@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "Charles River Esplanade",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:12:02.786557",
+  "relationships": [
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Storrow Dr",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Jogging/Walking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Symphony Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Room",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Room Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Room Garden Path",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Room Garden Path",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Room Garden Path",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Room Garden Path",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

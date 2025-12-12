@@ -1,0 +1,57 @@
+{
+  "city": "Austin",
+  "place": "Electronic Arts",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:26:44.949938",
+  "relationships": [
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1982",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded by Trip Hawkins\"}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Saudi Arabia Public Investment Fund, Silver Lake and Affinity Partners",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"type_of_management\": \"private ownership\"}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "BioWare, Battlefield Studios (Criterion Games, DICE, Motive Studio and Ripple Effect Studios), Resi-",
+      "Node_1_Type": NaN,
+      "Node_2_Type": NaN,
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

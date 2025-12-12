@@ -1,0 +1,161 @@
+{
+  "city": "Las Vegas",
+  "place": "MGM Grand",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:47:57.754524",
+  "relationships": [
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1993",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened on December 18, 1993\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Tropicana Country Club and Golf Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Signature at MGM Grand (2000\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Tropicana (1960s)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Tropicana (1960s)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Marina Hotel (1975\u20131990)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    }
+  ],
+  "relationship_count": 19
+}

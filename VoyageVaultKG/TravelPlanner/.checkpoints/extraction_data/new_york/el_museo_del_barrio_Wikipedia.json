@@ -1,0 +1,153 @@
+{
+  "city": "New York",
+  "place": "El Museo del Barrio",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:22:03.032174",
+  "relationships": [
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1969",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded in 1969\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Museum of the City of New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Puerto Rican and Latino art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Artistic_focus",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Margarita Aguilar, Jorge Daniel Veneciano, Patrick Charpenel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Rafael Monta\u00f1ez Ort\u00edz",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Artist/educator\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Educational programs, festivals and events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Festivals and educational programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Festivals and educational programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Margarita Aguilar, Jorge Daniel Veneciano, Patrick Charpenel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Puerto Rican and Latino art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Artistic_focus",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Festivals and educational programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Festivals and educational programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

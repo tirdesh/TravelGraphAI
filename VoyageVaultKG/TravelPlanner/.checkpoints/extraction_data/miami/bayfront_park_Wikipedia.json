@@ -1,0 +1,161 @@
+{
+  "city": "Miami",
+  "place": "Bayfront Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:08:41.869182",
+  "relationships": [
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1924",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"under the design plans of Warren Henry Manning and officially opened in March 1925\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "RENOVATED_IN",
+      "Node_2": "1980",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"it underwent a major redesign by Japanese-American modernist artist and landscape architect, Isamu Noguchi\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Bayfront Park Management Trust",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"historical_context\": \"a limited agency of the city of Miami, Florida\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Marketplace and the Kaseya Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"north\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chopin Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"south\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Biscayne Boulevard and Biscayne Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"west/east\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "New Year's ball drop, Christmas celebrations, concerts, the Bayfront Park Amphitheater, the Tina Hills Pavilion, as well as boat tours around Biscayne Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "Ultra Music Festival, Rolling Loud hip-hop music festival",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "Pop culture events, such as Shania Twain's concert during her Come On Over Tour in early 1999",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bayfront Park",
+      "Relation": "HOSTS_EVENT",
+      "Node_2": "The Ultra Music Festival, Rolling Loud hip-hop music festival, CBS television special filmed throughout the concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    }
+  ],
+  "relationship_count": 19
+}

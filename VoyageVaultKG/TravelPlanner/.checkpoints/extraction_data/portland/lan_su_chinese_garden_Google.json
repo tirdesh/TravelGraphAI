@@ -1,0 +1,129 @@
+{
+  "city": "Portland",
+  "place": "Lan Su Chinese Garden",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:09:08.803860",
+  "relationships": [
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Tea Tasting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public_Transit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Portland Parks & Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's Cultural Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Scene",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland International Airport (PDX)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Airport",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Tea Tasting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 15
+}

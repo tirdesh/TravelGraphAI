@@ -1,0 +1,57 @@
+{
+  "city": "Miami",
+  "place": "Giselle Miami",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:10:10.855423",
+  "relationships": [
+    {
+      "Node_1": "Giselle Miami",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Giselle Miami",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Giselle Miami",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Giselle Miami",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Giselle Miami",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Restaurant Management Company",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"Restaurants Inc.\"}"
+    },
+    {
+      "Node_1": "Giselle Miami",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Fine Dining Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Experience",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

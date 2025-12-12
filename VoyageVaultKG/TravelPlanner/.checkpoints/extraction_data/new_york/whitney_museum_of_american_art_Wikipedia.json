@@ -1,0 +1,153 @@
+{
+  "city": "New York",
+  "place": "Whitney Museum of American Art",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:19:09.272066",
+  "relationships": [
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1930",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded by Gertrude Vanderbilt Whitney\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Marcel Breuer and Hamilton P. Smith",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Renzo Piano",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

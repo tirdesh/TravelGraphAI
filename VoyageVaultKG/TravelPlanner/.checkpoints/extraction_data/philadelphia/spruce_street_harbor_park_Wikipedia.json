@@ -1,0 +1,129 @@
+{
+  "city": "Philadelphia",
+  "place": "Spruce Street Harbor Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:15:59.287165",
+  "relationships": [
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Benjamin Franklin Parkway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Penn's Landing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Star Pop Up Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Urban park with beachfront and boardwalk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "REQUIRES_ACCESS_TO",
+      "Node_2": "Delaware River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Waterway",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Beachfront activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Fireworks displays on Independence Day",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Star Pop Up Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Beer gardens for the first Harbor Park festival",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Part of 'Summer in the city' tradition",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

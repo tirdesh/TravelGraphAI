@@ -1,0 +1,853 @@
+{
+  "city": "Los Angeles",
+  "city_key": "los_angeles",
+  "validation_results": [
+    {
+      "triple": "(Santa Monica Pier, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Santa Monica Pier, NEARBY_ATTRACTION, Pacific Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Santa Monica Pier, NEARBY_ATTRACTION, Hollywood Autocade)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Santa Monica Pier, NEARBY_ATTRACTION, Ice Capades)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, NEARBY_ATTRACTION, LACMA)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, NEARBY_ATTRACTION, Los Angeles County Museum of Art (LACMA))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, DESIGNED_BY, Diller Scofidio + Renfro)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, RECOMMENDED_ACTIVITY, Art Exhibitions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, NEAREST_TRANSPORT, Los Angeles Metro Rail (not specified))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, ESTABLISHED_IN, 2015)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, ASSOCIATED_WITH, Broad Art Foundation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Broad, OFFERS_ACTIVITY, Free General Admission to Permanent Collection Galleries)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, NEARBY_ATTRACTION, La Brea Tar Pits (George C. Page Museum))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, NEARBY_ATTRACTION, Ocean View Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, RECOMMENDED_ACTIVITY, Art Exhibits)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, RECOMMENDED_ACTIVITY, Film and Concert Series)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, CULTURAL_IMPORTANCE, Art education in Long Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, CULTURAL_IMPORTANCE, Art history in Southern California)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, CULTURAL_IMPORTANCE, Southern California art scene)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, NEAREST_TRANSPORT, Long Beach Convention Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, OFFERS_ACTIVITY, Art Exhibits)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, OFFERS_ACTIVITY, Art workshops)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Long Beach Museum of Art, OFFERS_ACTIVITY, Film and Concert Series)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hermosa Beach Museum, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hermosa Beach Museum, MANAGED_BY, Historical Society of Hermosa Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hermosa Beach Museum, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hermosa Beach Museum, ASSOCIATED_WITH, Historical Society of Hermosa Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mothers Beach, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mothers Beach, NEARBY_ATTRACTION, Marina Del Rey Marina)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mothers Beach, NEARBY_ATTRACTION, Marina Del Rey Harbor)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mothers Beach, NEARBY_ATTRACTION, Marina Del Rey Pier)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mothers Beach, RECOMMENDED_ACTIVITY, Surfing)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mothers Beach, MANAGED_BY, Los Angeles County Department of Beaches and Harbors)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mothers Beach, FAMOUS_FOR, Surfing and Beach Activities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Beetle House LA, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Beetle House LA, TYPE, Bar And Grill)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Perch, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Perch, NEARBY_ATTRACTION, Los Angeles County Museum of Art)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Perch, NEARBY_ATTRACTION, Los Angeles Convention Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Perch, NEARBY_ATTRACTION, Los Angeles Zoo)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Perch, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Escondite, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Escondite, NEARBY_ATTRACTION, Nearby Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Escondite, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Escondite, OFFERS_ACTIVITY, Live Music)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Escondite, NEARBY_ATTRACTION, Patio)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Escondite, OFFERS_ACTIVITY, Burgers)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Escondite, OFFERS_ACTIVITY, Microbrews)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Park, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Park, NEARBY_ATTRACTION, Los Angeles Zoo)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Park, NEARBY_ATTRACTION, Fern Dell)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Park, NEARBY_ATTRACTION, Los Angeles Zoo Parking Lot)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Park, MANAGED_BY, Los Angeles Recreation and Parks Commission)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, NEARBY_ATTRACTION, Griffith Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, NEARBY_ATTRACTION, Los Angeles Department of Recreation and Parks)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, NEARBY_ATTRACTION, Los Angeles Harbor Walk)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, NEARBY_ATTRACTION, Los Angeles River Walk)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, NEARBY_ATTRACTION, Santa Monica Mountains Conservancy)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, NEARBY_ATTRACTION, Vista Street)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, MANAGED_BY, Los Angeles Department of Recreation and Parks)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Runyon Canyon Park, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, NEARBY_ATTRACTION, Downtown Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, NEARBY_ATTRACTION, Mono Lake Committee Office)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, NEARBY_ATTRACTION, Monolith Quarry)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, NEARBY_ATTRACTION, The Broad Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, NEARBY_ATTRACTION, Watts Towers)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, NEARBY_ATTRACTION, Watts Towers Arts Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, RECOMMENDED_ACTIVITY, Bird Watching)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, MANAGED_BY, California Department of Parks and Recreation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, CULTURAL_IMPORTANCE, Historic Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, ASSOCIATED_WITH, William Mulholland)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles State Historic Park, TYPE, State Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, NEARBY_ATTRACTION, Nearby Hotel)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, NEARBY_ATTRACTION, Nearby Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, NEARBY_ATTRACTION, Nearby Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, NEARBY_ATTRACTION, Nearby Science Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, NEARBY_ATTRACTION, Nearby Zoo)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, MANAGED_BY, The Los Angeles County Department of Arts and Culture)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Los Angeles County Museum of Art, OFFERS_ACTIVITY, Art Exhibitions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, NEARBY_ATTRACTION, Los Angeles County Museum of Art)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, NEARBY_ATTRACTION, Los Angeles County Museum of Art (LACMA))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, NEARBY_ATTRACTION, Pacific Palisades)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, MANAGED_BY, J. Paul Getty Trust)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, ACCESSIBLE_BY, Metro Expo Line (Red Line))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, ESTABLISHED_IN, 1974)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, FAMOUS_FOR, Art Collection)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, ASSOCIATED_WITH, J. Paul Getty Trust)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Getty, OFFERS_ACTIVITY, Art Exhibitions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, RECOMMENDED_ACTIVITY, Dining)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, MANAGED_BY, Hollywood Chamber of Commerce and Hollywood Historic Trust)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, CULTURAL_IMPORTANCE, Celebrities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, ACCESSIBLE_BY, Wheelchair Accessible)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, FAMOUS_FOR, Celebrities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, ASSOCIATED_WITH, Celebrities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, ASSOCIATED_WITH, Entertainment Industry)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Walk of Fame, OFFERS_ACTIVITY, Visiting and Honoring Stars)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, NEARBY_ATTRACTION, Los Angeles Memorial Sports Arena)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, NEARBY_ATTRACTION, Mount Hollywood)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, RECOMMENDED_ACTIVITY, Viewing Space and Science Displays)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, MANAGED_BY, Griffith Observatory Foundation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, CULTURAL_IMPORTANCE, Art Deco Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, ESTABLISHED_IN, 1935)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Griffith Observatory, OFFERS_ACTIVITY, Public Telescopes)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Sign, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Sign, MANAGED_BY, Los Angeles Department of Recreation and Parks)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Sign, CULTURAL_IMPORTANCE, Iconic Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Sign, ESTABLISHED_IN, 1923)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Hollywood Sign, ARCHITECTURAL_STYLE, Geometric)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Venice Beach, LOCATED_IN, Los Angeles)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    }
+  ],
+  "stats": {
+    "nodes": 1921,
+    "edges": 2399,
+    "nodes_added": 1,
+    "edges_added": 10
+  },
+  "saved_at": "2025-12-02T09:10:10.502682"
+}

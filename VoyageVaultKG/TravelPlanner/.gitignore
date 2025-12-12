@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cache directory (validation cache stored here, separate from Neo4j KG)
+.cache/
+validation_cache.json
+
+# OS
+.DS_Store
+Thumbs.db
+

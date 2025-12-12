@@ -1,0 +1,121 @@
+{
+  "city": "Philadelphia",
+  "place": "Liberty Bell",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:16:48.914518",
+  "relationships": [
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "American independence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical_Park",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Liberty Bell Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Abolitionist_societies",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Cold_War",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Protests_in_the_1960s",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Coins_and_stamps",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Product",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "American independence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Corporations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat_Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visits_to_the_site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 14
+}

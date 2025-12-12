@@ -1,0 +1,145 @@
+{
+  "city": "New York",
+  "place": "The Shed",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:17:20.986357",
+  "relationships": [
+    {
+      "Node_1": "The Shed",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "OPENED_ON",
+      "Node_2": "April 5, 2019",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Hudson Yards, Manhattan, New York City",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Line elevated park, Chelsea gallery district",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "15 Hudson Yards, a skyscraper within the Hudson Yards real estate development",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Public school, 7 train subway extension",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Public open space, including building a subway extension of the 7 train to help encourage development of the Hudson Yards area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Independent nonprofit cultural organization of the same name",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "CEO_OF",
+      "Node_2": "Meredith \"Max\" Hodges",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Chief Executive Officer\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "ARTISTIC_DIRECTOR_OF",
+      "Node_2": "Alex Poots",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Artistic Director\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "CHAIRMAN_OF_THE_BOARD_OF_DIRECTORS_OF",
+      "Node_2": "Jonathan Tisch",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Chairman of the Board of Directors\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Diller Scofidio + Renfro and Rockwell Group",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Lead Architect\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Thornton Tomasetti, Hardesty & Hanover",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Structural Engineering Consultant\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Innovative architecture, cultural center, significant addition to New York City's cultural landscape",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Large-scale performances, installations and events in The McCourt space",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "500-seat theater space",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Exhibition space on two levels",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 17
+}

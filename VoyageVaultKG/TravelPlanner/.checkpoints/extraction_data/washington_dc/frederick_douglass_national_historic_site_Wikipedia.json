@@ -1,0 +1,137 @@
+{
+  "city": "Washington DC",
+  "place": "Frederick Douglass National Historic Site",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:32:31.840621",
+  "relationships": [
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1988",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"established as a National Historic Site\"}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Anacostia Community Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Museum of African American History and Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Anacostia River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Waterway",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Anacostia Metro station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"10 minutes walk\"}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "African American history and culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical tours and educational programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking and bird watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Association of Colored Women's Clubs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Frederick Douglass Memorial and Historical Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visiting the nearby museums and landmarks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attending the America the Beautiful Quarters series event",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attending the Frederick Douglass Memorial and Historical Association events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attending the National Association of Colored Women's Clubs events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

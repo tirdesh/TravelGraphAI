@@ -1,0 +1,97 @@
+{
+  "city": "Las Vegas",
+  "place": "Caesars Palace",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:45:45.901698",
+  "relationships": [
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John McAdam",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Stone, Wood, Brick",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architecture_Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Subway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Caesars Entertainment",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Casino and Resort",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 11
+}

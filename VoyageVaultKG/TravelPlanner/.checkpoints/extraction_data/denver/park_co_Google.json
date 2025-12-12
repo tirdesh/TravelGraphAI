@@ -1,0 +1,169 @@
+{
+  "city": "Denver",
+  "place": "Park & Co",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:50:34.723671",
+  "relationships": [
+    {
+      "Node_1": "Park & Co",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Park & Co",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Park & Co",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Park & Co",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Park & Co",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Park & Co",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Management Company",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Park & Co",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Culinary Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park Burger",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park & Co Denver",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    }
+  ],
+  "relationship_count": 20
+}

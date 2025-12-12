@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "The Paul Revere House",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:33:51.017213",
+  "relationships": [
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1680",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"built c. 1680\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Paul Revere Memorial Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pierce\u2013Hichborn House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Boston Public Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Historic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Designation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Silversmithing Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paul Revere Memorial Association Visitor Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old North Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paul Revere House Visitor Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

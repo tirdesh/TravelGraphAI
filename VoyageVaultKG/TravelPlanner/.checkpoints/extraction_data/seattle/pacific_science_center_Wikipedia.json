@@ -1,0 +1,193 @@
+{
+  "city": "Seattle",
+  "place": "Pacific Science Center",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:42:25.445449",
+  "relationships": [
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1962",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded in 1962\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Minoru Yamasaki",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Science-themed Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Pacific Science Center Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Owner\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Science Education",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "FieldOfStudy",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Access",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Summer Camps",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for Adults and Teens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Research Workshops for Adults and Teens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for School Children",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for Adults and Teens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for School Children",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for Adults and Teens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for School Children",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for Adults and Teens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for School Children",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for Adults and Teens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for School Children",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for Adults and Teens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science-themed Events for School Children",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    }
+  ],
+  "relationship_count": 23
+}

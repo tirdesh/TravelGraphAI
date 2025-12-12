@@ -1,0 +1,145 @@
+{
+  "city": "Washington DC",
+  "place": "Meridian Hill Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:36:01.012309",
+  "relationships": [
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "W St NW, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "16th St NW, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Sunday Drum Circles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cascading Fountain Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Statue Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall and Memorial Parks, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Monument, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lincoln Memorial, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Tidal Basin, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Gallery of Art, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Museum of Natural History, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Air and Space Museum, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "United States Capitol, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Monument, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Meridian Hill Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lincoln Memorial, Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

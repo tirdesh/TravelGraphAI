@@ -1,0 +1,49 @@
+{
+  "city": "Austin",
+  "place": "Edge Rooftop",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:25:17.786200",
+  "relationships": [
+    {
+      "Node_1": "Edge Rooftop",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Edge Rooftop",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Edge Rooftop",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "JW Marriott Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Edge Rooftop",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "JW Marriott Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"transportation_type\": \"walk\"}"
+    },
+    {
+      "Node_1": "Edge Rooftop",
+      "Relation": "MANAGED_BY",
+      "Node_2": "JW Marriott Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 5
+}

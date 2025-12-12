@@ -1,0 +1,137 @@
+{
+  "city": "Nashville",
+  "place": "Fort Negley",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:51:08.998823",
+  "relationships": [
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1862",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"after the capture of Nashville, Tennessee during the American Civil War\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "St. Cloud Hill",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "James St. Clair Morton",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Captain\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Stone, Wood, Brick",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Star-shaped limestone block structure",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architecture",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Union Army commander General James S. Negley",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Commander\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Civil War history and African American history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "UNESCO Slave Route Project Site of Memory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Herschel Greer Stadium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Educational Tours and Interpretive Trails",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation and Walking Path",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"foot\"}"
+    },
+    {
+      "Node_1": "Fort Negley",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

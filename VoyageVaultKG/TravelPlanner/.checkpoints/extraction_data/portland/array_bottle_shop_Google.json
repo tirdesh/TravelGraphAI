@@ -1,0 +1,185 @@
+{
+  "city": "Portland",
+  "place": "Array Bottle Shop",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:10:59.052480",
+  "relationships": [
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "TYPE",
+      "Node_2": "Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://array-bottle-shop-100490.square.site/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_HOURS_MONDAY",
+      "Node_2": "5:00\u2009\u2013\u200911:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_HOURS_TUESDAY",
+      "Node_2": "5:00\u2009PM\u2009\u2013\u200912:00\u202fAM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_HOURS_WEDNESDAY",
+      "Node_2": "5:00\u2009PM\u2009\u2013\u200912:00\u202fAM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RATING",
+      "Node_2": "5/5.0 with 71 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "4270 SE Milwaukie Ave, Portland, OR 97202, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_NEIGHBORHOOD",
+      "Node_2": "Milwaukie Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"anytime\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"every season\"}"
+    },
+    {
+      "Node_1": "Array Bottle Shop",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all the time\"}"
+    }
+  ],
+  "relationship_count": 22
+}

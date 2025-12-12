@@ -1,0 +1,121 @@
+{
+  "city": "San Francisco",
+  "place": "Golden Gate Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:20:33.357274",
+  "relationships": [
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cable Cars",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnics",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Presidio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The de Young Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The California Academy of Sciences",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Japanese Tea Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The San Francisco Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The de Young Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The California Academy of Sciences",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Japanese Tea Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The San Francisco Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "San Francisco Recreation and Parks Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 14
+}

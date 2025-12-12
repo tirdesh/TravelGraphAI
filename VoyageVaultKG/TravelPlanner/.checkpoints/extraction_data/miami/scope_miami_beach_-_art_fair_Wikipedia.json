@@ -1,0 +1,89 @@
+{
+  "city": "Miami",
+  "place": "Scope Miami Beach - Art Fair",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:09:33.262900",
+  "relationships": [
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2002",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art Basel Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "South Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Art Basel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Pinta Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "UNTITLED Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Design Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Art Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

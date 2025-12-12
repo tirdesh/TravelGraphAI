@@ -1,0 +1,145 @@
+{
+  "city": "Atlanta",
+  "place": "Atlanta Botanical Garden",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:30:34.103620",
+  "relationships": [
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "INCORPORATED_IN",
+      "Node_2": "1976",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Atlanta Botanical Garden Inc.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Piedmont Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Gardenhouse",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Permanent_Structure",
+      "Attributes": "{\"type_of_activity\": \"permanent structure\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Children's Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Permanent_Structure",
+      "Attributes": "{\"type_of_activity\": \"permanent structure\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Fuqua Conservatory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Permanent_Structure",
+      "Attributes": "{\"type_of_activity\": \"permanent structure\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Fuqua Orchid Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Permanent_Structure",
+      "Attributes": "{\"type_of_activity\": \"permanent structure\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Chihuly in the Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Garden Lights, Holiday Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"type_of_activity\": \"event\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Imaginary Worlds: Plants Larger than Life",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "David Rogers' Big Bugs and Killer Plants",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Sculpture in Motion, Art Choreographed by Nature",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Henry Moore's monumental bronze sculptures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Niki de Saint Phalle's sculptures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "TREEmendous TREEhouses",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Chihuly in the Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibition",
+      "Attributes": "{\"type_of_activity\": \"exhibition\"}"
+    }
+  ],
+  "relationship_count": 17
+}

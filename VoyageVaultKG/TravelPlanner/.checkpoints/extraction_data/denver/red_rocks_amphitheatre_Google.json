@@ -1,0 +1,217 @@
+{
+  "city": "Denver",
+  "place": "Red Rocks Amphitheatre",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:54:57.030721",
+  "relationships": [
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alameda Parkway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Biking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Morrison, CO",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Lot",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Sign",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations Artwork",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations Artwork Sculptures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations Artwork Sculptures Outdoor",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations Artwork Sculptures Outdoor Structures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations Artwork Sculptures Outdoor Structures Landscaping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations Artwork Sculptures Outdoor Structures Landscaping Plants",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rocks Amphitheatre",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens Visitor Center Parking Garage Entrance Signage and Lighting System Components Parts Accessories Decorations Artwork Sculptures Outdoor Structures Landscaping Plants Flowers",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 26
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Philadelphia",
+  "place": "Independence National Historical Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:11:31.413409",
+  "relationships": [
+    {
+      "Node_1": "Independence National Historical Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence National Historical Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1793",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Independence National Historical Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Liberty Bell Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Independence National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Walking Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Independence National Historical Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Carpenters' Hall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Congress Hall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "First Bank of the United States",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Second Bank of the United States",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "City Tavern",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Franklin Court",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "National Constitution Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence Visitor Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "President's House",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Syng Inkstand",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Independence National Historical Park",
+      "Node_1_Type": "Historic Site",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

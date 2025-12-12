@@ -1,0 +1,137 @@
+{
+  "city": "Las Vegas",
+  "place": "The Neon Museum Las Vegas",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:51:06.050421",
+  "relationships": [
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2014",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architecture_Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay Resort and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public_Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Buses\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention and Visitors Authority",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art_Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art_Museum_Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Palace of the Sultan",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Neon Museum Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay Resort and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

@@ -1,0 +1,137 @@
+{
+  "city": "Nashville",
+  "place": "Belmont Mansion",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:51:52.792233",
+  "relationships": [
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1853",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"completed by 1853 as an Italian villa-style home\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fairvue Plantation (Gallatin, Tennessee)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Belmont University and Belmont Mansion Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Historic mansion, educational institution, museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Role",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Louisiana State Penitentiary (in Louisiana)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fairvue Plantation (Louisiana)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Angola Plantation (Louisiana)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Gallatin, Tennessee (Fairvue Plantation)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville (Fairvue Plantation)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Louisiana (Angola Plantation)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "State",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Louisiana (Fairvue Plantation)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "State",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Louisiana (Angola Plantation)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "State",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Louisiana (Fairvue Plantation)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "State",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Louisiana (Angola Plantation)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "State",
+      "Attributes": "{\"distance\": \"approx. 30 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

@@ -1,0 +1,129 @@
+{
+  "city": "Las Vegas",
+  "place": "The Mob Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:45:11.154112",
+  "relationships": [
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2012",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"text\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fremont Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Post Office and Courthouse",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "300 Stewart Avenue Corporation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "City of Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Dennis Barrie",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Creative Director\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Stone, Wood, Brick",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Las Vegas and the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{\"historical_context\": \"text\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Organized Crime History and Law Enforcement Initiatives",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Elevator, Stairs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"vertical\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Self-Guided Tour, Film Showings, Interactive Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours, Crime Scene Simulations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Fremont Street, Downtown Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"foot\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "REQUIRES_ACCESSIBILITY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "AccessibilityFeature",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

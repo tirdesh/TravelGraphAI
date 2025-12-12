@@ -1,0 +1,161 @@
+{
+  "city": "Los Angeles",
+  "place": "The Getty",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:36:52.198461",
+  "relationships": [
+    {
+      "Node_1": "The Getty",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1974",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"In 1974, Jean Paul Getty opened a museum in Malibu, California. The original Getty museum, the Getty Villa, was located in Pacific Palisades\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Malibu",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"50 miles\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pacific Palisades",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "MANAGED_BY",
+      "Node_2": "J. Paul Getty Trust",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"type_of_management\": \"private\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "J. Paul Getty Trust",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art Collection",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{\"collection_type\": \"Ancient and Modern Art\"}"
+    },
+    {
+      "Node_1": "The Getty Villa",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Pacific Palisades",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Brentwood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Pre-20th-century European Paintings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Ancient Greek, Roman, and Etruscan Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty Villa",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Ancient Greek, Roman, and Etruscan Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Getty Villa",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "The Getty Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pacific Palisades",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "The Getty Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Beverly Hills",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "The Getty Villa",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Getty Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "The Getty Villa",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pacific Palisades",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "The Getty Villa",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Beverly Hills",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

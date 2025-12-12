@@ -1,0 +1,129 @@
+{
+  "city": "Seattle",
+  "place": "Chihuly Garden and Glass",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:55:11.781428",
+  "relationships": [
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Space Needle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Owen Richards",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Public Schools (SPS)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"partnership_years\": \"2013-2024\"}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Glass Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Sculpture Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Glass Art Classes for Students",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"nearest_station\": \"Seattle Center Station\"}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Glass Art Community",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Community",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Glass Art Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"festival_name\": \"Refract: The Seattle Glass Experience\"}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Dale Chihuly's Works Collection",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Collection",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Food Court",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Glass Art Workshops for Adults",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

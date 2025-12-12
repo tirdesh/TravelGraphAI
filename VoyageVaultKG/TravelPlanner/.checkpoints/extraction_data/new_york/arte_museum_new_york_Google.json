@@ -1,0 +1,97 @@
+{
+  "city": "New York",
+  "place": "Arte Museum New York",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:23:50.918536",
+  "relationships": [
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "TYPE_OF",
+      "Node_2": "Tourist Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://newyork.artemuseum.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 10:00\u202fAM\u2009\u2013\u20097:00\u202fPM; Tuesday: 10:00\u202fAM\u2009\u2013\u20097:00\u202fPM; Wednesday: 10:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.7/5.0 with 1364 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "LOCATED_AT",
+      "Node_2": "61 Chelsea Piers, New York, NY 10011, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "61 Chelsea Piers, New York, NY 10011, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_CITY",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_STATE",
+      "Node_2": "NY",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_ZIP_CODE",
+      "Node_2": "10011",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "HAS_COUNTRY",
+      "Node_2": "USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 11
+}

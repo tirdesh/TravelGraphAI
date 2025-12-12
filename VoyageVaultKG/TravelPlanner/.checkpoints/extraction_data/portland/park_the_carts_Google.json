@@ -1,0 +1,81 @@
+{
+  "city": "Portland",
+  "place": "Park the Carts",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:10:13.483722",
+  "relationships": [
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Food Court",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Park the Carts",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Shopping Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Car Parking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Park the Carts",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "AccessibilityFeature",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

@@ -1,0 +1,129 @@
+{
+  "city": "Boston",
+  "place": "The Paul Revere House",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:34:15.825475",
+  "relationships": [
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Paul Revere House Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Symbol of American Independence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Boston Central Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paul Revere's Ride Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Faneuil Hall Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Paul Revere House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 15
+}

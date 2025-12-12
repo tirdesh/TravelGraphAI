@@ -1,0 +1,145 @@
+{
+  "city": "Austin",
+  "place": "Bullock Texas State History Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:30:38.426716",
+  "relationships": [
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "IMAX films & educational experiences",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Tells & interprets the story of Texas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Bullock Texas State History Museum Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "The Bullock Texas State History Museum Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Families with children",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "History enthusiasts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Students and teachers",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Adults and seniors",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Groups and tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Individuals and families",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Businesses and corporations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Educational institutions and universities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Audience",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Community events and festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

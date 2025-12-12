@@ -1,0 +1,81 @@
+{
+  "city": "Los Angeles",
+  "place": "Hollywood Sign",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:40:29.554662",
+  "relationships": [
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1923",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Griffith Park Observatory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Griffith Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Rail (Red Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Los Angeles Department of Recreation and Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Iconic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"description\": \"symbol of Los Angeles\"}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Hollywood Sign",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Geometric",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

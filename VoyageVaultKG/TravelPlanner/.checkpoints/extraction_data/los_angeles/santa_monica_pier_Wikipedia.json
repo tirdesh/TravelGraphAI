@@ -1,0 +1,201 @@
+{
+  "city": "Los Angeles",
+  "place": "Santa Monica Pier",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:25:16.510147",
+  "relationships": [
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Muscle Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Downtown Santa Monica station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2 blocks\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Third Street Promenade",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2 blocks\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Santa Monica Place",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2 blocks\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Santa Monica State Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2 mi\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Long Wharf",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pike",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pacific Ocean Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pacific Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "La Monica Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood Autocade",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Skater's Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Champion Speed Skating Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ice Capades",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Newcomb Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pleasure Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "La Monica Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood Autocade",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Skater's Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Champion Speed Skating Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ice Capades",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Newcomb Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Santa Monica Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pleasure Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    }
+  ],
+  "relationship_count": 24
+}

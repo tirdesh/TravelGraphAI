@@ -1,0 +1,909 @@
+{
+  "city": "Miami",
+  "city_key": "miami",
+  "validation_results": [
+    {
+      "triple": "(Lummus Park, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Lummus Park, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Lummus Park, ESTABLISHED_IN, 1909)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(South Beach, NEARBY_ATTRACTION, Lummus Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Bass, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Bass, NEARBY_ATTRACTION, Miami Beach Boardwalk Bandshell)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Bass, NEARBY_ATTRACTION, Miami Beach Boardwalk Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Bass, NEARBY_ATTRACTION, Miami Beach Boardwalk Pavilion Amphitheater)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Bass, NEARBY_ATTRACTION, Miami Beach Botanical Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Bass, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, NEARBY_ATTRACTION, Bayside Marketplace and the Kaseya Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, NEARBY_ATTRACTION, Bayside Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, NEARBY_ATTRACTION, Chopin Plaza)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, NEARBY_ATTRACTION, Miami Beach Boardwalk)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, RECOMMENDED_ACTIVITY, Bird Watching)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, RECOMMENDED_ACTIVITY, Fishing)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, MANAGED_BY, Bayfront Park Management Trust)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Bayfront Park, FAMOUS_FOR, Community Events)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, NEARBY_ATTRACTION, Art Deco Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, RECOMMENDED_ACTIVITY, Dining at nearby restaurants)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, CULTURAL_IMPORTANCE, Art and Design Community)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, NEAREST_TRANSPORT, Miami Beach Convention Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, ESTABLISHED_IN, 2002)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, ASSOCIATED_WITH, Art Deco District)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, ASSOCIATED_WITH, Art Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, ASSOCIATED_WITH, Design Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, ASSOCIATED_WITH, Pinta Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Scope Miami Beach - Art Fair, ASSOCIATED_WITH, UNTITLED Art)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Rosa Sky, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Giselle Miami, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Giselle Miami, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Black Market Miami, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Black Market Miami, NEARBY_ATTRACTION, Bar)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Black Market Miami, OFFERS_ACTIVITY, Classic American Pub Fare)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, NEARBY_ATTRACTION, Art Deco Historic District)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, NEARBY_ATTRACTION, Biscayne Boulevard)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, RECOMMENDED_ACTIVITY, Bird Watching)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, RECOMMENDED_ACTIVITY, Beach Activities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, MANAGED_BY, Miami Parks and Recreation Department)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, CULTURAL_IMPORTANCE, Iconic Miami Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, CULTURAL_IMPORTANCE, Puerto Rican culture contributions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, NEAREST_TRANSPORT, Miami International Airport)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Maurice A. Ferr\u00e9 Park, ARCHITECTURAL_STYLE, Georgian Architecture)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, NEARBY_ATTRACTION, Bayside Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, NEARBY_ATTRACTION, Bayside Park Pavilion)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, NEARBY_ATTRACTION, Bayside Park Playground)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, NEARBY_ATTRACTION, Vizcaya Museum and Gardens)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, OFFERS_ACTIVITY, Aquarium Exhibits)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, OFFERS_ACTIVITY, Frost Science After-School Programs)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Phillip & Patricia Frost Museum of Science, OFFERS_ACTIVITY, The Sun Spot)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, NEARBY_ATTRACTION, Art Deco Historic District)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, NEARBY_ATTRACTION, Bicentennial Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, NEARBY_ATTRACTION, Miami Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, NEARBY_ATTRACTION, Miami Science Barge)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, RECOMMENDED_ACTIVITY, Boat Tours around Biscayne Bay)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, MANAGED_BY, Bayfront Park Management Trust)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, MANAGED_BY, Miami-Dade County Parks, Recreation and Open Spaces)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, CULTURAL_IMPORTANCE, Historic Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum Park Circuit, ESTABLISHED_IN, 1976)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(FunDimension Game Center, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(FunDimension Game Center, TYPE, Video Arcade)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Jungle Island, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Jungle Island, LOCATED_IN, Pinecrest, Florida)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Jungle Island, NEARBY_ATTRACTION, Miami Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Jungle Island, NEARBY_ATTRACTION, Parrot Jungle Trail)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Jungle Island, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, NEARBY_ATTRACTION, Art Deco Historic District)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, NEARBY_ATTRACTION, Miami Beach Botanical Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, NEARBY_ATTRACTION, Coconut Grove neighborhood of Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, NEARBY_ATTRACTION, Miami Seaquarium)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, DESIGNED_BY, Frank Lloyd Wright)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, FAMOUS_FOR, Art Deco Architecture)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, ASSOCIATED_WITH, Historic Landmark Society of Miami-Dade County)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum & Gardens, OFFERS_ACTIVITY, Guided Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(South Beach, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(South Beach, NEARBY_ATTRACTION, Bad Boys (film))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(South Beach, NEARBY_ATTRACTION, Biscayne Bay)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(South Beach, NEARBY_ATTRACTION, The Last Resort (film))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(South Beach, NEARBY_ATTRACTION, Will Smith)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, NEARBY_ATTRACTION, Miami Beach Botanical Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, NEARBY_ATTRACTION, Bayside Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, RECOMMENDED_ACTIVITY, Beach Walks)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, CULTURAL_IMPORTANCE, Miami Beach Historical Society)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, ACCESSIBLE_BY, Miami Beach Transit, Miami Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, ESTABLISHED_IN, 1910s)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, REOPENED_IN, 1930s)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, FAMOUS_FOR, Art Deco Architecture)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, ARCHITECTURAL_STYLE, Art Deco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Art Deco Historic District, OFFERS_ACTIVITY, Historical Tours of Miami Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, NEARBY_ATTRACTION, Coconut Grove neighborhood of Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, DESIGNED_BY, Diego Suarez)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, DESIGNED_BY, F. Burrall Hoffman)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, DESIGNED_BY, Paul Chalfin)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, MANAGED_BY, The Vizcaya Museum Foundation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, CULTURAL_IMPORTANCE, Historic Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, CULTURAL_IMPORTANCE, Historic village outbuildings compound)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, CULTURAL_IMPORTANCE, Mediterranean Revival architecture style)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Vizcaya Museum, ESTABLISHED_IN, 1912)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, LOCATED_IN, Miami)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, NEARBY_ATTRACTION, Nearby Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, NEAREST_TRANSPORT, Miami International Airport)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, ACCESSIBLE_BY, Public Transportation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, FAMOUS_FOR, Street Murals)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, ARCHITECTURAL_STYLE, Modernist)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, DESIGNED_BY, Frank Lloyd Wright)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, NEARBY_ATTRACTION, Art Deco Historic District)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, OFFERS_ACTIVITY, Art Walks)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, NEAREST_TRANSPORT, Miami Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Wynwood Walls, MANAGED_BY, Miami-Dade County)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    }
+  ],
+  "stats": {
+    "nodes": 1928,
+    "edges": 2418,
+    "nodes_added": 8,
+    "edges_added": 29
+  },
+  "saved_at": "2025-12-02T09:13:53.677203"
+}

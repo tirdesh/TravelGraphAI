@@ -1,0 +1,49 @@
+{
+  "city": "Denver",
+  "place": "City Park Tavern",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:51:12.559915",
+  "relationships": [
+    {
+      "Node_1": "City Park Tavern",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "City Park Tavern",
+      "Relation": "TYPE",
+      "Node_2": "American Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "City Park Tavern",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "City Park Tavern",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "City Park Tavern",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 5
+}

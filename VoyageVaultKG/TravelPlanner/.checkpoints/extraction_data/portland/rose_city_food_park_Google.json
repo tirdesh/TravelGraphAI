@@ -1,0 +1,105 @@
+{
+  "city": "Portland",
+  "place": "Rose City Food Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:09:58.645942",
+  "relationships": [
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "TYPE",
+      "Node_2": "Food Court",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.rosecityfoodpark.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM, Tuesday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM, Wednesday: 7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.5/5.0 with 881 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "5235 NE Sandy Blvd, Portland, OR 97213, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_WEBPAGE",
+      "Node_2": "http://www.rosecityfoodpark.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_REVIEW_COUNT",
+      "Node_2": "881 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Review Count",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_ACCESSIBILITY_INFO",
+      "Node_2": "Accessible by public transportation, wheelchair accessible, and has a ramp.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Info",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "HAS_ASSOCIATION",
+      "Node_2": "Portland Restaurant Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

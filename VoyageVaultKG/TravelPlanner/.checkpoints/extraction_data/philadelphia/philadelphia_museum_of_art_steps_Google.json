@@ -1,0 +1,193 @@
+{
+  "city": "Philadelphia",
+  "place": "Philadelphia Museum of Art Steps",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:16:25.249321",
+  "relationships": [
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Independence Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "PPL Park (formerly The Spectrum Stadium)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wharf Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Independence Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chinatown Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art Steps",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Philadelphia Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 23
+}

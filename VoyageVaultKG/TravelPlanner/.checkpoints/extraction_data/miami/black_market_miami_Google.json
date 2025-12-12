@@ -1,0 +1,57 @@
+{
+  "city": "Miami",
+  "place": "Black Market Miami",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:10:21.259204",
+  "relationships": [
+    {
+      "Node_1": "Black Market Miami",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Black Market Miami",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Black Market Miami",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Black Market Miami",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Classic American Pub Fare",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Black Market Miami",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Black Market Miami",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "HD TVs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Technology",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

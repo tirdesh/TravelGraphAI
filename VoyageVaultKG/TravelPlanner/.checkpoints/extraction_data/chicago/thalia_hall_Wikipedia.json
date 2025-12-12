@@ -1,0 +1,73 @@
+{
+  "city": "Chicago",
+  "place": "Thalia Hall",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:58:20.632499",
+  "relationships": [
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1892",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frederick Faber and William Pagels",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Romanesque Revival",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Empty Bottle, The Promontory, Evanston S.P.A.C.E., Sonotheque (which closed in 2009), Thalia Hall, and The Salt Shed",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Music Concerts, Live Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Bruce Finkelman and Craig Golden through their firm 16\u201d on Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Bite Cafe, Dusek's, and Longman & Eagle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Restaurant or Bar",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

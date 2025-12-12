@@ -1,0 +1,105 @@
+{
+  "city": "Nashville",
+  "place": "Country Music Hall of Fame",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:56:49.138614",
+  "relationships": [
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1964",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"chartered by the state of Tennessee\"}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hatch Show Print",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic RCA Studio B",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "CMA Theater at the Country Music Hall of Fame and Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Country Music Foundation (CMF)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "American country music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Educational Programs for Middle Tennessee Schools",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Oral History Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Publications Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

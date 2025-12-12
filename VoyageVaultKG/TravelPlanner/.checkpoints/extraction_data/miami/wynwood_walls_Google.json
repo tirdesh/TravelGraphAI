@@ -1,0 +1,105 @@
+{
+  "city": "Miami",
+  "place": "Wynwood Walls",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:13:50.455225",
+  "relationships": [
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Street Murals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Modernist",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco Historic District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Walks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Location",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Wynwood Walls",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami-Dade County",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

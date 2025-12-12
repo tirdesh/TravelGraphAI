@@ -1,0 +1,89 @@
+{
+  "city": "Washington DC",
+  "place": "United States Capitol",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:33:54.998967",
+  "relationships": [
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1807",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frederick Clarke Hodge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Thomas U. Walter",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lincoln Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Monument",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro (Red Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Congress of the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Housing\"}"
+    },
+    {
+      "Node_1": "United States Capitol",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Presidential Inaugurations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

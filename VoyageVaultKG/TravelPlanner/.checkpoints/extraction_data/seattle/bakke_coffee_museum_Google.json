@@ -1,0 +1,129 @@
+{
+  "city": "Seattle",
+  "place": "Bakke Coffee Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:41:46.690966",
+  "relationships": [
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Shilshole Marina",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Tourism and Information",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Seattle History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"role\": \"Historical landmark\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Shilshole Marina",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Modernist Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Coffee Tasting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Seattle Center Transit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Seattle Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"role\": \"Part of the cultural landscape\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bakke Coffee Museum",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Modern Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

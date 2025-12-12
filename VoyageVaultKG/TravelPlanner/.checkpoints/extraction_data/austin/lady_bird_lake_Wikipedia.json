@@ -1,0 +1,137 @@
+{
+  "city": "Austin",
+  "place": "Lady Bird Lake",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:36:31.134229",
+  "relationships": [
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Zilker Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lou Neff Point Gazebo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ann and Roy Butler Hike-and-Bike Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Trail",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Town Lake Hike and Bike Trail Map",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Map",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Town Lake Hike and Bike Trail Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Parks and Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government Agency",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Texas Parks and Wildlife",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government Agency",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Police Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government Agency",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Art in Public Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Program",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Town Lake Hike and Bike Trail Map",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Map",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Town Lake Hike and Bike Trail Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Parks and Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government Agency",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Texas Parks and Wildlife",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government Agency",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Police Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government Agency",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lady Bird Lake",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Art in Public Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Program",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

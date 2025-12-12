@@ -1,0 +1,145 @@
+{
+  "city": "Chicago",
+  "place": "Art Institute of Chicago",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:02:08.015702",
+  "relationships": [
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Art Institute of Chicago Foundation, Inc.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago's cultural hub and a leading museum in the Midwest",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture, Beaux-Arts style, and Prairie School architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art classes, workshops, and lectures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public transportation (CTA trains and buses)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Station (CTA Red Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEAREST_ATTRACTION",
+      "Node_2": "Shedd Aquarium, The Art Institute of Chicago Botanic Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_EVENT_HOSTED",
+      "Node_2": "Art Institute of Chicago's annual gala and fundraising events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_EVENT_HOSTED",
+      "Node_2": "Chicago Architecture Foundation's annual tour and events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_EVENT_HOSTED",
+      "Node_2": "Chicago Cultural Center's annual art exhibitions and events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_EVENT_HOSTED",
+      "Node_2": "Chicago Symphony Orchestra's annual gala and events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_EVENT_HOSTED",
+      "Node_2": "Chicago Shakespeare Theater's annual gala and events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_EVENT_HOSTED",
+      "Node_2": "Chicago Humanities Festival's annual gala and events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

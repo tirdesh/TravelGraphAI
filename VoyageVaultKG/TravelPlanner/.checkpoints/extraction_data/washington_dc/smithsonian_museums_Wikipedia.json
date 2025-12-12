@@ -1,0 +1,129 @@
+{
+  "city": "Washington DC",
+  "place": "Smithsonian Museums",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:37:23.575097",
+  "relationships": [
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1836",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Metro\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Smithsonian Institution",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "United States of America",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Country",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Galleries",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Monument",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Lecture Halls",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building (The Castle)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Museum Galleries",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Museum of Natural History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

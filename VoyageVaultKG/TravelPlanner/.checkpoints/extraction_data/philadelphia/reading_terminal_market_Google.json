@@ -1,0 +1,81 @@
+{
+  "city": "Philadelphia",
+  "place": "Reading Terminal Market",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:20:07.176164",
+  "relationships": [
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Diverse Fare, Housewares & Area Specialties",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Philadelphia City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Mode of Transport",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

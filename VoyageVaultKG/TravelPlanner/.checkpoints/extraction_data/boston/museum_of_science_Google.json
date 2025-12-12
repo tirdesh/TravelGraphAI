@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "Museum of Science",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:12:57.896297",
+  "relationships": [
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Tremont Street Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Massachusetts Institute of Technology (MIT)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Affiliate\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Boston's Cultural Hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Interactive\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "IMAX/3-D Film Showings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Film\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Planetarium Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Educational\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Athenaeum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

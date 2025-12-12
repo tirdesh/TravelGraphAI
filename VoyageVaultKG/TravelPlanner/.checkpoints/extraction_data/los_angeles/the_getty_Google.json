@@ -1,0 +1,65 @@
+{
+  "city": "Los Angeles",
+  "place": "The Getty",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:37:03.698054",
+  "relationships": [
+    {
+      "Node_1": "The Getty",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1974",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John Lautner, Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles County Museum of Art (LACMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in the Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro Expo Line (Red Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"direction\": \"North Hollywood\"}"
+    },
+    {
+      "Node_1": "The Getty",
+      "Relation": "MANAGED_BY",
+      "Node_2": "J. Paul Getty Trust",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

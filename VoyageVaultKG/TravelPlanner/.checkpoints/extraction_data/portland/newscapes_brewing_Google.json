@@ -1,0 +1,161 @@
+{
+  "city": "Portland",
+  "place": "Newscapes Brewing",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:20:17.402709",
+  "relationships": [
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "TYPE",
+      "Node_2": "Pub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland International Airport (PDX)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Craft Beer Culture in Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Impact",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Portland Beer and Food Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Tour",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Pairing Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland International Airport (PDX)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Craft Beer Culture in Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Impact",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Portland Beer and Food Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Tour",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Pairing Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland International Airport (PDX)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Craft Beer Culture in Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Impact",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Portland Beer and Food Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Tour",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Newscapes Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Pairing Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 19
+}

@@ -1,0 +1,137 @@
+{
+  "city": "San Francisco",
+  "place": "Alcatraz Island",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:18:06.196068",
+  "relationships": [
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fisherman's Wharf",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "NaturalFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Yerba Buena Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fort Point",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Presidio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Maritime National Historical Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Presidio of San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay National Wildlife Refuge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay National Estuarine Research Reserve",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay National Recreation Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

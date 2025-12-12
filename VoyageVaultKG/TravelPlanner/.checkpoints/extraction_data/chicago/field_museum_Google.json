@@ -1,0 +1,129 @@
+{
+  "city": "Chicago",
+  "place": "Field Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:50:18.717161",
+  "relationships": [
+    {
+      "Node_1": "Field Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Institute of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining at the Field Food Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"CABIN\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Field Museum of Natural History, Inc.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Natural History Museums of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Group",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Columbus Drive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Tyrannosaurus Rex fossil",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Item",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Shedd Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Lake Shore Drive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago's Cultural District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Group",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Magnificat Center for the Arts and Education",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Educational Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    }
+  ],
+  "relationship_count": 15
+}

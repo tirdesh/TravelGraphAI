@@ -1,0 +1,153 @@
+{
+  "city": "Las Vegas",
+  "place": "Bellagio Hotel & Casino",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:47:19.558481",
+  "relationships": [
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Pools",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Spa",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Pools",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Golf Courses",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Golf Courses",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Golf Courses",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Golf Courses",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MGM Grand",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio All Suite Hotel by Meli\u00e1",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Venetian Resort Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Palace of Auburn Hills",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "T-Mobile Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

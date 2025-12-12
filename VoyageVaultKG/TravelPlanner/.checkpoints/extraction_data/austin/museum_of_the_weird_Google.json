@@ -1,0 +1,73 @@
+{
+  "city": "Austin",
+  "place": "Museum of the Weird",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:30:51.900310",
+  "relationships": [
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"anytime\"}"
+    },
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Partner\"}"
+    },
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Austin's Museum Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Scene",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Austin Convention Center Parking Lot",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of the Weird",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Gift Shop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

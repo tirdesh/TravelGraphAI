@@ -1,0 +1,169 @@
+{
+  "city": "Miami",
+  "place": "The Bass",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:07:31.449696",
+  "relationships": [
+    {
+      "Node_1": "The Bass",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Liberty City",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Overtown",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Goulds",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "South Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "North Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami City Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Pavilion",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Amphitheater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Carousel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Bandshell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Pavilion Amphitheater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Amphitheater Pavilion",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Amphitheater Bandshell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk Amphitheater Pavilion Bandshell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 20
+}

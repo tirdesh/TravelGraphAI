@@ -1,0 +1,81 @@
+{
+  "city": "San Francisco",
+  "place": "de Young Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:12:35.946889",
+  "relationships": [
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "BART (Bay Area Rapid Transit)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Fine Arts Museums of San Francisco (FAMSF)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Owner\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architectural_Style",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

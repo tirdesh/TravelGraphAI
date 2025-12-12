@@ -1,0 +1,145 @@
+{
+  "city": "Chicago",
+  "place": "Navy Pier",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:59:57.825248",
+  "relationships": [
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "OPENED_TO_PUBLIC",
+      "Node_2": "July 15, 1916",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Originally known as the 'Municipal Pier', built by Charles Sumner Frost, a nationally known architect, with a design based on the 1909 Plan of Chicago by Daniel Burnham and Edward H. Bennett\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Charles Sumner Frost",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Polk Bros Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Shakespeare Theater on Navy Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Theater Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Metropolitan Pier and Exposition Authority (MPEA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "REOPENED_IN",
+      "Node_2": "1995",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Redesigned and introduced to the public as a mixed-use venue incorporating retail, dining, entertainment and cultural spaces\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "CTA (Chicago Transit Authority)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"route\": \"29 State\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Boat Tours, Live Theater Performances, Family Attractions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Chicago's second-most visited tourist attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Chicago's largest pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Chicago's largest indoor-outdoor entertainment complex",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Chicago's largest indoor-outdoor entertainment complex, with over 50 acres of shops, restaurants, live theaters, family attractions, parks (including Polk Bros Park), gardens, and exhibition facilities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Chicago's second-most visited tourist attraction, drawing over nine million visitors annually",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Chicago's second-most visited tourist attraction, drawing over nine million visitors annually, one of the top destinations in the Midwestern United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

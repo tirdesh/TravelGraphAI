@@ -1,0 +1,145 @@
+{
+  "city": "Seattle",
+  "place": "Pike Place Market",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:58:46.750523",
+  "relationships": [
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center Garage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"parking\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Fresh Seafood and Produce",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Product",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Street Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center Monorail Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"monorail\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Farmers' Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Festivals and Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center Food Court",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"food court\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Artisan Shops and Boutiques",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center Parking Garage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"parking\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Markets and Flea Markets",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center Food Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"food hall\"}"
+    }
+  ],
+  "relationship_count": 17
+}

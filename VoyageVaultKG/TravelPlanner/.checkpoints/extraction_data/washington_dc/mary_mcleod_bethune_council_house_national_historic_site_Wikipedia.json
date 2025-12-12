@@ -1,0 +1,145 @@
+{
+  "city": "Washington DC",
+  "place": "Mary McLeod Bethune Council House National Historic Site",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:34:28.513406",
+  "relationships": [
+    {
+      "Node_1": "Mary McLeod Bethune Council House National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1943",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Bethune made her home in the townhouse from 1943 to 1955\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "McPherson Square Washington Metro station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 blocks south\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "U Street Metro station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 blocks south\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Logan Circle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles southwest\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "National Council of Negro Women",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Video Presentation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"line\": [\"Blue\", \"Orange\"], \"station_name\": \"McPherson Square\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"line\": [\"Green\"], \"station_name\": \"U Street\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"line\": [\"Green\"], \"station_name\": \"Logan Circle\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Preservation of Black Women's History Archives",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Leadership of African American Women",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Founding of NCNW and Bethune-Cookman University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Memorial to Mary McLeod Bethune in Washington, D.C.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Historic Site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

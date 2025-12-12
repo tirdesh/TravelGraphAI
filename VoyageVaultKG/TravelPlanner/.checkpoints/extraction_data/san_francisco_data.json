@@ -1,0 +1,860 @@
+{
+  "city": "San Francisco",
+  "city_key": "san_francisco",
+  "validation_results": [
+    {
+      "triple": "(Exploratorium, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, NEARBY_ATTRACTION, Deutsches Museum in Munich, Germany)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, NEARBY_ATTRACTION, Piers 15 and 17 on San Francisco's waterfront)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, ESTABLISHED_IN, 1969)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, ASSOCIATED_WITH, San Francisco Foundation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, ASSOCIATED_WITH, University of Colorado physics department)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, OFFERS_ACTIVITY, Community \u03c0 Day event)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Exploratorium, OFFERS_ACTIVITY, Interactive Exhibits and Educational Activities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, NEARBY_ATTRACTION, Castillo de San Joaqu\u00edn)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, NEARBY_ATTRACTION, Fort Mason)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, NEARBY_ATTRACTION, Presidio of San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, MANAGED_BY, National Park Service)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fort Point National Historic Site, ASSOCIATED_WITH, Golden Gate National Recreation Area)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, NEARBY_ATTRACTION, Museum of Modern Art (MoMA))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, MANAGED_BY, Fine Arts Museums of San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, MANAGED_BY, Fine Arts Museums of San Francisco (FAMSF))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, NEAREST_TRANSPORT, BART (Bay Area Rapid Transit))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, FAMOUS_FOR, Observation Tower and Art Collections)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, ARCHITECTURAL_STYLE, Georgian Architecture)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, OFFERS_ACTIVITY, Art Exhibitions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(de Young Museum, OFFERS_ACTIVITY, Observation Tower Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEARBY_ATTRACTION, Golden Gate Bridge)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEARBY_ATTRACTION, Fisherman's Wharf)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEARBY_ATTRACTION, The Presidio)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEARBY_ATTRACTION, The Ferry Building)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEARBY_ATTRACTION, The Embarcadero)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEARBY_ATTRACTION, The Ferry Building Marketplace)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEARBY_ATTRACTION, The San Francisco Museum of Contemporary Art (SFMoCA))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, MANAGED_BY, Fine Arts Museums of San Francisco (FAMSF))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, NEAREST_TRANSPORT, BART (Bay Area Rapid Transit))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Legion of Honor, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, NEARBY_ATTRACTION, Golden Gate Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, NEARBY_ATTRACTION, The Presidio)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, NEARBY_ATTRACTION, The Ferry Building Marketplace)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, NEARBY_ATTRACTION, Aquatic Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, NEARBY_ATTRACTION, California Academy of Sciences)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, NEARBY_ATTRACTION, San Francisco Museum of Modern Art (SFMOMA))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, NEARBY_ATTRACTION, San Francisco Zoo)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, RECOMMENDED_ACTIVITY, Outdoor Activities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, MANAGED_BY, Eventbrite)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Social SF, OFFERS_ACTIVITY, Food Truck Festivals)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Gardens, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Gardens, RECOMMENDED_ACTIVITY, Bird Watching)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Gardens, RECOMMENDED_ACTIVITY, Photography)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Gardens, RECOMMENDED_ACTIVITY, Gardening)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SPARK Gardens, ACCESSIBLE_BY, Bike)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Park Chalet, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Park Chalet, MANAGED_BY, California Department of Parks and Recreation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Park Chalet, CULTURAL_IMPORTANCE, Golden Gate Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Park Chalet, NEAREST_TRANSPORT, San Francisco Bay Bridge)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(tiat, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(tiat, NEARBY_ATTRACTION, The Ferry Building)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(tiat, NEARBY_ATTRACTION, The Embarcadero)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(tiat, DESIGNED_BY, Frank Lloyd Wright)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, NEARBY_ATTRACTION, San Francisco Zoo)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, NEARBY_ATTRACTION, Civic Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, RECOMMENDED_ACTIVITY, Interactive Exhibits)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, RECOMMENDED_ACTIVITY, Art Walks)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, MANAGED_BY, Non-Profit Organization)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, ESTABLISHED_IN, 2000)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(ZERO1: The Art & Technology Network, FAMOUS_FOR, Art and Technology)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Autodesk Gallery, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Autodesk Gallery, TYPE, Art Gallery)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, NEARBY_ATTRACTION, Golden Gate Bridge)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, NEARBY_ATTRACTION, Alcatraz Brewery)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, NEARBY_ATTRACTION, Ferry Terminal)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, NEARBY_ATTRACTION, Marina District)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, NEARBY_ATTRACTION, San Francisco Bay Aquarium)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, NEARBY_ATTRACTION, San Francisco Maritime National Historical Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, NEARBY_ATTRACTION, The Presidio of San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, MANAGED_BY, National Park Service)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, CULTURAL_IMPORTANCE, Notorious prison & once home to Al Capone, now a museum with an audio tour)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Alcatraz Island, ESTABLISHED_IN, 1853)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fisherman's Wharf, NEARBY_ATTRACTION, Alcatraz Island)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, NEARBY_ATTRACTION, Golden Gate Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, NEARBY_ATTRACTION, The Presidio)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, NEARBY_ATTRACTION, San Francisco Bay)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, DESIGNED_BY, Arthur Brown Jr.)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, MANAGED_BY, City of San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, CULTURAL_IMPORTANCE, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, FAMOUS_FOR, Art Deco style)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, OFFERS_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, OFFERS_ACTIVITY, Observation Deck Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, OFFERS_ACTIVITY, Bird Watching)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, OFFERS_ACTIVITY, Bird Watching Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, OFFERS_ACTIVITY, Observation Deck Tours with Parrots and Birds)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Coit Tower, OFFERS_ACTIVITY, WPA Murals Tour)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, NEARBY_ATTRACTION, The California Academy of Sciences)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, NEARBY_ATTRACTION, The de Young Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, NEARBY_ATTRACTION, The Japanese Tea Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, NEARBY_ATTRACTION, The San Francisco Botanical Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, RECOMMENDED_ACTIVITY, Picnics)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, MANAGED_BY, San Francisco Recreation and Parks Department)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Park, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, NEARBY_ATTRACTION, San Francisco Bay)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, DESIGNED_BY, Joseph Strauss, Leon Moisseiff, Irving Morrow and Charles Ellis)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, RECOMMENDED_ACTIVITY, Pedestrian and Bicycle Traffic)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, RECOMMENDED_ACTIVITY, Sunset Viewing)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, CULTURAL_IMPORTANCE, California, United States)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, CULTURAL_IMPORTANCE, San Francisco, United States)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, ESTABLISHED_IN, 1937)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Golden Gate Bridge, FAMOUS_FOR, Iconic Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fisherman's Wharf, LOCATED_IN, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fisherman's Wharf, NEARBY_ATTRACTION, The Embarcadero)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fisherman's Wharf, CULTURAL_IMPORTANCE, San Francisco)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fisherman's Wharf, ACCESSIBLE_BY, BART (Bay Area Rapid Transit))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    }
+  ],
+  "stats": {
+    "nodes": 1921,
+    "edges": 2408,
+    "nodes_added": 1,
+    "edges_added": 19
+  },
+  "saved_at": "2025-12-02T09:10:44.024110"
+}

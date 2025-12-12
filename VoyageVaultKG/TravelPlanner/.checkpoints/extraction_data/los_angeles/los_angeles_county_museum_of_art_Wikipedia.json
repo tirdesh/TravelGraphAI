@@ -1,0 +1,145 @@
+{
+  "city": "Los Angeles",
+  "place": "Los Angeles County Museum of Art",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:35:52.630966",
+  "relationships": [
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chatsworth Reservoir",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Los Angeles County Department of Arts and Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Manager\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Fernando Valley",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Santa Susana Field Laboratory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chatsworth Historical Society Archive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "California State Parks Dept.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chatsworth Neighborhood Council Office",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chatsworth Historical Society Archive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Fernando Valley Historical Society",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chatsworth Historical Society Archive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "California State Parks Dept.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chatsworth Historical Society Archive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

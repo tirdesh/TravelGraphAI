@@ -1,0 +1,145 @@
+{
+  "city": "Los Angeles",
+  "place": "Runyon Canyon Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:33:55.073719",
+  "relationships": [
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Los Angeles Department of Recreation and Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood Hills",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Santa Monica Mountains National Recreation Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Santa Monica Mountains Conservancy",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fuller Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mulholland Drive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Vista Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Patrizio Mansion",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Santa Monica Mountains Conservancy",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Department of Recreation and Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood Hills",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Santa Monica Mountains National Recreation Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

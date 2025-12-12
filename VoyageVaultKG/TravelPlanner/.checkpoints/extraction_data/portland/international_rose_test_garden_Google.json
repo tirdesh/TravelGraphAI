@@ -1,0 +1,57 @@
+{
+  "city": "Portland",
+  "place": "International Rose Test Garden",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:16:16.974552",
+  "relationships": [
+    {
+      "Node_1": "International Rose Test Garden",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "International Rose Test Garden",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1917",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "International Rose Test Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "International Rose Test Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "International Rose Test Garden",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Portland Parks & Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "International Rose Test Garden",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Rose Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

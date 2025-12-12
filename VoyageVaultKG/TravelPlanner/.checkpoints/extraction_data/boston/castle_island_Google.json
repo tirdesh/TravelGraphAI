@@ -1,0 +1,57 @@
+{
+  "city": "Boston",
+  "place": "Castle Island",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:37:06.636667",
+  "relationships": [
+    {
+      "Node_1": "Castle Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fort Independence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beach Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Massachusetts Bay Transportation Authority (MBTA) - Silver Line T",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Public Transit\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Massachusetts Department of Conservation and Recreation (DCR)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Beach and Picnic Areas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

@@ -1,0 +1,153 @@
+{
+  "city": "Boston",
+  "place": "Old South Meeting House",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:32:47.819563",
+  "relationships": [
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1729",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "State Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Downtown Crossing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Park Street (subway station)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Visits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"fee_required\": true}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Boston Tea Party",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"year_occurred\": 1773}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Old South Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Boston Landmarks Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "OrganizationalBody",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours (summer)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston National Historical Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Copley Square (Back Bay)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Site (Griffin's Wharf)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Bostonian Society",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours (year-round)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Exhibits (year-round)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Revolutionary Spaces (management organization)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Second Oldest Establishment in the United States (claimed)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Fact",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

@@ -1,0 +1,49 @@
+{
+  "city": "Seattle",
+  "place": "Storyville Coffee Pike Place",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:50:09.734491",
+  "relationships": [
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2006",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Corner Market building at Pike Place Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Pike Place Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 5
+}

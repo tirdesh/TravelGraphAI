@@ -1,0 +1,57 @@
+{
+  "city": "San Francisco",
+  "place": "Fort Point National Historic Site",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:11:52.060269",
+  "relationships": [
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cannon Drills & Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bike\"}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

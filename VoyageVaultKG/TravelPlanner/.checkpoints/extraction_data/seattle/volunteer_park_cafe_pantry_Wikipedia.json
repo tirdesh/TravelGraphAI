@@ -1,0 +1,113 @@
+{
+  "city": "Seattle",
+  "place": "Volunteer Park Cafe & Pantry",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:47:21.974005",
+  "relationships": [
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1904",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"c.\\u20091904\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "MANAGED_BY",
+      "Node_2": "James DeSarno",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Owner\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Crystal Chiu",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Pastry Chef\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Melissa Johnson",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Manager\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Great Pie Daily, Refreshing Libations, Stellar Hangover-Cure Style Brunch",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Service",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Avocado Toast with Za'atar, Egg and Cheese Sandwiches, Matzo Ball Soup, Israeli Couscous Salad, Cakes, Cookies, Rotating Seasonal Pastries",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Menu Item",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Preserved Blueberries, Vegan Chocolate, Canned Tomatoes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Product",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Boat Tours (summer season)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 13
+}

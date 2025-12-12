@@ -1,0 +1,57 @@
+{
+  "city": "New York",
+  "place": "The Shed",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:17:30.822855",
+  "relationships": [
+    {
+      "Node_1": "The Shed",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Non-Profit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"The Shed Foundation\"}"
+    },
+    {
+      "Node_1": "The Shed",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Artisan Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

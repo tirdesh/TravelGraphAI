@@ -1,0 +1,137 @@
+{
+  "city": "Austin",
+  "place": "South by Southwest",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:36:02.979868",
+  "relationships": [
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Austin Convention and Visitors Bureau",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"importance_level\": \"significant\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Live Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Zilker Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The University of Texas at Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Blanton Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Texas State Capitol",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government_Building",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Bullock Texas State History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Texas State Capitol Grounds",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

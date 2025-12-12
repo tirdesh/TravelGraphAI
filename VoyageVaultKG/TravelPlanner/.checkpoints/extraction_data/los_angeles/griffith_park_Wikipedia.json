@@ -1,0 +1,193 @@
+{
+  "city": "Los Angeles",
+  "place": "Griffith Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:31:51.544715",
+  "relationships": [
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "COVERS_AREA_OF",
+      "Node_2": "4310 acres (1740 ha)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "AreaOfLand",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "CHARACTERIZED_AS",
+      "Node_2": "Urban Wilderness",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Characterization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "DONATED_TO",
+      "Node_2": "City of Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GovernmentBody",
+      "Attributes": "{\"date\": \"December 16, 1896\"}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Waterway",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fern Dell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ferndell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "MuseumOrPark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Autry Museum of the American West",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "MuseumOrPark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood Sign",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Van Nujs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Los Angeles Recreation and Parks Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "FilmAppearances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{\"feature_list\": [\"Untitled (How Could This Happen to Me?)\", \"Adam-12\", \"Remington Steele\", \"Salute Your Shorts\", \"Full House\"]}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Guard Air Service Aerodrome",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "MilitaryInstallation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Gene Autry Wester Village",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Zoo Parking Lot",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Fire Department Historical Archive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalArchive",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Department of Recreation & Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GovernmentBody",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Historic-Cultural Monuments in Hollywood, Los Feliz and Griffith Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalCulturalMonument",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of parks in Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Daan Forest Park, Taipei, Taiwan (Republic of China)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Royal National City Park, Stockholm, Sweden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Stanley Park, Vancouver, British Columbia, Canada",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 23
+}

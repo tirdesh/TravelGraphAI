@@ -1,0 +1,153 @@
+{
+  "city": "Boston",
+  "place": "Faneuil Hall Marketplace",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:31:48.363107",
+  "relationships": [
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1742",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Opened in 1742\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Government Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Dock Square",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus, T (subway)\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Boston National Historical Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"relationship\": \"part of\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Freedom Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Tourist Route",
+      "Attributes": "{\"relationship\": \"stop\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "The Cradle of Liberty",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{\"description\": \"sometimes referred to as 'the Cradle of Liberty'\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Slavery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Issue",
+      "Attributes": "{\"association\": \"ties to slavery\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Abolitionists",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Group",
+      "Attributes": "{\"association\": \"met at the hall in the 1830s\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Ancient and Honorable Artillery Company of Massachusetts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Organization",
+      "Attributes": "{\"association\": \"headquarters located on the fourth floor\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Boston Landmarks Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"association\": \"designated a local Boston Landmark\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Register of Historic Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Registry",
+      "Attributes": "{\"association\": \"added to the National Register of Historic Places\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government Agency",
+      "Attributes": "{\"association\": \"part of Boston National Historical Park\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Freedom Trail Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"association\": \"part of the Freedom Trail\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Boston Landmarks Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"association\": \"designated a National Historic Landmark\"}"
+    }
+  ],
+  "relationship_count": 18
+}

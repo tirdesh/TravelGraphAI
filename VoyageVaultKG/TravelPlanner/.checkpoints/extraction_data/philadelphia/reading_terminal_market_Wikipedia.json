@@ -1,0 +1,193 @@
+{
+  "city": "Philadelphia",
+  "place": "Reading Terminal Market",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:19:52.551457",
+  "relationships": [
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "F. H. Kimbal",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Market East, Philadelphia, Pennsylvania",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tasting Extravaganza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Breaking Bread, Breaking Barriers: Food as a Bridge to Cultural Understanding series",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Community Gathering Benefiting Local Syrian Refugees",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Pennsylvania Convention Center Authority",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Philbert the Pig",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours (summer season)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Man v. Food (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Adam Richman's Best Sandwich in America (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guilty Pleasures (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bizarre Foods with Andrew Zimmern (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Fresh Produce, Meats, Fish, Artisan Cheese, Groceries, Ice Cream, Flowers, Grilled Cheese, Baked Goods, Smoothies, Crafts, Books, Clothing, Specialty and Ethnic Foods",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Vendors of Pennsylvania Dutch descent, a small but significant minority",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Refrigerated Storage Area for Vendor Use (in the basement)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Beer Tasting Extravaganza, Breaking Bread, Breaking Barriers: Food as a Bridge to Cultural Understanding series, Community Gathering Benefiting Local Syrian Refugees",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours (summer season)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Man v. Food (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Adam Richman's Best Sandwich in America (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guilty Pleasures (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reading Terminal Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Bizarre Foods with Andrew Zimmern (TV show)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 23
+}

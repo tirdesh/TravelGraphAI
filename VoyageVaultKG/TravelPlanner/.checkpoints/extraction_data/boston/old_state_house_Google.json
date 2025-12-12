@@ -1,0 +1,57 @@
+{
+  "city": "Boston",
+  "place": "Old State House",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:35:00.147157",
+  "relationships": [
+    {
+      "Node_1": "Old State House",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Boston Tourism Board",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Colonial History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Philadelphia",
+  "place": "Elfreth's Alley Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:14:10.849222",
+  "relationships": [
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "F\u00eate Day Celebration",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Deck the Alley Holiday Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Elfreth's Alley Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic American Buildings Survey (HABS) No. PA-1413, 'Jeremiah Elfreth House'",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of National Historic Landmarks in Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Register of Historic Places listings in Center City, Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic American Buildings Survey (HABS) No. PA-1103, 'Elfreth's Alley (Houses)'",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "F\u00eate Day Celebration",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Deck the Alley Holiday Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Elfreth's Alley Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Support\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic American Buildings Survey (HABS) No. PA-1413, 'Jeremiah Elfreth House'",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"role\": \"Preservation\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of National Historic Landmarks in Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{\"role\": \"Listing\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Register of Historic Places listings in Center City, Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{\"role\": \"Listing\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic American Buildings Survey (HABS) No. PA-1103, 'Elfreth's Alley (Houses)'",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"role\": \"Preservation\"}"
+    }
+  ],
+  "relationship_count": 17
+}

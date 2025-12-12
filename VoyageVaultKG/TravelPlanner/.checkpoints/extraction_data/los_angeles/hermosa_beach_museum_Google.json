@@ -1,0 +1,153 @@
+{
+  "city": "Los Angeles",
+  "place": "Hermosa Beach Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:28:38.509784",
+  "relationships": [
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Pier Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Historical Society of Hermosa Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Historical Society of Hermosa Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Local Heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Local Heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pier Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Photography Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Pier Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historical Society of Hermosa Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Historical Society of Hermosa Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Local Heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Local Heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Hermosa Beach Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pier Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

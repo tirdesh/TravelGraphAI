@@ -1,0 +1,161 @@
+{
+  "city": "Atlanta",
+  "place": "Ponce City Market",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:32:25.208038",
+  "relationships": [
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Virginia Highland neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Midtown neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old Fourth Ward neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Poncey-Highland neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "BeltLine",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Infrastructure",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Dancing Goats Coffee Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Suzuki School",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Suzuki School",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "athenahealth",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Dancing Goats Coffee Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Suzuki School",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "athenahealth",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Dancing Goats Coffee Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Suzuki School",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "athenahealth",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Dancing Goats Coffee Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Suzuki School",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "athenahealth",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

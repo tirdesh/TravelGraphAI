@@ -1,0 +1,129 @@
+{
+  "city": "Los Angeles",
+  "place": "Runyon Canyon Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:34:17.064735",
+  "relationships": [
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "People Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Off-Leash Dog Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hiking Trails",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Sweeping City Views",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Desert View Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles River Walk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Harbor",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Harbor Walk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Harbor Walk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Runyon Canyon Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Harbor Walk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Nashville",
+  "place": "Robert's Western World",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:47:23.878864",
+  "relationships": [
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lower Broadway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Traditional Country Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Jesse Lee Jones and Emily Ann Jones",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Brazilbilly House Band",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "C. F. Martin & Company",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bluegrass Music Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Food and Drink Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Country Music Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Steel Guitar Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Bluegrass Music Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Country Music Performances by BR549",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Country Music Performances by George Strait, Faith Hill and Tim McGraw",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Robert's Western World",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Country Music Performances by Jesse Lee Jones and Emily Ann Jones",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 17
+}

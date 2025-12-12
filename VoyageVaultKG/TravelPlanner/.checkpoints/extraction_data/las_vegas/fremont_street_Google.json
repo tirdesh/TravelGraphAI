@@ -1,0 +1,177 @@
+{
+  "city": "Las Vegas",
+  "place": "Fremont Street",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:02:25.868570",
+  "relationships": [
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention and Visitors Authority",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Tropicana Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 21
+}

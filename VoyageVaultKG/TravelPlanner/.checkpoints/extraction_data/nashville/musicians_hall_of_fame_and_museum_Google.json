@@ -1,0 +1,145 @@
+{
+  "city": "Nashville",
+  "place": "Musicians Hall of Fame and Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:44:13.158755",
+  "relationships": [
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Music City Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nashville Convention & Visitors Corporation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "American recorded music history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Music tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Musicians Hall of Fame and Museum",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bicentennial Capitol Mall State Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nashville Convention & Visitors Corporation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "American recorded music history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Music tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

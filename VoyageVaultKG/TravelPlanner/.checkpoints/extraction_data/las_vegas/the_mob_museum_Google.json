@@ -1,0 +1,81 @@
+{
+  "city": "Las Vegas",
+  "place": "The Mob Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:45:25.933284",
+  "relationships": [
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Non-Profit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"Museum of the Mob\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historical Site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Site",
+      "Attributes": "{\"context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Mob History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{\"context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Mob Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

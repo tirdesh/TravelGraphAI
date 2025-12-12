@@ -1,0 +1,145 @@
+{
+  "city": "San Francisco",
+  "place": "tiat",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:16:33.648937",
+  "relationships": [
+    {
+      "Node_1": "tiat",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "TYPE",
+      "Node_2": "Art Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "tiat",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

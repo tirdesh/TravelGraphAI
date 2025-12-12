@@ -1,0 +1,153 @@
+{
+  "city": "Atlanta",
+  "place": "Martin Luther King, Jr. National Historical Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:26:08.091103",
+  "relationships": [
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1980",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"first established on October 10, 1980\"}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ebenezer Baptist Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "I Have a Dream International World Peace Rose Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "International Civil Rights Walk of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Museum Visit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Interpretation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement History Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Speakers",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Memorials",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Artifacts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Documentaries",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Exhibits and Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Memorials and Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King, Jr. National Historical Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Civil Rights Movement Speakers and Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

@@ -1,0 +1,129 @@
+{
+  "city": "San Francisco",
+  "place": "Fort Point National Historic Site",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:11:41.391329",
+  "relationships": [
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Golden Gate National Recreation Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Area",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Presidio of San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alcatraz Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Castillo de San Joaqu\u00edn",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fort Mason",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Castillo de San Joaqu\u00edn",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Castillo de San Joaqu\u00edn",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Castillo de San Joaqu\u00edn",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fort Point National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Castillo de San Joaqu\u00edn",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

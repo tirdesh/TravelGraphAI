@@ -1,0 +1,65 @@
+{
+  "city": "Denver",
+  "place": "Four Mile Historic Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:45:40.273420",
+  "relationships": [
+    {
+      "Node_1": "Four Mile Historic Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Four Mile Historic Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Four Mile Historic Park",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Four Mile Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Eleven Mile State Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Four Mile Historic Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Four Mile Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Eleven Mile Canyon Recreation Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Four Mile Historic Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Water",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

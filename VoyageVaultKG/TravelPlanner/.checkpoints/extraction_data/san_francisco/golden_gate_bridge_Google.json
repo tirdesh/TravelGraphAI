@@ -1,0 +1,81 @@
+{
+  "city": "San Francisco",
+  "place": "Golden Gate Bridge",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:21:20.172473",
+  "relationships": [
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1887",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Engineer",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alcatraz Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Sunset Viewing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Iconic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"description\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "BART Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

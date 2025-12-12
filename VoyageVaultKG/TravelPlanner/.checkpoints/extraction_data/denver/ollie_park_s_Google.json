@@ -1,0 +1,153 @@
+{
+  "city": "Denver",
+  "place": "Ollie & Park's",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:51:03.529842",
+  "relationships": [
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnics",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Fishing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Kayaking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Camping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Snowboarding",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Ice Skating",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Skiing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Snowshoeing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Fishing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Ollie & Park's",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    }
+  ],
+  "relationship_count": 18
+}

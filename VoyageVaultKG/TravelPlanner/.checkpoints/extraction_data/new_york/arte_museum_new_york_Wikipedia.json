@@ -1,0 +1,81 @@
+{
+  "city": "New York",
+  "place": "Arte Museum New York",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:23:32.589921",
+  "relationships": [
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Subway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"line\": \"BMT Broadway Line\"}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"name\": \"Times Square - 42nd Street\"}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art and Culture in New York City",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "New York City Department of Cultural Affairs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "REOPENED_IN",
+      "Node_2": "September 2025",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Arte Museum New York",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Art Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

@@ -1,0 +1,57 @@
+{
+  "city": "Washington DC",
+  "place": "International Spy Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:36:35.199255",
+  "relationships": [
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "TYPE",
+      "Node_2": "Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "L'Enfant Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visiting Nearby Landmarks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any season\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation Mode",
+      "Attributes": "{\"mode\": \"Metro\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Spyware Museum Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

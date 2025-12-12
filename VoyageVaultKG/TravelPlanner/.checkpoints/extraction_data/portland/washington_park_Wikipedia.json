@@ -1,0 +1,177 @@
+{
+  "city": "Portland",
+  "place": "Washington Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:20:56.332231",
+  "relationships": [
+    {
+      "Node_1": "Washington Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "COVERS_AREA_OF",
+      "Node_2": "458 acres (185 hectares)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Area",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Oregon Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"64 acres (26 ha)\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hoyt Arboretum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"153 acres (62 ha)\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wildwood Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Trail",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Oregon Vietnam Veterans Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Memorial",
+      "Attributes": "{\"distance\": \"nearby\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 2",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 3",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 4",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 5",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 6",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 7",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 8",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 9",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 10",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 11",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 12",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 13",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 14",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 15",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 21
+}

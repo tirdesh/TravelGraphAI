@@ -1,0 +1,153 @@
+{
+  "city": "Seattle",
+  "place": "Seattle Center",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:54:46.535287",
+  "relationships": [
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Space Needle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "SeaTac Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Airport",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"historical_significance\": \"community events complex\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode_of_transport\": \"bus, light rail\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Underground",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Seattle Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chihuly Garden and Glass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

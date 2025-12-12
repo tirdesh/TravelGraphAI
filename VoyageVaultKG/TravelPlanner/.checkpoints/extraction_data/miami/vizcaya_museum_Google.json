@@ -1,0 +1,65 @@
+{
+  "city": "Miami",
+  "place": "Vizcaya Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:17:43.924261",
+  "relationships": [
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "circa-1914",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coral Gables",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Vizcaya Museum Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 7
+}

@@ -1,0 +1,916 @@
+{
+  "city": "Atlanta",
+  "city_key": "atlanta",
+  "validation_results": [
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, NEARBY_ATTRACTION, Ebenezer Baptist Church)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, NEARBY_ATTRACTION, International Civil Rights Walk of Fame)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, RECOMMENDED_ACTIVITY, Museum Visit)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, RECOMMENDED_ACTIVITY, Civil Rights Movement Interpretation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, RECOMMENDED_ACTIVITY, Civil Rights Movement History Tour)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, RECOMMENDED_ACTIVITY, Civil Rights Movement Exhibits)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, RECOMMENDED_ACTIVITY, Civil Rights Movement Artifacts)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, RECOMMENDED_ACTIVITY, Civil Rights Movement Exhibitions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King, Jr. National Historical Park, MANAGED_BY, National Park Service)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, NEARBY_ATTRACTION, High Museum of Art)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, NEARBY_ATTRACTION, Margaret Mitchell House & Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, NEARBY_ATTRACTION, Tullie Smith House)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, RECOMMENDED_ACTIVITY, Historical Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, MANAGED_BY, Atlanta History Center Foundation)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, CULTURAL_IMPORTANCE, Preservation and study of Atlanta's history)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, NEAREST_TRANSPORT, Paces Ferry Road Station)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, FAMOUS_FOR, Antebellum South Exhibits)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, OFFERS_ACTIVITY, Historical Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta History Center, OFFERS_ACTIVITY, Guided Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, NEARBY_ATTRACTION, Atlanta History Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, Atlanta History Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, DESIGNED_BY, Frank Lloyd Wright)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, DESIGNED_BY, Graham Gund Architects)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, RECOMMENDED_ACTIVITY, Family Activity Days)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, RECOMMENDED_ACTIVITY, Hands-on Educational Activities)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, RECOMMENDED_ACTIVITY, Interactive Conversations)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, RECOMMENDED_ACTIVITY, Lectures)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, RECOMMENDED_ACTIVITY, Live Music)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, RECOMMENDED_ACTIVITY, Storytelling)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, RECOMMENDED_ACTIVITY, Workshops)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, MANAGED_BY, Georgia Institute of Technology)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, CULTURAL_IMPORTANCE, Atlanta's Cultural Scene)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fernbank Museum | 3D Theater | Forest, OFFERS_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Illusions, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Illusions, NEARBY_ATTRACTION, Atlanta Botanical Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Illusions, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Illusions, MANAGED_BY, Atlanta Convention & Visitors Bureau)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Illusions, NEAREST_TRANSPORT, Metro Atlanta MARTA)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, NEARBY_ATTRACTION, High Museum of Art)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, NEARBY_ATTRACTION, Piedmont Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, DESIGNED_BY, Frank Lloyd Wright)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, MANAGED_BY, Atlanta Botanical Garden Association)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Bird Watching Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Children's Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Fuqua Conservatory)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Fuqua Orchid Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Gardenhouse)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Imaginary Worlds: Plants Larger than Life)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Atlanta Botanical Garden, OFFERS_ACTIVITY, Photography Workshops and Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, NEARBY_ATTRACTION, Atlanta Botanical Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, Atlanta Botanical Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, Georgia Aquarium)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, High Museum of Art)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, Atlanta Convention Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, Atlanta Symphony Hall)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, Georgia World Celebration Exposition Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, NEARBY_ATTRACTION, Ponce de Leon Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, RECOMMENDED_ACTIVITY, Dining Experience)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, ESTABLISHED_IN, 1945)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Mary Mac's Tea Room, TYPE, American Restaurant)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, NEARBY_ATTRACTION, BeltLine)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, NEARBY_ATTRACTION, Midtown neighborhood)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, NEARBY_ATTRACTION, Poncey-Highland neighborhood)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, NEARBY_ATTRACTION, The Suzuki School)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, MANAGED_BY, Atlanta Development Authority (ADA))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, NEAREST_TRANSPORT, Metro Atlanta MARTA)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, ARCHITECTURAL_STYLE, Georgian Architecture)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, OFFERS_ACTIVITY, Food and Drink)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Ponce City Market, TYPE, Shopping Mall)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Unexpected Atlanta, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Unexpected Atlanta, NEARBY_ATTRACTION, Peachtree Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Unexpected Atlanta, MANAGED_BY, Atlanta Convention & Visitors Bureau)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Unexpected Atlanta, ACCESSIBLE_BY, Wheelchair Accessible)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Unexpected Atlanta, ARCHITECTURAL_STYLE, Art Deco Architecture)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SkyView Atlanta, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(SkyView Atlanta, NEARBY_ATTRACTION, Centennial Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Illuminarium Atlanta, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Illuminarium Atlanta, DESIGNED_BY, Frank Lloyd Wright)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(World of Coca-Cola, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(World of Coca-Cola, NEARBY_ATTRACTION, Centennial Olympic Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(World of Coca-Cola, MANAGED_BY, Coca-Cola Company)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(World of Coca-Cola, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Georgia Aquarium, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Georgia Aquarium, NEARBY_ATTRACTION, Centennial Olympic Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Georgia Aquarium, NEARBY_ATTRACTION, Peachtree Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Georgia Aquarium, NEARBY_ATTRACTION, Coca-Cola Plaza)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Georgia Aquarium, RECOMMENDED_ACTIVITY, Aquarium Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, NEARBY_ATTRACTION, Georgia Aquarium)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, FAMOUS_FOR, Georgia Aquarium, World of Coca-Cola, Center for Civil and Human Rights)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, MANAGED_BY, Coca-Cola Company)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Aquarium of the Pacific Northwest)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Centennial Olympic Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Centennial Olympic Park, Luckie Marietta district)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Centennial Olympic Park, Luckie Marietta district, Nearby Landmarks and Attractions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Civil Rights Learning Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Coca-Cola Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Coca-Cola Olympic City)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Coca-Cola Olympic City, World of Coca-Cola, Center for Civil and Human Rights)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Coca-Cola Olympic City, World of Coca-Cola, Center for Civil and Human Rights, Nearby Landmarks and Attractions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Georgia Aquarium, Center for Civil and Human Rights)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Georgia Aquarium, World of Coca-Cola, Center for Civil and Human Rights)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Green Space)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Luckie Marietta district)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, Nearby Landmarks and Attractions)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, NEARBY_ATTRACTION, World of Coca-Cola, Center for Civil and Human Rights)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Pemberton Place, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, NEARBY_ATTRACTION, Aquatic Center)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, RECOMMENDED_ACTIVITY, Picnics)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, RECOMMENDED_ACTIVITY, Summer Music Concerts)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, MANAGED_BY, Georgia World Congress Center Authority)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, CONSTRUCTED_USING, Bricks)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, ESTABLISHED_IN, 1996)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Centennial Olympic Park, ASSOCIATED_WITH, Atlanta Convention and Visitors Bureau)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King Jr. National Historic Site, LOCATED_IN, Atlanta)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King Jr. National Historic Site, NEARBY_ATTRACTION, Ebenezer Baptist Church)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King Jr. National Historic Site, NEARBY_ATTRACTION, Sweet Auburn community)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King Jr. National Historic Site, NEARBY_ATTRACTION, Our Lady of Lourdes Catholic Church)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King Jr. National Historic Site, NEARBY_ATTRACTION, Atlanta Baptist Preparatory Institute site)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King Jr. National Historic Site, MANAGED_BY, National Park Service)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Martin Luther King Jr. National Historic Site, ESTABLISHED_IN, 1980)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    }
+  ],
+  "stats": {
+    "nodes": 1940,
+    "edges": 2437,
+    "nodes_added": 20,
+    "edges_added": 48
+  },
+  "saved_at": "2025-12-02T09:17:08.870189"
+}

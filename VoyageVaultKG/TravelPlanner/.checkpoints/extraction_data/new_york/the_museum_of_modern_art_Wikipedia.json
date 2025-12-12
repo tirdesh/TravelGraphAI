@@ -1,0 +1,185 @@
+{
+  "city": "New York",
+  "place": "The Museum of Modern Art",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:21:04.142900",
+  "relationships": [
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1929",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"conceived in 1929 by Abby Aldrich Rockefeller, Lillie P. Bliss, and Mary Quinn Sullivan\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Philip L. Goodwin and Edward Durell Stone",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Museum of Natural History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping in Midtown Manhattan",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Central Park Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Central Park Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Central Park Conservatory Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Central Park Conservatory Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Grand Central Terminal",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping at Grand Central Terminal",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Metropolitan Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking at Metropolitan Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "St. Patrick's Cathedral",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking at St. Patrick's Cathedral",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "New York Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking at New York Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Brooklyn Bridge Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking at Brooklyn Bridge Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    }
+  ],
+  "relationship_count": 22
+}

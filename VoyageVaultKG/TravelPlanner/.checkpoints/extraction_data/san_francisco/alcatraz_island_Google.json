@@ -1,0 +1,185 @@
+{
+  "city": "San Francisco",
+  "place": "Alcatraz Island",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:18:42.188140",
+  "relationships": [
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Notorious prison & once home to Al Capone, now a museum with an audio tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Description",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ferry Terminal",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Ferry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Notorious prison & once home to Al Capone, now a museum with an audio tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Description",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "REOPENED_IN",
+      "Node_2": "1973",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1853",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fisherman's Wharf",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "AT&T Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"4 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alley Cat Cafe",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fisherman's Wharf Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fisherman's Wharf Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alcatraz Brewery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fisherman's Wharf Fish Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ferry Building Fish Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Alcatraz Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ferry Building Fish Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 22
+}

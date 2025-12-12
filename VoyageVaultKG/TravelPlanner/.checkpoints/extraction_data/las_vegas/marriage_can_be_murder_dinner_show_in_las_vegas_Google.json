@@ -1,0 +1,161 @@
+{
+  "city": "Las Vegas",
+  "place": "Marriage Can Be Murder Dinner Show in Las Vegas",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:49:26.696844",
+  "relationships": [
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "TYPE_OF_SHOW",
+      "Node_2": "Comedy Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://marriagecanbemurder.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 7:00\u2009\u2013\u20099:00\u202fPM; Tuesday: 7:00\u2009\u2013\u20099:00\u202fPM; Wednesday: 7:00\u2009\u2013\u20099:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.5/5.0 with 507 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "3700 West Flamingo Road, Las Vegas, NV 89118, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_TYPE",
+      "Node_2": "Comedy Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_PLOT",
+      "Node_2": "Comedy Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_FEATURES",
+      "Node_2": "Interactive show with a comedic murder-mystery plot",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_DURATION",
+      "Node_2": "Not specified in the text, but typically a dinner show lasts around 3 hours.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_PRICE",
+      "Node_2": "Not specified in the text, but typically dinner shows cost around $50-$70 per person.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_AUDIENCE",
+      "Node_2": "Adults and families with children are welcome.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_TIME_OF_YEAR",
+      "Node_2": "Not specified in the text, but typically a dinner show runs year-round.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_TIME_OF_DAY",
+      "Node_2": "Monday: 7:00\u2009\u2013\u20099:00\u202fPM; Tuesday: 7:00\u2009\u2013\u20099:00\u202fPM; Wednesday: 7:00\u2009\u2013\u20099:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_DURATION",
+      "Node_2": "3 hours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_PRICE",
+      "Node_2": "$50-$70 per person",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_AUDIENCE",
+      "Node_2": "Adults and families with children are welcome.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_TIME_OF_YEAR",
+      "Node_2": "Year-round",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "HAS_SHOW_TIME_OF_DAY",
+      "Node_2": "Monday: 7:00\u2009\u2013\u20099:00\u202fPM; Tuesday: 7:00\u2009\u2013\u20099:00\u202fPM; Wednesday: 7:00\u2009\u2013\u20099:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

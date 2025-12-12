@@ -1,0 +1,153 @@
+{
+  "city": "Miami",
+  "place": "Lummus Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:06:53.908114",
+  "relationships": [
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ocean Dr",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Swimming",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beach Volleyball",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

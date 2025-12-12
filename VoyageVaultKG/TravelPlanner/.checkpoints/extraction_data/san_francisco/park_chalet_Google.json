@@ -1,0 +1,97 @@
+{
+  "city": "San Francisco",
+  "place": "Park Chalet",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:16:05.894768",
+  "relationships": [
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "MANAGED_BY",
+      "Node_2": "California Department of Parks and Recreation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"historical_context\": \"part of Golden Gate Park\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cable Cars",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "BART (Bay Area Rapid Transit)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "San Francisco Bay Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Park Chalet",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cal-New American cuisine",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 11
+}

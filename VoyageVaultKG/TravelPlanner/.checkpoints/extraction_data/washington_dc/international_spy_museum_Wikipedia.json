@@ -1,0 +1,105 @@
+{
+  "city": "Washington DC",
+  "place": "International Spy Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:36:24.426768",
+  "relationships": [
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2002",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened in 2002\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "RELOCATED_TO",
+      "Node_2": "L'Enfant Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Location",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "OPENED_IN",
+      "Node_2": "2019-05-12",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Date",
+      "Attributes": "{\"historical_context\": \"reopened to the public on May 12, 2019\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Penn Quarter neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Location",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "District of Columbia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"historical_context\": \"part of the ongoing rejuvenation of Penn Quarter\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Educational and cultural programs for students, adults, and families",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "History of espionage and intelligence field",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"historical_context\": \"holds the largest collection of international espionage artifacts on public display\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Collection of espionage artifacts and historical photographs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "L'Enfant Plaza building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Location",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "International Spy Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Non-profit enterprise",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

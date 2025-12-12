@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "Boston National Historical Park - Charlestown Navy Yard",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:30:48.805985",
+  "relationships": [
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "USS Constitution Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "USS Constitution Museum tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Freedom Trail Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided tours of the Freedom Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old North Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical reenactments at Old North Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Faneuil Hall Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping and dining at Faneuil Hall Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old South Meeting House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guided tours of the Old South Meeting House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old State House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guided tours of the Old State House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paul Revere House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guided tours of the Paul Revere House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 17
+}

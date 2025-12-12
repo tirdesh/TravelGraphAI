@@ -1,0 +1,169 @@
+{
+  "city": "San Francisco",
+  "place": "ZERO1: The Art & Technology Network",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:17:12.385541",
+  "relationships": [
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2000",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"by Andrea Cunningham\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Civic Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Walks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bike\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco's Cultural Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Scene",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "MANAGED_BY",
+      "Node_2": "U.S. State Department's Bureau of Educational and Cultural Affairs (ECA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "American Arts Incubator",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Program",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Museum of Modern Art (SFMOMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Interactive Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bike\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco's Cultural Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Scene",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "MANAGED_BY",
+      "Node_2": "U.S. State Department's Bureau of Educational and Cultural Affairs (ECA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "American Arts Incubator",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Program",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Interactive Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bike\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco's Cultural Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Scene",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "MANAGED_BY",
+      "Node_2": "U.S. State Department's Bureau of Educational and Cultural Affairs (ECA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "American Arts Incubator",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Program",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 20
+}

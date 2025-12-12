@@ -1,0 +1,105 @@
+{
+  "city": "Austin",
+  "place": "Texas Music Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:23:20.670668",
+  "relationships": [
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1936",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John F. Staub, Paul Cret",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The University of Texas at Austin Campus",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "History Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Buses\"}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The University of Texas at Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Austin, Texas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"significance\": \"Best of Austin award winner\"}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Exhibits on Texas History, Anthropology, Geography and Ethnography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "CLOSED_IN",
+      "Node_2": "2022",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"reason\": \"for extensive renovations\"}"
+    },
+    {
+      "Node_1": "Texas Music Museum",
+      "Relation": "REOPENED_IN",
+      "Node_2": "September 23, 2023",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Date",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wichita County Meteorite",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin, Texas",
+      "Node_1_Type": "Object",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

@@ -1,0 +1,161 @@
+{
+  "city": "Chicago",
+  "place": "Time Out Market Chicago",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:53:25.691664",
+  "relationships": [
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "TYPE",
+      "Node_2": "Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "916 W Fulton Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fulton Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Waterway",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Time Out Market Chicago",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Mercantile Exchange",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Cultural Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Board of Trade",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Board of Trade Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Mercantile Exchange Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Mercantile Exchange Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Riverwalk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Riverwalk Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Riverwalk Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Riverwalk Plaza and Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

@@ -1,0 +1,129 @@
+{
+  "city": "Miami",
+  "place": "Lummus Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:06:24.196712",
+  "relationships": [
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1909",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "WaterBody",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Metrorail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Government Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Pioneer History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Early Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Development Before the Boom of the 1920s",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Historic Preservation Efforts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Mediterranean Revival Style Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Frame and Masonry Vernacular Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Scottish Rite Temple",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Downtown Development Patterns",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lummus Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Military History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

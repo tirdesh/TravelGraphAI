@@ -1,0 +1,145 @@
+{
+  "city": "Washington DC",
+  "place": "Smithsonian National Museum of Natural History",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:32:01.062734",
+  "relationships": [
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall and Memorial Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro (Green Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Smithsonian Institution",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Natural history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro (Green Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Dinosaur exhibits, displays of rare gems",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Gallery of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Bird watching tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro (Green Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Natural history, science education",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro (Green Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive exhibits on human origins and evolution",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

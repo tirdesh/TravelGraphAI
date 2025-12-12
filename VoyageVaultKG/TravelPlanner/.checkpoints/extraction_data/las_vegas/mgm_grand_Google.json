@@ -1,0 +1,105 @@
+{
+  "city": "Las Vegas",
+  "place": "MGM Grand",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:48:16.619137",
+  "relationships": [
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "TYPE",
+      "Node_2": "Resort Hotel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://mgmgrand.mgmresorts.com/en.html",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.3/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_NUMBER_OF_REVIEWS",
+      "Node_2": "111277",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Number",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_POOL_AREA_SIZE",
+      "Node_2": "6 acres",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Size",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "MGM Grand",
+      "Relation": "HAS_RELATED_PROPERTY",
+      "Node_2": "Other MGM Resorts Properties",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Property",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "MGM Grand",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGN_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

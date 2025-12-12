@@ -1,0 +1,734 @@
+{
+  "city": "Boston",
+  "city_key": "boston",
+  "validation_results": [
+    {
+      "triple": "(Boston National Historical Park - Charlestown Navy Yard, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Faneuil Hall Marketplace, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Old South Meeting House, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Paul Revere House, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Old State House, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(The Fresh Food Company at West Campus, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Northeastern University Dining Services, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Buick Street Market & Caf\u00e9, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Castle Island, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEARBY_ATTRACTION, Boston Public Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEARBY_ATTRACTION, Emerson College)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEARBY_ATTRACTION, Granary Burying Ground)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEARBY_ATTRACTION, Masonic Grand Lodge of Massachusetts)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEARBY_ATTRACTION, Park Street Station)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEARBY_ATTRACTION, Robert Gould Shaw Memorial)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEARBY_ATTRACTION, Soldiers and Sailors Monument)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Common, NEAREST_TRANSPORT, Tremont Street Station)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Public Garden, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Public Garden, RECOMMENDED_ACTIVITY, Fountains)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Public Garden, MANAGED_BY, Boston Parks and Recreation Department)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Public Garden, TYPE, Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, NEARBY_ATTRACTION, 306 Congress St, Boston, MA 02210, USA)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, NEARBY_ATTRACTION, Boston Public Market)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, NEARBY_ATTRACTION, Copley Place Mall)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, NEARBY_ATTRACTION, Old North Church)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, RECOMMENDED_ACTIVITY, Historical Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, MANAGED_BY, The Boston Tea Party Historical Society)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, CULTURAL_IMPORTANCE, American Revolution)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, CULTURAL_IMPORTANCE, Historical Site)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, ACCESSIBLE_BY, Wheelchair Accessible)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, NEAREST_TRANSPORT, Massachusetts Bay Transportation Authority (MBTA) Station: Downtown Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, FAMOUS_FOR, Boston Tea Party History)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, ASSOCIATED_WITH, Boston Tea Party Historical Society)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, OFFERS_ACTIVITY, Live Reenactments, Multimedia Exhibits, Tearoom)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, OFFERS_ACTIVITY, Tea Tasting)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Boston Tea Party Ships & Museum, OFFERS_ACTIVITY, Tea Tasting Events)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, ESTABLISHED_IN, 1910)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Children's Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Common)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Public Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Public Library)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Public Market)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Symphony Hall)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Tea Party Ships & Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Tea Room)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Tea Room Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Boston Tea Room Garden Path)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Beach)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Beacon Street)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Boston University Marsh Chapel)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Dr. Paul Dudley White Bike)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Harbor)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Harvard Bridge)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Herter Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Library)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Longfellow Bridge)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Massachusetts Avenue)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Massachusetts General Hospital)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Museum of Science)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Park)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Nearby Waterfront)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, NEARBY_ATTRACTION, Storrow Dr)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Charles River Esplanade, RECOMMENDED_ACTIVITY, Jogging/Walking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, CULTURAL_IMPORTANCE, Boston's Cultural Hub)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, ESTABLISHED_IN, 1893)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, MANAGED_BY, American Alliance of Museums (AAM))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, MANAGED_BY, Association of Science and Technology Centers (ASTC))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, MANAGED_BY, Massachusetts Institute of Technology (MIT))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Boston Athenaeum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Boston Children's Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Boston Common)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Boston Public Garden)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Boston Public Library)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Boston Public Market)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Boston Tea Party Ships & Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Cambridge, Massachusetts)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Cambridgeside Galleria Mall)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Charles River Dam Bridge)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Harvard University)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Infinite Corridor at MIT)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Massachusetts Institute of Technology (MIT))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, MIT Museum)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Nearby Landmark)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Riverside MBTA station (in Newton, Massachusetts))",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEARBY_ATTRACTION, Rogers Building at MIT)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, NEAREST_TRANSPORT, Tremont Street Station)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, OFFERS_ACTIVITY, IMAX/3-D Film Showings)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, OFFERS_ACTIVITY, Planetarium Shows)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, OFFERS_ACTIVITY, Science Exhibits)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, RECOMMENDED_ACTIVITY, Boat Tours)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Museum of Science, RECOMMENDED_ACTIVITY, Picnicking)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Freedom Trail, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Fenway Park, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    },
+    {
+      "triple": "(Harvard University, LOCATED_IN, Boston)",
+      "valid": true,
+      "confidence": 1.0,
+      "reasoning": "Already validated (from existing KG)",
+      "action": "ACCEPTED (from KG)"
+    }
+  ],
+  "stats": {
+    "nodes": 1927,
+    "edges": 2414,
+    "nodes_added": 7,
+    "edges_added": 25
+  },
+  "saved_at": "2025-12-02T09:13:01.389021"
+}

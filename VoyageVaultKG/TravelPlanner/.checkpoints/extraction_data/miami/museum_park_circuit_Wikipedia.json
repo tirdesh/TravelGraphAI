@@ -1,0 +1,153 @@
+{
+  "city": "Miami",
+  "place": "Museum Park Circuit",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:12:53.321004",
+  "relationships": [
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1976",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "American Airlines Arena and Bayside Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Biscayne Boulevard and Biscayne Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bicentennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"7 blocks\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metrorail and Metromover",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Bayfront Park Management Trust",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Ultra Music Festival, Warped Tour, Conventions, Concerts, Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event or Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Omni Loop of the Metromover station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "P\u00e9rez Art Museum Miami and Phillip and Patricia Frost Museum of Science",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Science Barge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours around Biscayne Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Omni Loop of the Metromover station (Government Center Station, Eleventh Street Station, and Park West Station)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Omni Loop of the Metromover station (Nearby Landmark)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Omni Loop of the Metromover station (Nearby Landmark)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Omni Loop of the Metromover station (Nearby Landmark)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Omni Loop of the Metromover station (Nearby Landmark)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

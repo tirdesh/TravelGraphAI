@@ -1,0 +1,129 @@
+{
+  "city": "New York",
+  "place": "Whitney Museum of American Art",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:19:32.175698",
+  "relationships": [
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nonprofit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"The Whitney\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "American Modernism",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "ArtisticMovement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "AccessibilityFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Talks and Lectures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Whitney Museum of American Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

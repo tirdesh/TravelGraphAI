@@ -1,0 +1,89 @@
+{
+  "city": "New York",
+  "place": "Museum of Sex",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:20:23.973061",
+  "relationships": [
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "TYPE",
+      "Node_2": "Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.museumofsex.com/?y_source=1_MTA4NDAxMzM2Ny03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 1:00\u2009\u2013\u200910:00\u202fPM, Tuesday: 1:00\u2009\u2013\u200910:00\u202fPM, Wednesday: 1:00\u2009\u2013\u200910:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.4/5.0 with 5663 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "HAS_ACCESSIBILITY_INFO",
+      "Node_2": "Accessible by wheelchair, elevator, and ramp",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "AccessibilityInfo",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Non-profit organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

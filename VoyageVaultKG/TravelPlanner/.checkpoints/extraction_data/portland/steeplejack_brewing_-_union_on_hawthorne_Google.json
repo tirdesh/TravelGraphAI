@@ -1,0 +1,137 @@
+{
+  "city": "Portland",
+  "place": "Steeplejack Brewing - Union on Hawthorne",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:11:57.504559",
+  "relationships": [
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Steeplejack Brewing Company",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland Brewery Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Scene",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Bike",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Cycling\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Footpath",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Walking\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland Food Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Steeplejack Brewing - Union on Hawthorne",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Trolley",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Public\"}"
+    }
+  ],
+  "relationship_count": 16
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Austin",
+  "place": "Umlauf Sculpture Garden + Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:26:31.663777",
+  "relationships": [
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Austin Convention and Visitors Bureau",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Charles Umlauf",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Creator\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Exhibition of Charles Umlauf's works with an outdoor collection of touchable bronze sculptures.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin City Lake",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Parking Nearby",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin City Council",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Outdoor sculpture collection and touchable bronze sculptures.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Texas State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Biking Nearby",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Picnic Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

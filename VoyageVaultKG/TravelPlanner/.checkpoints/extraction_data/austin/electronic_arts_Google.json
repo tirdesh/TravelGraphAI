@@ -1,0 +1,49 @@
+{
+  "city": "Austin",
+  "place": "Electronic Arts",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:26:53.843902",
+  "relationships": [
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Bike",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Electronic Arts",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Austin Convention Center Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Station",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 5
+}

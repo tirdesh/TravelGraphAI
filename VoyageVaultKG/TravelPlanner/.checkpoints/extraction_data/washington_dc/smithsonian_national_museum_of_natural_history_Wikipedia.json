@@ -1,0 +1,153 @@
+{
+  "city": "Washington DC",
+  "place": "Smithsonian National Museum of Natural History",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:31:32.880900",
+  "relationships": [
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1910",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Museum Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Castle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Smithsonian Institution",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Science Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Gallery of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Air and Space Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Gallery of Art Sculpture Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Building Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Portrait Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Postal Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Air and Space Museum Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Gallery of Art Sculpture Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Building Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Portrait Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian National Museum of Natural History",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Postal Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

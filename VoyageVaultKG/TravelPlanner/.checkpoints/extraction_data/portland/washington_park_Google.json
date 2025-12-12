@@ -1,0 +1,153 @@
+{
+  "city": "Portland",
+  "place": "Washington Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:21:26.002699",
+  "relationships": [
+    {
+      "Node_1": "Washington Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon Rd",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon Lake",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Golf Course",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Golf Course",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2.0 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3.0 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"4.0 miles\"}"
+    },
+    {
+      "Node_1": "Washington Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Canyon View Country Club Driving Range",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5.0 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

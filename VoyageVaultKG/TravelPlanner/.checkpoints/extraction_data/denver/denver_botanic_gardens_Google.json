@@ -1,0 +1,153 @@
+{
+  "city": "Denver",
+  "place": "Denver Botanic Gardens",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:50:03.410702",
+  "relationships": [
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Botanical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Botanic Gardens Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Botanical Education",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Gardening Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"drive\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"walk\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanical Garden's Visitor Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"walk\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanical Garden's Visitor Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"walk\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanical Garden's Visitor Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"walk\"}"
+    }
+  ],
+  "relationship_count": 18
+}

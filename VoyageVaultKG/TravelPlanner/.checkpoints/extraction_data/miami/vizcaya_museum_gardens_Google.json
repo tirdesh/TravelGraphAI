@@ -1,0 +1,145 @@
+{
+  "city": "Miami",
+  "place": "Vizcaya Museum & Gardens",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:15:12.496927",
+  "relationships": [
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "circa-1914",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nonprofit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"Vizcaya Museum Foundation\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art Deco Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architectural_Style",
+      "Attributes": "{\"style_details\": \"from text\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "PlaceName",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Historic Landmark Society of Miami-Dade County",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Cultural Hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "PlaceName",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco Historic District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "REOPENED_IN",
+      "Node_2": "2019",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Broward Center for the Performing Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum & Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Seaquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Chicago",
+  "place": "The Richard H. Driehaus Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:52:45.140110",
+  "relationships": [
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "TYPE",
+      "Node_2": "Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.driehausmuseum.org/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: Closed; Tuesday: Closed; Wednesday: 11:00\u202fAM\u2009\u2013\u20097:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.7/5.0 with 1167 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "50 E Erie St, Chicago, IL 60611, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_FEATURES",
+      "Node_2": "notable Gilded Age architectural features & antiques",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_NAME",
+      "Node_2": "Richard H. Driehaus Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_TYPE",
+      "Node_2": "Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_URL",
+      "Node_2": "http://www.driehausmuseum.org/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_RELATED_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_NEAREST_TRANSPORTATION",
+      "Node_2": "Public Transportation Nearby",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_ASSOCIATED_ORGANIZATION",
+      "Node_2": "Non-Profit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "HAS_CULTURAL_IMPORTANCE",
+      "Node_2": "Historic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

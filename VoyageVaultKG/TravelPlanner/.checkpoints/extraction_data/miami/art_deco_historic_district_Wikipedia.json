@@ -1,0 +1,153 @@
+{
+  "city": "Miami",
+  "place": "Art Deco Historic District",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:16:32.635127",
+  "relationships": [
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1910s",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bass Museum, Miami Beach Architectural District, Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beach Walks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Miami Beach Architectural District, Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"association_type\": \"neighborhood\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art Deco Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{\"significance_level\": \"significant\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami Beach Expressway, Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami-Dade County, Florida",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"management_type\": \"local_government\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "REOPENED_IN",
+      "Node_2": "1930s",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Architectural District, Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Historical Tours of Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Miami Beach Transit, Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Miami Beach Architectural District, Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"association_type\": \"neighborhood\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art Deco Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{\"significance_level\": \"significant\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami Beach Expressway, Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami-Dade County, Florida",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"management_type\": \"local_government\"}"
+    },
+    {
+      "Node_1": "Art Deco Historic District",
+      "Relation": "REOPENED_IN",
+      "Node_2": "1930s",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    }
+  ],
+  "relationship_count": 18
+}

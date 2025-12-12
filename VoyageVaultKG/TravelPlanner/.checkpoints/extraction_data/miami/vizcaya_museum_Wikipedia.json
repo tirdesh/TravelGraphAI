@@ -1,0 +1,145 @@
+{
+  "city": "Miami",
+  "place": "Vizcaya Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:17:31.178512",
+  "relationships": [
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1912",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "F. Burrall Hoffman",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Iwahiko Tsumanuma (Thomas Rockrise)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Associate Architect\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Paul Chalfin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Design Director\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Diego Suarez",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Landscape Architect\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Biscayne Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coconut Grove neighborhood of Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami-Dade County",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Administrative Division",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Vizcaya Station of the Miami Metrorail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation Facility",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami-Dade County",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Owner\"}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Mediterranean Revival architecture style",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architectural Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Italian Renaissance gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Garden Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Native woodland landscape",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vizcaya Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic village outbuildings compound",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Outbuilding Compound Type",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

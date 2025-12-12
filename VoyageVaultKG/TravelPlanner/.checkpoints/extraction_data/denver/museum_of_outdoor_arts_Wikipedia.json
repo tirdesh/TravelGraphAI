@@ -1,0 +1,161 @@
+{
+  "city": "Denver",
+  "place": "Museum of Outdoor Arts",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:46:40.808305",
+  "relationships": [
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1981",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded by John W. Madden, Jr. and his daughter, Cynthia Madden Leitner\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fiddler's Green Amphitheatre",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Art Exhibitions and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Anschutz Entertainment Group",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"leased space\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Community Life",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"role\": \"promotes visual and performing arts\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marjorie Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Special Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Indoor Galleries and Public Spaces",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"closed\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Outdoor Sculpture Exhibitions and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Outdoor Art Exhibitions and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Indoor Galleries and Public Spaces",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"closed\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Special Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Outdoor Art Exhibitions and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Indoor Galleries and Public Spaces",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"closed\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Special Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Outdoor Art Exhibitions and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 19
+}

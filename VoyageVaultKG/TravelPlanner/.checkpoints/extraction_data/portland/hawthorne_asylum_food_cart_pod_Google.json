@@ -1,0 +1,153 @@
+{
+  "city": "Portland",
+  "place": "Hawthorne Asylum Food Cart Pod",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:19:48.149917",
+  "relationships": [
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Bus Stop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's food scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's culinary history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's urban development",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's food cart culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's urban renewal efforts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's culinary innovation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's urban planning",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's urban design",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's urban aesthetics",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's urban identity",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's urban heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

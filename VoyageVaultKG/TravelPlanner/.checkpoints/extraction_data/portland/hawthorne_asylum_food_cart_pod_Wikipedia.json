@@ -1,0 +1,129 @@
+{
+  "city": "Portland",
+  "place": "Hawthorne Asylum Food Cart Pod",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:19:19.471957",
+  "relationships": [
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Hawthrone District of Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "District",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2019",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Fire Pits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Oregon Hospital for the Insane",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "James C. Hawthorne Memorial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Portland Bureau of Parks and Recreation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "James C. Hawthorne Memorial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Oregon Hospital for the Insane",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "James C. Hawthorne",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "District",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland, Oregon",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Country",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hawthorne Asylum Food Cart Pod",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland, Oregon, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeopoliticalEntity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

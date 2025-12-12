@@ -1,0 +1,169 @@
+{
+  "city": "Nashville",
+  "place": "Ryman Auditorium",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:57:55.316720",
+  "relationships": [
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1892",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened as the Union Gospel Tabernacle in 1892\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Hugh Cathcart Thompson",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Ryman Hospitality Properties, Inc.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Grand Ole Opry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"start_year\": 1943, \"end_year\": 1974}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bicentennial Capitol Mall State Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Bicycle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Cycling\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Walking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Foot\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dance",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Taxi",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Taxi\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    }
+  ],
+  "relationship_count": 20
+}

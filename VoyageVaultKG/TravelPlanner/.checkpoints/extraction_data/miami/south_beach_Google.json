@@ -1,0 +1,25 @@
+{
+  "city": "Miami",
+  "place": "South Beach",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:15:56.950911",
+  "relationships": [
+    {
+      "Node_1": "South Beach",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "TYPE",
+      "Node_2": "Neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 2
+}

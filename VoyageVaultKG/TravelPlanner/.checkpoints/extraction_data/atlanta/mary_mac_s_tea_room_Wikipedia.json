@@ -1,0 +1,177 @@
+{
+  "city": "Atlanta",
+  "place": "Mary Mac's Tea Room",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:31:38.363959",
+  "relationships": [
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1945",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"in 1945, Mary Mac's was one of 16 tea rooms in the city\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ponce de Leon Avenue NE",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Harold Martin Jr.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"historical_context\": \"one of Atlanta's first integrated restaurants in the midst of the Civil Rights Movement\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "OFFERS_CUISINE",
+      "Node_2": "Southern cuisine",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cuisine",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Hosting famous visitors",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"historical_context\": \"hosted Dalai Lama, John Lewis, James Brown, Beyonce, Hillary Clinton, Alan Jackson, and Jimmy Carter\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ponce de Leon Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta History Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Symphony Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Marriott Marquis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia World Congress Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Falcons Stadium (Lambeau Field)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia Dome",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia World Celebration Exposition Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 21
+}

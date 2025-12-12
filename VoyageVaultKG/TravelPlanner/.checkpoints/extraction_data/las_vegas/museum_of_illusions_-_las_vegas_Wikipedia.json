@@ -1,0 +1,137 @@
+{
+  "city": "Las Vegas",
+  "place": "Museum of Illusions - Las Vegas",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:44:00.484529",
+  "relationships": [
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Circus Circus",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Phil Ruffin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art and Science Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Art Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Circus Circus",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art and Science Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Art Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

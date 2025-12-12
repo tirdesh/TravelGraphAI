@@ -1,0 +1,145 @@
+{
+  "city": "Atlanta",
+  "place": "Fernbank Museum | 3D Theater | Forest",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:29:00.748453",
+  "relationships": [
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1992",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"ground was broken in 1989, and on October 5, 1992, Fernbank Museum of Natural History opened to the public\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Graham Gund Architects",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fernbank Science Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fernbank Forest",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Science_Center",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Family Activity Days",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Interactive Conversations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Lectures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Storytelling",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hands-on Educational Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Fernbank, Inc.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "DeKalb County Board of Education",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"relationship_type\": \"operates\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Natural History Museums in Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Atlanta's Cultural Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Georgia's Cultural Heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

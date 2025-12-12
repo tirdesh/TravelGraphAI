@@ -1,0 +1,73 @@
+{
+  "city": "Los Angeles",
+  "place": "Griffith Observatory",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:38:34.844733",
+  "relationships": [
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1935",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles County Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Observing the Night Sky",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Los Angeles County Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art Deco Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Public Telescopes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

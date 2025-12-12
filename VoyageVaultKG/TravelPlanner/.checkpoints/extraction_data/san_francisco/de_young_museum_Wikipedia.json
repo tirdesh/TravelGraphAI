@@ -1,0 +1,137 @@
+{
+  "city": "San Francisco",
+  "place": "de Young Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:12:20.697121",
+  "relationships": [
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1895",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Louis Christian Mullgardt",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation (BART)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Train\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Fine Arts Museums of San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "M. H. de Young Memorial Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "RENAME_TO",
+      "Node_2": "M. H. de Young Memorial Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Observation Tower Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "BART (Bay Area Rapid Transit)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Train\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco's Cultural Landscape",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Observation Tower and Art Collections",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Museum of Modern Art (MoMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "de Young Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Art Institute (SAI)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

@@ -1,0 +1,89 @@
+{
+  "city": "Boston",
+  "place": "Buick Street Market & Caf\u00e9",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:36:32.192769",
+  "relationships": [
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "TYPE",
+      "Node_2": "Cafe",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.bu.edu/dining/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_HOURS_MONDAY",
+      "Node_2": "7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "TimeRange",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_HOURS_TUESDAY",
+      "Node_2": "7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "TimeRange",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_HOURS_WEDNESDAY",
+      "Node_2": "7:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "TimeRange",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.4/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_NUMBER_OF_REVIEWS",
+      "Node_2": "33",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Number",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "10 Buick St, Boston, MA 02215, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Buick Street Market & Caf\u00e9",
+      "Relation": "HAS_CITY",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

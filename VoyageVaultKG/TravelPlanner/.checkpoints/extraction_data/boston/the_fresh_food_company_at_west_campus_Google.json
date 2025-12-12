@@ -1,0 +1,137 @@
+{
+  "city": "Boston",
+  "place": "The Fresh Food Company at West Campus",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:35:27.385466",
+  "relationships": [
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public_Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bike_Sharing\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Boston University Dining Services",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Cafeteria\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Copley Square",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Coffee and Tea",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Beverages\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Ice Cream and Frozen Yogurt",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Desserts\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Sandwiches and Wraps",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Main Course\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Salads and Bowls",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Side Dish\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Beverages and Snacks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Snack\"}"
+    },
+    {
+      "Node_1": "The Fresh Food Company at West Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Beverages and Snacks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Snack\"}"
+    }
+  ],
+  "relationship_count": 16
+}

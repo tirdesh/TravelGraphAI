@@ -1,0 +1,57 @@
+{
+  "city": "Chicago",
+  "place": "The Art Institute of Chicago",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:51:02.160239",
+  "relationships": [
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "University of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Cultural Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art Collection",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Nashville",
+  "place": "Travellers Rest Historic House and Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:52:43.038739",
+  "relationships": [
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1799",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"first family home built by John Overton\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John Overton",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nashville Parks & Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Manager\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Register of Historic Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Heritage",
+      "Attributes": "{\"status\": \"listed since 1969\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Exhibits on John Overton's life and work",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Exhibits on Nashville's history during the Civil War",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours of the Cumberland River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided tours of the plantation house",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided tours of the archaeological site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided tours of the museum exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided tours of the Cumberland River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided tours of the Overton Plantation site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided tours of the Cumberland River valley",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    }
+  ],
+  "relationship_count": 17
+}

@@ -1,0 +1,153 @@
+{
+  "city": "Denver",
+  "place": "16th Street Mall",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:57:42.324014",
+  "relationships": [
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "I. M. Pei",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Granite Paving",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Post\u2013World War II Modernist Geometry and Lighting with Postmodern References to Western Motifs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping and Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "FreeRide Shuttle Bus and FreeMallRide",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Caf\u00e9s, Window Displays, and Buskers",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Meet in the Street Sunday Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Landmark of Late-20th-Century Design",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Downtown Denver Partnership and Downtown Denver Business Improvement",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Rocky Mountain News: Don't realign city's spine, panel says",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Regional Transportation District webpage, provides Mall Shuttle information including frequency by time of day.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "16th street mall an entertaining place",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "SAH Archipedia Building Entry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "16th Street Transitway Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

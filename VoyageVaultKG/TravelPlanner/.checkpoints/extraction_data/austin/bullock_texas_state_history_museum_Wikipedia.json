@@ -1,0 +1,161 @@
+{
+  "city": "Austin",
+  "place": "Bullock Texas State History Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:30:11.539197",
+  "relationships": [
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1999",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"groundbreaking ceremony\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1999",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"groundbreaking ceremony\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Texas State Capitol",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Texas State Preservation Board",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "H-E-B Free First Sunday",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Austin's celebration of World Refugee Day",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "American Indian Heritage Day",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Spooktacular",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Austin City Limits Theater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Texas Spirit Theater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Preschool Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Film Screenings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Family Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Lecture Series",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Social Gatherings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shows and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bullock Texas State History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Preservation Board Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

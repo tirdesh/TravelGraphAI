@@ -1,0 +1,129 @@
+{
+  "city": "Seattle",
+  "place": "Chihuly Garden and Glass",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:55:35.249187",
+  "relationships": [
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Partner\"}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Seattle's Cultural Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Scene",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Glass Blowing Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Art Annex",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Asian Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Farmers Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playhouse",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chihuly Garden and Glass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Food Court",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

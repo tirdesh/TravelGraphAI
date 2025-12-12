@@ -1,0 +1,121 @@
+{
+  "city": "Nashville",
+  "place": "The Parthenon",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:53:35.817548",
+  "relationships": [
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "William Crawford Smith",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1897",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Library",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville, Tennessee, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Franklin, Tennessee",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Educational Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "The Parthenon",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 14
+}

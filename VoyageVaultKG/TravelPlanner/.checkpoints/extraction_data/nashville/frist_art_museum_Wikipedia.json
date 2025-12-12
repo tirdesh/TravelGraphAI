@@ -1,0 +1,169 @@
+{
+  "city": "Nashville",
+  "place": "Frist Art Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:50:28.374913",
+  "relationships": [
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Marr & Holman Architects",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1933-34",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "U.S. Post Office building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Walking Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Frist Foundation and Frist family",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Exhibitions and traveling exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art Deco and Stripped Classicism style building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art exhibition hall in Nashville, Tennessee",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building, which is listed on the National Register of Historic Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building, which is listed on the National Register of Historic Places, designed by Marr & Holman Architects",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building, which is listed on the National Register of Historic Places, designed by Marr & Holman Architects, built in 1933-34",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building, which is listed on the National Register of Historic Places, designed by Marr & Holman Architects, built in 1933-34, acquired from the U.S. Postal Service for the purpose of creating the Frist Center for the Visual Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building, which is listed on the National Register of Historic Places, designed by Marr & Holman Architects, built in 1933-34, acquired from the U.S. Postal Service for the purpose of creating the Frist Center for the Visual Arts, paid $4.4 million",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building, which is listed on the National Register of Historic Places, designed by Marr & Holman Architects, built in 1933-34, acquired from the U.S. Postal Service for the purpose of creating the Frist Center for the Visual Arts, paid $4.4 million, contributed $25 million",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Formerly known as the Frist Center for the Visual Arts, is an art exhibition hall in Nashville, Tennessee, housed in the city's historic U.S. Post Office building, which is listed on the National Register of Historic Places, designed by Marr & Holman Architects, built in 1933-34, acquired from the U.S. Postal Service for the purpose of creating the Frist Center for the Visual Arts, paid $4.4 million, contributed $25 million, granted a 99-year lease",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 20
+}

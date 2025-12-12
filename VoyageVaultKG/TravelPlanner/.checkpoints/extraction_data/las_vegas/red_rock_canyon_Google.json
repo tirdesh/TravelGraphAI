@@ -1,0 +1,137 @@
+{
+  "city": "Las Vegas",
+  "place": "Red Rock Canyon",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:03:14.039736",
+  "relationships": [
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mountain Springs, NV",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Rock Climbing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Scenic Drive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bureau of Land Management",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Bureau of Land Management",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lake Mead",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Red Rock State Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Wildlife Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Camping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Geocaching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Star Gazing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Rock Collecting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    }
+  ],
+  "relationship_count": 16
+}

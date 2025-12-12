@@ -1,0 +1,153 @@
+{
+  "city": "Washington DC",
+  "place": "United States National Arboretum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:14:53.441727",
+  "relationships": [
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1927",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"by an act of Congress after a campaign by USDA Chief Botanist Frederick Vernon Coville\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Capitol building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2.2 miles\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Henry A. Wallace Beltsville Agricultural Research Center in Beltsville, Maryland and in McMinville, Tennessee",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Research_Locations",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "United States Department of Agriculture's Agricultural Research Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Botanical Research",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"field_of_study\": \"trees, shrubs, turf, and the development of new ornamental plants\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Friends of the National Arboretum (FONA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Bonsai Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Capital Area Garden Clubs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Grove of State Trees (official site)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "American Eagle Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Collections (archive)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Herbarium of over 800,000 specimens documenting wild and cultivated plant diversity",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "National Bonsai & Penjing Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "National Grove of State Trees (official site)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "National Herb Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "National China Garden (proposed)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Philadelphia",
+  "place": "Philadelphia's Magic Gardens",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:12:16.180098",
+  "relationships": [
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1968",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Isaiah and his wife Julia moved to South Street in 1968, when the area was being slated for demolition by the city in order to create the Crosstown Expressway (I-695), which would have linked I-76 and I-95\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Eye\u2019s Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Mosaic Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Isaiah Zagar and Julia Zagars",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founders\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Mosaic Art and Public Murals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Protession",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "South Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "I-695",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Infrastructure",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "I-76 and I-95",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Infrastructure",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Crosstown Expressway (I-695)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Infrastructure",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ideal Palace (France)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Protession",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers (Los Angeles)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Protession",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Rock Garden (India)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Protession",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Pozas (Mexico)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Protession",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "In a Dream (Documentary)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Media_Protession",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia's Magic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of public art in Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Media_Protession",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

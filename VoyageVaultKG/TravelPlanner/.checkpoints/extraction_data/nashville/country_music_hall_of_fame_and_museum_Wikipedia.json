@@ -1,0 +1,129 @@
+{
+  "city": "Nashville",
+  "place": "Country Music Hall of Fame and Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:44:41.451766",
+  "relationships": [
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1964",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"chartered by the state of Tennessee in 1964\"}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hatch Show Print",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic RCA Studio B",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "CMA Theater at the Country Music Hall of Fame and Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Country Music Foundation (CMF)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "American country music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Preservation and interpretation of American country music history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visit the museum's core exhibition, Sing Me Back Home: A Journey Through Country Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "CMA Theater at the Country Music Hall of Fame and Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Taylor Swift Education Center at the Country Music Hall of Fame and Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country Music Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Multi-purpose event rental spaces at the Country Music Hall of Fame and Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

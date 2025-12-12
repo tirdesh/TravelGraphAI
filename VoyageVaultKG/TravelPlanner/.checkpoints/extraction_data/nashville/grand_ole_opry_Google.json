@@ -1,0 +1,65 @@
+{
+  "city": "Nashville",
+  "place": "Grand Ole Opry",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:56:27.392107",
+  "relationships": [
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1894",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Live Music Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nashville Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

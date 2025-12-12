@@ -1,0 +1,89 @@
+{
+  "city": "Philadelphia",
+  "place": "Liberty Bell",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:17:05.299468",
+  "relationships": [
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1846",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Last rung in 1846\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway, Bus\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Manager\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "John Smith",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Icon of Freedom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"description\": \"features a biblical inscription & a famed crack\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John Smith",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Liberty Bell",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

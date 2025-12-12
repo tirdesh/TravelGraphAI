@@ -1,0 +1,153 @@
+{
+  "city": "Denver",
+  "place": "Rocky Mountain National Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:55:32.225779",
+  "relationships": [
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1915",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"signed by President Woodrow Wilson on January 26, 1915\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Estes Park and Grand Lake",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"55 mi (89 km)\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Indian Peaks Wilderness Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"directly south of the park\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Roosevelt National Forest, Routt National Forest and Arapaho National Forest",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"surrounding the park\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking and Camping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Mountain Biking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring and fall\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Frank Lloyd Wright School of Architecture at Taliesin West",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollzwarth Historic Site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Virtual Ride Over Trail Ridge Road",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Plant Checklist for the Rocky Mountain National Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic American Engineering Record (HAER) documentation for Rocky Mountain National Park Roads",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Official website of the National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rocky Mountain Conservancy (formerly the Rocky Mountain Nature Association)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Virtual ride over Trail Ridge Road",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Rocky Mountain National Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollzwarth Historic Site, an old homestead and dude ranch at the boundary of RMNP",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

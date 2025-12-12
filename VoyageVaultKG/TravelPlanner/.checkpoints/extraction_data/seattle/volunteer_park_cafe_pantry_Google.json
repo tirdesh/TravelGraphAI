@@ -1,0 +1,105 @@
+{
+  "city": "Seattle",
+  "place": "Volunteer Park Cafe & Pantry",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:47:40.940601",
+  "relationships": [
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "TYPE",
+      "Node_2": "Cafe",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Volunteer Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Walking Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Bus Stop: Volunteer Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Department of Neighborhoods",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Seattle Volunteer Park Conservatory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Community Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Community Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Breakfast",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Volunteer Park Cafe & Pantry",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Lunch",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

@@ -1,0 +1,161 @@
+{
+  "city": "Miami",
+  "place": "The Bass",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:08:02.707810",
+  "relationships": [
+    {
+      "Node_1": "The Bass",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Boardwalk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco Headquarters",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Bass",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Historical Society Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

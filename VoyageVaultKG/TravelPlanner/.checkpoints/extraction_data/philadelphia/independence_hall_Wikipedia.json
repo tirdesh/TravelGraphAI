@@ -1,0 +1,145 @@
+{
+  "city": "Philadelphia",
+  "place": "Independence Hall",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:17:35.451445",
+  "relationships": [
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1733",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"initial construction year from text\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Congress Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"legal_framework\": \"UNESCO World Heritage Site, National Historic Preservation Act of 1966\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Declaration of Independence and Constitution adoption",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"historical_significance\": \"symbol of freedom, democracy, founding of the United States\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Liberty Bell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode_of_transport\": \"subway\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"legal_framework\": \"UNESCO World Heritage Site, National Historic Preservation Act of 1966\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Declaration of Independence and Constitution adoption",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"historical_significance\": \"symbol of freedom, democracy, founding of the United States\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Liberty Bell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode_of_transport\": \"subway\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Independence Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

@@ -1,0 +1,153 @@
+{
+  "city": "Seattle",
+  "place": "Museum of Pop Culture",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:43:40.999459",
+  "relationships": [
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "TYPE_OF",
+      "Node_2": "Tourist Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.mopop.org/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 10:00\u202fAM\u2009\u2013\u20095:00\u202fPM; Tuesday: 10:00\u202fAM\u2009\u2013\u20095:00\u202fPM; Wednesday: 10:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.6/5.0 with 18739 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "325 5th Ave N, Seattle, WA 98109, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ITEMS_FROM",
+      "Node_2": "Icons ranging from Bo Diddley to Bob Dylan",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Items",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_MUSEUM_ITEM_FROM",
+      "Node_2": "Jimi Hendrix",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "RECOMMENDED_ACTIVITY_FOR",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_RELATED_PERSON",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Museum of Pop Culture Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Seattle Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Seattle Symphony",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Seattle Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Pop Culture",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Seattle University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

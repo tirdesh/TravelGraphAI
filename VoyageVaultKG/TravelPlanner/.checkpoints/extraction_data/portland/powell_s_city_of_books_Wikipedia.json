@@ -1,0 +1,145 @@
+{
+  "city": "Portland",
+  "place": "Powell's City of Books",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:13:50.407288",
+  "relationships": [
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1971",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Walter Powell founded Powell's in 1971\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Michael Powell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Son\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Square",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cascade Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Loehmann's Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pioneer Courthouse Square",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "North Park Blocks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Reading",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Michael Powell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Owner\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Emily Powell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Manager\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Best Bookstore",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Largest Independent New and Used Bookstore in the World",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cameron's Books and Magazines",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

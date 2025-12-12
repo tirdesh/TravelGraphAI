@@ -1,0 +1,65 @@
+{
+  "city": "Miami",
+  "place": "FunDimension Game Center",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:13:32.340411",
+  "relationships": [
+    {
+      "Node_1": "FunDimension Game Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FunDimension Game Center",
+      "Relation": "TYPE",
+      "Node_2": "Video Arcade",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FunDimension Game Center",
+      "Relation": "REVIEW_COUNT",
+      "Node_2": "2169",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Count",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FunDimension Game Center",
+      "Relation": "RATING",
+      "Node_2": "4.5/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FunDimension Game Center",
+      "Relation": "ADDRESS",
+      "Node_2": "2129 NW 1st Ct, Miami, FL 33127, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FunDimension Game Center",
+      "Relation": "HOURS_OPEN",
+      "Node_2": "Monday: Closed; Tuesday: 2:00\u2009\u2013\u200911:00\u202fPM; Wednesday: 11:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FunDimension Game Center",
+      "Relation": "WEBSITE",
+      "Node_2": "https://fundimensionusa.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

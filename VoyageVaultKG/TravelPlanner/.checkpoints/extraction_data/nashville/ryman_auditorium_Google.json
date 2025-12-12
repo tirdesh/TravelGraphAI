@@ -1,0 +1,177 @@
+{
+  "city": "Nashville",
+  "place": "Ryman Auditorium",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:58:30.550797",
+  "relationships": [
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame and Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Tennessee Performing Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Mother Church of Country Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Concerts & Daily Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ryman Auditorium",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 21
+}

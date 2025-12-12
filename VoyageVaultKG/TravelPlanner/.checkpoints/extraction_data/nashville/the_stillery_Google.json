@@ -1,0 +1,129 @@
+{
+  "city": "Nashville",
+  "place": "The Stillery",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:46:54.664964",
+  "relationships": [
+    {
+      "Node_1": "The Stillery",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Brewery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Local Business Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Mason Jar Cocktails",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cuisine",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dance Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Carpooling",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Brick-Oven Pizza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cuisine",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coffee Shop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "The Stillery",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Burgers",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cuisine",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

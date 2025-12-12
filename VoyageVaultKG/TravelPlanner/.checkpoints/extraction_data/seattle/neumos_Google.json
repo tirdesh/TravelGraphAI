@@ -1,0 +1,193 @@
+{
+  "city": "Seattle",
+  "place": "Neumos",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:51:53.994078",
+  "relationships": [
+    {
+      "Node_1": "Neumos",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "TYPE",
+      "Node_2": "Night Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "925 E Pike St",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food & Drink Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pike Place Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Farmers Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Neumos",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Playland & Amusement Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 23
+}

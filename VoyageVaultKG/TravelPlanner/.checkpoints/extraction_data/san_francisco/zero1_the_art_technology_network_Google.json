@@ -1,0 +1,73 @@
+{
+  "city": "San Francisco",
+  "place": "ZERO1: The Art & Technology Network",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:17:26.775922",
+  "relationships": [
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Non-Profit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "ZERO1: The Art & Technology Network",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art and Technology",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "ZERO1: The Art & Technology Network",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

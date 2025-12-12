@@ -1,0 +1,145 @@
+{
+  "city": "Chicago",
+  "place": "House of Blues Chicago",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:57:22.639744",
+  "relationships": [
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Management Company Name",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"Management Company Name\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Blues Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{\"role\": \"Center\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Blues Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{\"role\": \"Venue\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Other Nearby Attraction Name",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1 mile\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Live Music Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"genre\": \"Blues\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nearest Station Name",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"name\": \"Nearest Station Name\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Symphony Orchestra",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Partner\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Cultural Heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{\"role\": \"Icon\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Another Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible Entrance",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nearest Bus Stop Name",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"name\": \"Nearest Bus Stop Name\"}"
+    }
+  ],
+  "relationship_count": 17
+}

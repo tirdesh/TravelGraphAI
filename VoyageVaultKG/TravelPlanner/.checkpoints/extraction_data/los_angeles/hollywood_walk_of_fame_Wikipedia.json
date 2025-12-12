@@ -1,0 +1,137 @@
+{
+  "city": "Los Angeles",
+  "place": "Hollywood Walk of Fame",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:37:31.449753",
+  "relationships": [
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1958",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"first stars were unveiled in 1958\"}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John F. Caspary and Robert E. Kuhn",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architects\"}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood and Vine intersection",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining and Shopping in Hollywood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Hollywood Chamber of Commerce and Hollywood Historic Trust",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation (Metro)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus, Metro\"}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Tourism and Entertainment Industry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Industry",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Entertainment Industry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Industry",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Recognition and Honors in Entertainment Industry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Achievement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Visiting and Honoring Stars",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hollywood Bowl",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation (Metro)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus, Metro\"}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Tourism and Entertainment Industry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Industry",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hollywood Walk of Fame",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Entertainment Industry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Industry",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

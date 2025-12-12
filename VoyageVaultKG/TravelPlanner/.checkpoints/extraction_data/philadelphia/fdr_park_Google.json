@@ -1,0 +1,89 @@
+{
+  "city": "Philadelphia",
+  "place": "FDR Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:14:56.765214",
+  "relationships": [
+    {
+      "Node_1": "FDR Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Golfing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "American Swedish Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boating",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Patterson Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Broad Street Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "FDR Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Philadelphia Parks & Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

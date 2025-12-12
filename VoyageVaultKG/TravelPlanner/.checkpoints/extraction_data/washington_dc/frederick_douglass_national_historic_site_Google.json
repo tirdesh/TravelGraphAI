@@ -1,0 +1,169 @@
+{
+  "city": "Washington DC",
+  "place": "Frederick Douglass National Historic Site",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:33:03.300143",
+  "relationships": [
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall and Memorial Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"name\": \"Foggy Bottom Metro Station\"}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "National Trust for Historic Preservation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Civil Rights Movement",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Civil Rights Movement",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Family Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Educational Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Photography Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frederick Douglass National Historic Site",
+      "Relation": "RECOMMENDED_FOR",
+      "Node_2": "Group Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 20
+}

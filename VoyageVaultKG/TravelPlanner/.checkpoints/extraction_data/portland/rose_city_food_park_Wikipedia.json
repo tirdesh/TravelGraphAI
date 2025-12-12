@@ -1,0 +1,153 @@
+{
+  "city": "Portland",
+  "place": "Rose City Food Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:09:38.153420",
+  "relationships": [
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2012",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rose City Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food and Drink Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any season\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Food Culture in Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Street Food",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Farmers Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Rose City Food Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Education",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

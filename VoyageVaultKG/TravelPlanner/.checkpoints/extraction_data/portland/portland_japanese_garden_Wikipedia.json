@@ -1,0 +1,121 @@
+{
+  "city": "Portland",
+  "place": "Portland Japanese Garden",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:05:38.377176",
+  "relationships": [
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1963",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "International Rose Test Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Professor Takuma Tono of Tokyo Agricultural University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions and Shopping Marketplaces",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Programming and Retail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Tea House Visits and Cultural Village Exploration",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Entry Garden Walks and Admission Purchase",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Most Beautiful and Authentic Japanese Garden Outside of Japan",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Statement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Japanese Tea House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cultural Village",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pavilion Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Japanese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Entry Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 14
+}

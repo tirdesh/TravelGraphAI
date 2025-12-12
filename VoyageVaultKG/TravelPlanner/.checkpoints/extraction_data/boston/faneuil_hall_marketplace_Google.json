@@ -1,0 +1,137 @@
+{
+  "city": "Boston",
+  "place": "Faneuil Hall Marketplace",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:32:14.844039",
+  "relationships": [
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "TYPE",
+      "Node_2": "Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Massachusetts Bay Transportation Authority (MBTA) Green Line",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"direction\": \"North Station\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Boston Redevelopment Authority (BRA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old North Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Boston Chinatown Station (MBTA Green Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"direction\": \"South Station\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Boston Central Station (MBTA Green Line)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"direction\": \"South Station\"}"
+    },
+    {
+      "Node_1": "Faneuil Hall Marketplace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Market (nearby)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.2 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

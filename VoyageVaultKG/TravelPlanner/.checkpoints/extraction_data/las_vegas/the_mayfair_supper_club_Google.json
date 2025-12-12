@@ -1,0 +1,129 @@
+{
+  "city": "Las Vegas",
+  "place": "The Mayfair Supper Club",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:49:54.499518",
+  "relationships": [
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "TYPE_OF",
+      "Node_2": "Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://bellagio.mgmresorts.com/en/restaurants/the-mayfair-supperclub.html?ecid=GMB",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 5:00\u2009\u2013\u200910:00\u202fPM; Tuesday: 5:00\u2009\u2013\u200910:00\u202fPM; Wednesday: 5:00\u2009\u2013\u200910:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.4/5.0 with 1412 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "3600 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_DRINKS_LIST",
+      "Node_2": "generous drinks list",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "OFFERS_DISHES",
+      "Node_2": "elevated seafood & steak dishes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_TYPE_OF_DISHES",
+      "Node_2": "elevated seafood & steak dishes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Dishes",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_TYPE_OF_DRINKS",
+      "Node_2": "generous drinks list",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Drinks",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_TYPE_OF_ACTIVITY",
+      "Node_2": "elevated seafood & steak dishes, plus a generous drinks list",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_TYPE_OF_PLACE",
+      "Node_2": "eatery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_TYPE_OF_MENU",
+      "Node_2": "elevated seafood & steak dishes, plus a generous drinks list",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Menu",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_TYPE_OF_SERVICE",
+      "Node_2": "elevated seafood & steak dishes, plus a generous drinks list",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Service",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Mayfair Supper Club",
+      "Relation": "HAS_TYPE_OF_FOOD",
+      "Node_2": "elevated seafood & steak dishes, plus a generous drinks list",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type_of_Food",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

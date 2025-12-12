@@ -1,0 +1,145 @@
+{
+  "city": "Nashville",
+  "place": "Country music hall of fame rotunda",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:45:38.882431",
+  "relationships": [
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1967",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened on April 1, 1967\"}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hatch Show Print",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historic RCA Studio B",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "CMA Theater at the Country Music Hall of Fame and Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Country Music Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "American country music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Educational Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping and Retail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining and Food Services",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

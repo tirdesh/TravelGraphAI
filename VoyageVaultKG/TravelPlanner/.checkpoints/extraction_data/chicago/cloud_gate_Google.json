@@ -1,0 +1,129 @@
+{
+  "city": "Chicago",
+  "place": "Cloud Gate",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:59:23.177569",
+  "relationships": [
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Millennium Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Department of Cultural Affairs and Special Events (DCA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Public Art in Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"role\": \"Iconic sculpture\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Gehry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Sotiris Bantis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Anish Kapoor",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John Hejduk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Peter Eisenman",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "James Stirling",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Gehry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Sotiris Bantis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    }
+  ],
+  "relationship_count": 15
+}

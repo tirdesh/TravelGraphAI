@@ -1,0 +1,145 @@
+{
+  "city": "Atlanta",
+  "place": "Georgia Aquarium",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:35:20.124263",
+  "relationships": [
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Phipps Conservatory and Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

@@ -1,0 +1,137 @@
+{
+  "city": "Las Vegas",
+  "place": "Fountains of Bellagio",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:54:58.504251",
+  "relationships": [
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MGM Grand Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hotel",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining at Bellagio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any time\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Conservatory & Botanical Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Garden",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Spa",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Spa",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Gallery of Fine Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Gallery",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Pool & Spa",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Pool",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Theater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Theater",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Grand Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ballroom",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Garden",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Grand Foyer",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Grand Foyer",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Grand Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ballroom",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Grand Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ballroom",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Grand Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ballroom",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Grand Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ballroom",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fountains of Bellagio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Grand Ballroom",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ballroom",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

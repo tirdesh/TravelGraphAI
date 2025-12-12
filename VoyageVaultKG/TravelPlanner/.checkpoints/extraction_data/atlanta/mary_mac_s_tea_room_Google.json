@@ -1,0 +1,73 @@
+{
+  "city": "Atlanta",
+  "place": "Mary Mac's Tea Room",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:31:52.646885",
+  "relationships": [
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1945",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "TYPE",
+      "Node_2": "American Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.marymacs.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM; Tuesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM; Wednesday: 11:00\u202fAM\u2009\u2013\u20099:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.4/5.0 with 14393 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "OFFERS_CUISINE",
+      "Node_2": "Southern comfort food",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cuisine",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary Mac's Tea Room",
+      "Relation": "HAS_SPACE_STYLE",
+      "Node_2": "homey space",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "SpaceStyle",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

@@ -1,0 +1,137 @@
+{
+  "city": "Denver",
+  "place": "Denver Botanic Gardens",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:49:33.703408",
+  "relationships": [
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cheesman Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Congress Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chatfield State Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mount Blue Sky",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Prospect Hill Cemetery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Botanic Gardens Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Association\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Xeriscape Demonstration Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Boettcher Memorial Tropical Conservatory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{\"status\": \"landmark\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Firsthand: Creating Gardens for All People",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Publication",
+      "Attributes": "{\"category\": \"Coffee Table book\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Koichi Kawana and Kai Kwahara",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designers\"}"
+    },
+    {
+      "Node_1": "Denver Botanic Gardens",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Brian Vogt and Karen Peters and Davis Benson and Dan Obarski",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Commissioners\"}"
+    }
+  ],
+  "relationship_count": 16
+}

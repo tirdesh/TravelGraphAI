@@ -1,0 +1,169 @@
+{
+  "city": "New York",
+  "place": "Museum of Sex",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:20:06.352586",
+  "relationships": [
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2002",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened in 2002\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Church or School",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"500 feet\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Warehouse",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Other Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"500 feet\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Walking Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Walk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Sn\u00f8hetta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Daniel Gluck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founder\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Sn\u00f8hetta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Daniel Gluck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founder\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Sn\u00f8hetta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Daniel Gluck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founder\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Sn\u00f8hetta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Daniel Gluck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founder\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Sn\u00f8hetta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Daniel Gluck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founder\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Sn\u00f8hetta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum of Sex",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Daniel Gluck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founder\"}"
+    }
+  ],
+  "relationship_count": 20
+}

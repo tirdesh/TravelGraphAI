@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "Museum of Science",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:12:31.499542",
+  "relationships": [
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Massachusetts Institute of Technology (MIT)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Association of Science and Technology Centers (ASTC)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "MANAGED_BY",
+      "Node_2": "American Alliance of Museums (AAM)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cambridgeside Galleria Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Shopping_Mall",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Infinite Corridor at MIT",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rogers Building at MIT",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Charles River Dam Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Infrastructure",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Riverside MBTA station (in Newton, Massachusetts)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MIT Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cambridge, Massachusetts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Harvard University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MIT Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cambridge, Massachusetts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MIT Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

@@ -1,0 +1,105 @@
+{
+  "city": "Los Angeles",
+  "place": "Beetle House LA",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:29:22.118208",
+  "relationships": [
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "TYPE",
+      "Node_2": "Bar And Grill",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.beetlehousela.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: Closed; Tuesday: Closed; Wednesday: Closed",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.2/5.0 with 2519 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating and Reviews",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "LOCATED_AT",
+      "Node_2": "7080 Hollywood Blvd, Los Angeles, CA 90028, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_FEATURED_ACTIVITY",
+      "Node_2": "dinner theater featuring nightly shows, cocktails & imaginative fare",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_RELATED_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_RELATED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_RELATED_ACTIVITY",
+      "Node_2": "Live Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_RELATED_ATTRACTION",
+      "Node_2": "Art Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Beetle House LA",
+      "Relation": "HAS_RELATED_ACTIVITY",
+      "Node_2": "Dance Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

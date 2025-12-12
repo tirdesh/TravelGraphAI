@@ -1,0 +1,65 @@
+{
+  "city": "Austin",
+  "place": "Museum of Illusions Austin",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:25:31.757264",
+  "relationships": [
+    {
+      "Node_1": "Museum of Illusions Austin",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions Austin",
+      "Relation": "TYPE",
+      "Node_2": "Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://moiaustin.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions Austin",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 10:00\u202fAM\u2009\u2013\u20098:00\u202fPM; Tuesday: 10:00\u202fAM\u2009\u2013\u20098:00\u202fPM; Wednesday: 10:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions Austin",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.5/5.0 with 1788 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions Austin",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "11010 Domain Dr #100, Austin, TX 78758, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions Austin",
+      "Relation": "HAS_NEIGHBORING_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 7
+}

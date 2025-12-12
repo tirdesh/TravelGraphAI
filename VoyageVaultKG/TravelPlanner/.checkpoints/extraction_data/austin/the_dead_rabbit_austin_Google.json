@@ -1,0 +1,145 @@
+{
+  "city": "Austin",
+  "place": "The Dead Rabbit, Austin",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:25:08.279122",
+  "relationships": [
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "TYPE",
+      "Node_2": "Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 12:00\u202fPM\u2009\u2013\u20091:00\u202fAM; Tuesday: 12:00\u202fPM\u2009\u2013\u20092:00\u202fAM; Wednesday: 12:00\u202fPM\u2009\u2013\u20092:00\u202fAM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.5/5.0 with 473 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "204 E 6th St, Austin, TX 78701, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Dead Rabbit, Austin",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://thedeadrabbit.com/?utm_source=google_business_profile&utm_medium=gbp_view_website&utm_campaign=google_business_profile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

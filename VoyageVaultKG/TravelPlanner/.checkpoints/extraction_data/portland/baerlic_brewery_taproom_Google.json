@@ -1,0 +1,153 @@
+{
+  "city": "Portland",
+  "place": "Baerlic Brewery & Taproom",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:11:29.204727",
+  "relationships": [
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cultural Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Historical Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beach Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cafe",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cafe Visits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining Out",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1 mile\"}"
+    },
+    {
+      "Node_1": "Baerlic Brewery & Taproom",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Pub Visits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    }
+  ],
+  "relationship_count": 18
+}

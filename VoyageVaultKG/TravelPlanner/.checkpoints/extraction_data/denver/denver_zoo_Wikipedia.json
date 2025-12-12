@@ -1,0 +1,137 @@
+{
+  "city": "Denver",
+  "place": "Denver Zoo",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:52:28.830706",
+  "relationships": [
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1896",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded with the donation of an orphaned American black bear\"}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Zoological Foundation and Scientific and Cultural Facilities District (SCFD)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "FUNDING_BY",
+      "Node_2": "ticket sales and private donations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Source of Funding",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "RECOGNIZED_BY",
+      "Node_2": "Association of Zoos and Aquariums (AZA) and American Humane",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "RECOGNIZED_BY",
+      "Node_2": "World Association of Zoos and Aquariums (WAZA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "CERTIFIED_BY",
+      "Node_2": "ISO 14001 and OHSAS 18001",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Certification",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Greenest Zoo in the Country",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Achievement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "City Park of Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Zoo Lights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "first zoo in the United States to use naturalistic enclosures",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Achievement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "first zoo in the United States to use naturalistic enclosures with Bear Mountain exhibit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Achievement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "first zoo in the United States to use naturalistic enclosures with Primate Panorama exhibit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Achievement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "first zoo in the United States to use naturalistic enclosures with Predator Ridge exhibit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Achievement",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Zoo",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "first zoo in the United States to use naturalistic enclosures with Toyota Elephant Passage exhibit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Achievement",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Philadelphia",
+  "place": "Philadelphia Museum of Art",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:13:18.544961",
+  "relationships": [
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1876",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"chartered for the Centennial Exposition in Philadelphia\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Eakins Oval",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Benjamin Franklin Parkway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fairmount Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mount Pleasant House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cedar Grove House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ruth and Raymond G. Perelman Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Classes and Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "University of the Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art Education and Preservation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field_of_Knowledge",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art History and Collection",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field_of_Knowledge",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Philadelphia Museum of Art",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Artistic Inspiration and Creativity",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field_of_Knowledge",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

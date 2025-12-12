@@ -1,0 +1,177 @@
+{
+  "city": "Boston",
+  "place": "Charles River Esplanade",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:11:35.661097",
+  "relationships": [
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1910",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"dedicated as the Boston Embankment\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Waterfront",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Waterfront",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Harbor",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Harbor",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Beach",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Library",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Garden",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Museum of Science",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Longfellow Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Bridge",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Harvard Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Bridge",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Beacon Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Massachusetts Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Massachusetts General Hospital",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hospital",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Longfellow Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Bridge",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Dr. Paul Dudley White Bike",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Herter Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Charles River Esplanade",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Boston University Marsh Chapel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Church",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 21
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Los Angeles",
+  "place": "Los Angeles County Museum of Art",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:36:19.937069",
+  "relationships": [
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Screenings & Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Hotel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Cinema",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Theater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2.0 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3.0 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"4.0 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5.0 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles County Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Science Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"6.0 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

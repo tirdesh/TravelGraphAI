@@ -1,0 +1,129 @@
+{
+  "city": "San Francisco",
+  "place": "Exploratorium",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:11:02.437971",
+  "relationships": [
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1969",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Founded by physicist and educator Frank Oppenheimer\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Piers 15 and 17 on San Francisco's waterfront",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "MANAGED_BY",
+      "Node_2": "San Francisco Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"funding_source\": \"grants and support from the San Francisco Foundation\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "participatory exhibits and hands-on learning methods",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{\"description\": \"divided into several galleries, mainly separated by content\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Outdoor Exploratorium in Fort Mason area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Community \u03c0 Day event",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Iron Science Teacher competition",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Monthly events like 'Full-Sun Science'",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Deutsches Museum in Munich, Germany",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"world's largest science museum\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "University of Colorado physics department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"influence\": \"Influenced by the University of Colorado's physics department\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "San Francisco Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"funding_source\": \"grants and support from the San Francisco Foundation\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "The Bancroft Library at UC Berkeley",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Library",
+      "Attributes": "{\"collection\": \"Guide to the Exploratorium Records\"}"
+    },
+    {
+      "Node_1": "Exploratorium",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Oxford University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "University",
+      "Attributes": "{\"influence\": \"List of science centers in 43 countries after the example of the Exploratorium\"}"
+    }
+  ],
+  "relationship_count": 15
+}

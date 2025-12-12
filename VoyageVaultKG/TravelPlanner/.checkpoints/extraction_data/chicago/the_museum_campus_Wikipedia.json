@@ -1,0 +1,145 @@
+{
+  "city": "Chicago",
+  "place": "The Museum Campus",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:48:36.314350",
+  "relationships": [
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "OPENED_ON",
+      "Node_2": "June 4, 1998",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"after the northbound lanes of Lake Shore Drive had been moved west of Soldier Field in 1996\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark2",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark3",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark4",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark5",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark6",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark7",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark8",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1 mile\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark9",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark10",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"2 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark11",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark12",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"4 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark13",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark14",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"6 miles\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark15",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"7 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

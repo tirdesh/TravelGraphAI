@@ -1,0 +1,169 @@
+{
+  "city": "Chicago",
+  "place": "The Light of Truth Ida B. Wells National Monument",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:55:12.524712",
+  "relationships": [
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Richard Hunt",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Artist\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2021",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ida B. Wells Homes Housing Complex",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Walking Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Ida B. Wells Commemorative Art Committee",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Public Art Walks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Walking Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Walks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Art Walks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "The Light of Truth Ida B. Wells National Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    }
+  ],
+  "relationship_count": 20
+}

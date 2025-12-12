@@ -1,0 +1,169 @@
+{
+  "city": "Las Vegas",
+  "place": "Bellagio Fountains",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:00:06.130441",
+  "relationships": [
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "MANAGED_BY",
+      "Node_2": "MGM Resorts International",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Cosmopolitan of Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining at Bellagio Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Conservatory and Botanical Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping at The Cosmopolitan",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Spa at Bellagio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Palazzo Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Gaming at Bellagio Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Cosmopolitan of Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining at The Cosmopolitan Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Spa at The Venetian",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Palazzo Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Gaming at The Palazzo Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 20
+}

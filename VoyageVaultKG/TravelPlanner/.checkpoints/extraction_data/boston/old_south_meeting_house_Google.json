@@ -1,0 +1,153 @@
+{
+  "city": "Boston",
+  "place": "Old South Meeting House",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:33:18.314001",
+  "relationships": [
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "December Tea Party Reenactments",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Boston Tourism Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Revolutionary Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Walking Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Faneuil Hall Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston City Hall Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Symphony Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.1 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.2 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.3 miles\"}"
+    },
+    {
+      "Node_1": "Old South Meeting House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.4 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

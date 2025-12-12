@@ -1,0 +1,121 @@
+{
+  "city": "Portland",
+  "place": "Pittock Mansion",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:12:23.456067",
+  "relationships": [
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1914",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"built as a private home for Henry Pittock and his wife, Georgiana\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Edward T. Foulkes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Forest Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1,000 feet (300 m)\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Birdwatching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Touring",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wildwood Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Rose Festival",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Register of Historic Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Rose Society",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Birdwatching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Rose Show",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Touring",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 14
+}

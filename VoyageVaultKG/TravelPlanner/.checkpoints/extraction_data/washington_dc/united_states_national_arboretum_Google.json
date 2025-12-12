@@ -1,0 +1,57 @@
+{
+  "city": "Washington DC",
+  "place": "United States National Arboretum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:15:04.107141",
+  "relationships": [
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall and Memorial Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"name\": \"Shady Grove Metro Station\", \"line\": \"Green Line\"}"
+    },
+    {
+      "Node_1": "United States National Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

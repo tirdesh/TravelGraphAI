@@ -1,0 +1,73 @@
+{
+  "city": "Philadelphia",
+  "place": "Food Forest at Fairmount Park Horticulture Center",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:15:23.294654",
+  "relationships": [
+    {
+      "Node_1": "Food Forest at Fairmount Park Horticulture Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Food Forest at Fairmount Park Horticulture Center",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Food Forest at Fairmount Park Horticulture Center",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Food Forest at Fairmount Park Horticulture Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Food Forest at Fairmount Park Horticulture Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Food Forest at Fairmount Park Horticulture Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Food Forest at Fairmount Park Horticulture Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Fairmount Park Horticulture Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Food Forest at Fairmount Park Horticulture Center",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Philadelphia's Cultural Heritage",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

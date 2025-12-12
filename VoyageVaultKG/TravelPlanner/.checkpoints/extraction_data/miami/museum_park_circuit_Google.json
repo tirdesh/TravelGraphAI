@@ -1,0 +1,137 @@
+{
+  "city": "Miami",
+  "place": "Museum Park Circuit",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:13:19.630663",
+  "relationships": [
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco Historic District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami-Dade County Parks, Recreation and Open Spaces",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Pavilion",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Playground",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Boat Launch",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Fishing Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Pavilion Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum Park Circuit",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Pavilion Amphitheater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

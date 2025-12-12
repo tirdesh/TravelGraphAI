@@ -1,0 +1,145 @@
+{
+  "city": "Las Vegas",
+  "place": "Tournament of Kings",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:50:27.532007",
+  "relationships": [
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1990",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Opened in June 1990, Tournament of Kings was the third-longest running show on the Las Vegas Strip in 2018.\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Circus Circus Enterprises",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Mike Hartzell",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Entertainment Director\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Tournament of Kings",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

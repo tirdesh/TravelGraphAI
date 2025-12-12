@@ -1,0 +1,145 @@
+{
+  "city": "Atlanta",
+  "place": "Illuminarium Atlanta",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:33:35.400039",
+  "relationships": [
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "TYPE_OF",
+      "Node_2": "Tourist Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.illuminarium.com/atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: Closed; Tuesday: Closed; Wednesday: Closed",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_RATING",
+      "Node_2": "3.9/5.0 with 2519 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "LOCATED_AT",
+      "Node_2": "550 Somerset Terrace NE, Atlanta, GA 30306, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_FEATURES",
+      "Node_2": "Laser-projected images of landscapes & wildlife plus a cocktail bar with changing virtual backdrops.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_ADJACENT_PLACE",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_RELATED_ATTRACTION",
+      "Node_2": "Adjacent Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_ACCESSIBILITY_INFO",
+      "Node_2": "Accessible by wheelchair and elevator.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "AccessibilityInfo",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_NEAREST_TRANSPORTATION",
+      "Node_2": "Nearest Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Associated Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_CULTURAL_IMPORTANCE",
+      "Node_2": "Cultural Significance",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_HISTORICAL_CONTEXT",
+      "Node_2": "From text",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "HistoricalContext",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Illuminarium Atlanta",
+      "Relation": "HAS_RELATED_PERSON",
+      "Node_2": "Related Person",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

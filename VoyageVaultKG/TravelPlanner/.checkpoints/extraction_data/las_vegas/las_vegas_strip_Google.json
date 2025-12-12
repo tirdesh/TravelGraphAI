@@ -1,0 +1,153 @@
+{
+  "city": "Las Vegas",
+  "place": "Las Vegas Strip",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:58:55.235278",
+  "relationships": [
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Casinos, Hotels, Restaurants & Nightclubs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Palace Hotel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MGM Grand Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.1 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Stratosphere Tower",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.2 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio All Suite Hotel by Meli\u00e1",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.3 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Four Seasons Hotel Las Vegas at The Palazzo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.4 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.5 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Cosmopolitan of Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.6 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

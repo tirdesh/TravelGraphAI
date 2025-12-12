@@ -1,0 +1,137 @@
+{
+  "city": "Miami",
+  "place": "Jungle Island",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:13:59.723379",
+  "relationships": [
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RELAUNCHED_AS",
+      "Node_2": "Parrot Jungle Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RENAME_TO",
+      "Node_2": "Jungle Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Pinecrest, Florida",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RENAME_TO",
+      "Node_2": "Parrot Jungle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RENAME_TO",
+      "Node_2": "Parrot Jungle Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami, Florida, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RENAME_TO",
+      "Node_2": "Parrot Jungle Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RENAME_TO",
+      "Node_2": "Jungle Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "OPENED_ON",
+      "Node_2": "December 20, 1936",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Date",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "OPENED_ON",
+      "Node_2": "June 28, 2003",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Date",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RENAME_TO",
+      "Node_2": "Parrot Jungle Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RENAME_TO",
+      "Node_2": "Jungle Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Parrot Jungle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pinecrest Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

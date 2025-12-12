@@ -1,0 +1,137 @@
+{
+  "city": "Chicago",
+  "place": "Chicago Architecture Center",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:51:31.541369",
+  "relationships": [
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Architecture Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Support\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Parks of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"type\": \"Public Space\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Architecture Education and Research",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field of Study",
+      "Attributes": "{\"specialization\": \"Architectural History\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago's Cultural Landscape",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landscape",
+      "Attributes": "{\"role\": \"Icon\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Cultural Institutions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"type\": \"Support\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Loop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"type\": \"Neighborhood\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Educational Programs and Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Interactive\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "American Institute of Architects",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Member\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Loop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"type\": \"Neighborhood\"}"
+    },
+    {
+      "Node_1": "Chicago Architecture Center",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Public Art Installations",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Artwork",
+      "Attributes": "{\"type\": \"Permanent\"}"
+    }
+  ],
+  "relationship_count": 16
+}

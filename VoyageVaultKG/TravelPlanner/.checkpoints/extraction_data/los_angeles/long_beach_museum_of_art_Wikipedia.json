@@ -1,0 +1,81 @@
+{
+  "city": "Los Angeles",
+  "place": "Long Beach Museum of Art",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:27:45.833497",
+  "relationships": [
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1961",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"The Los Angeles County Museum of Art (LACMA) was established as a museum in 1961, splitting from the Los Angeles Museum of History, Science and Art.\"}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "La Brea Tar Pits (George C. Page Museum)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles County Museum of Art (LACMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Film and Concert Series",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Los Angeles County Museum of Art (LACMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"relationship_type\": \"parent organization\"}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Long Beach Museum of Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Film and Concert Series",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

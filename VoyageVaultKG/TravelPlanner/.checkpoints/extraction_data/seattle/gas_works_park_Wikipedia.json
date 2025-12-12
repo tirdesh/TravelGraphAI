@@ -1,0 +1,89 @@
+{
+  "city": "Seattle",
+  "place": "Gas Works Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:45:21.043081",
+  "relationships": [
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1906",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"the plant operated from 1906 to 1956\"}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Richard Haag",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Seattle landscape architect\"}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "RENAME_TO",
+      "Node_2": "Myrtle Edwards Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Richard Haag",
+      "Relation": "AWARDED",
+      "Node_2": "American Society of Landscape Architects Presidents Award of Design Excellence for the project.",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Award",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lake Union",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "WaterBody",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Peace Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Fireworks Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Burke\u2013Gilman Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Trail",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Gas Works Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Parks and Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

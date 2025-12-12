@@ -1,0 +1,57 @@
+{
+  "city": "Atlanta",
+  "place": "Pemberton Place",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:17:05.211477",
+  "relationships": [
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coca-Cola Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Aquarium of the Pacific Northwest",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Civil Rights Learning Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Green Space",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

@@ -1,0 +1,105 @@
+{
+  "city": "Seattle",
+  "place": "The Museum of Flight",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:44:19.490466",
+  "relationships": [
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "TYPE",
+      "Node_2": "Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.museumofflight.org/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 10:00\u202fAM\u2009\u2013\u20095:00\u202fPM; Tuesday: 10:00\u202fAM\u2009\u2013\u20095:00\u202fPM; Wednesday: 10:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.8/5.0 with 17525 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "Seattle, WA 98108, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "HAS_TYPE_OF_CONTENT",
+      "Node_2": "Aircraft & space vehicles on display, plus historical exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "HAS_ACCESSIBILITY_INFORMATION",
+      "Node_2": "Accessible by public transportation, including the Seattle Center Monorail and Metro buses",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Center Foundation, Inc.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

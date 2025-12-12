@@ -1,0 +1,145 @@
+{
+  "city": "San Francisco",
+  "place": "Golden Gate Bridge",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:21:05.588523",
+  "relationships": [
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Joseph Strauss, Leon Moisseiff, Irving Morrow and Charles Ellis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Engineer\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1937",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "NaturalFeature",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marin County",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Pedestrian and Bicycle Traffic",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "U.S. Route 101 and California State Route 1",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco and California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "PlaceName",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "State",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "State",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco, United States and California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco, United States and California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco, United States and California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco, United States and California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Golden Gate Bridge",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco, United States and California, United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "GeographicRegion",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    }
+  ],
+  "relationship_count": 17
+}

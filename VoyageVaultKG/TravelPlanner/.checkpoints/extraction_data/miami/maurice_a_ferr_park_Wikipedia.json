@@ -1,0 +1,145 @@
+{
+  "city": "Miami",
+  "place": "Maurice A. Ferr\u00e9 Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:10:52.855488",
+  "relationships": [
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architecture",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami-Dade County Parks and Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Puerto Rican culture contributions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{\"role\": \"Historical landmark\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Camping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Fishing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Kayaking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    }
+  ],
+  "relationship_count": 17
+}

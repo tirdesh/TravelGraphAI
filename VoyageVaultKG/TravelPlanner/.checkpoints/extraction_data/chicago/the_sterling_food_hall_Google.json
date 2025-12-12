@@ -1,0 +1,89 @@
+{
+  "city": "Chicago",
+  "place": "The Sterling Food Hall",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:54:33.778915",
+  "relationships": [
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "TYPE",
+      "Node_2": "Food Court",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.thesterlingfoodhall.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 8:00\u202fAM\u2009\u2013\u20098:00\u202fPM; Tuesday: 8:00\u202fAM\u2009\u2013\u20098:00\u202fPM; Wednesday: 8:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.8/5.0 with 79 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.thesterlingfoodhall.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "125 S Clark St, Chicago, IL 60603, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "HAS_NEIGHBORHOOD",
+      "Node_2": "Loop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Riverwalk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Sterling Food Hall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

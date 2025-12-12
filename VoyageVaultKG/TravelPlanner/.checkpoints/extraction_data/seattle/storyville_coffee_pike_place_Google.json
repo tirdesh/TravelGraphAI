@@ -1,0 +1,153 @@
+{
+  "city": "Seattle",
+  "place": "Storyville Coffee Pike Place",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:50:37.736994",
+  "relationships": [
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "TYPE",
+      "Node_2": "Coffee Shop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pike Place Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus, Metro\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Tourism Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Seattle's Cultural Hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Pike Place Market Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Coffee Tasting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Storyville Coffee Pike Place",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Wood Clad Digs with Fireplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Seattle Center Food Court",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Food Court\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Seattle's Cultural Hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cocktail Making Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Storyville Coffee Pike Place",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Wood Clad Digs with Fireplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

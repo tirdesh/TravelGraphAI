@@ -1,0 +1,201 @@
+{
+  "city": "Austin",
+  "place": "Barton Springs Pool",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:33:27.491358",
+  "relationships": [
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Zilker Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Barton Creek",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "NaturalFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Main Barton Spring",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "NaturalFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Parthenia Spring",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "NaturalFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Eliza Spring",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "NaturalFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Zenobia Spring",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "NaturalFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin City Limits Stadium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "University of Texas at Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Zilker Park Pavilion",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barton Springs Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 24
+}

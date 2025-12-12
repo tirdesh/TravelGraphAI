@@ -1,0 +1,145 @@
+{
+  "city": "San Francisco",
+  "place": "SPARK Gardens",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:15:47.799667",
+  "relationships": [
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Bike",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Ferry Building Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Station",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Public Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Public Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Gardening",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Public Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Gardens",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

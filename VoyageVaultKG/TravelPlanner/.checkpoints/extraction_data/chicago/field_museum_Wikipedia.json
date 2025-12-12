@@ -1,0 +1,129 @@
+{
+  "city": "Chicago",
+  "place": "Field Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:49:54.336817",
+  "relationships": [
+    {
+      "Node_1": "Field Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Botanic Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Park District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway, Bus\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Natural History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Educational Programs, Scientific Research",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Exhibitions, Collections\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "O'Hare International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Marshall Field",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Benefactor\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Temporary Exhibitions, In-house Productions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Exhibits\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "RESEARCH_BASED_ON",
+      "Node_2": "Natural History Collections, Biodiversity Studies",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "HONORED_BY",
+      "Node_2": "Marshall Field",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Benefactor\"}"
+    },
+    {
+      "Node_1": "Field Museum",
+      "Relation": "OWNED_BY",
+      "Node_2": "Chicago Park District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

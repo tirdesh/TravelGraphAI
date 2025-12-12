@@ -1,0 +1,153 @@
+{
+  "city": "San Francisco",
+  "place": "Coit Tower",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:19:40.177509",
+  "relationships": [
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Telegraph Hill",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "MANAGED_BY",
+      "Node_2": "San Francisco Recreation and Parks Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Manager\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Muni Metro",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "WPA Murals Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Parrot Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Observation Deck Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Parrot Watching Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Bird Watching Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Picnicking Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Observation Deck Tours with Parrots",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Coit Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Observation Deck Tours with Parrots and Birds",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 18
+}

@@ -1,0 +1,89 @@
+{
+  "city": "Seattle",
+  "place": "Pacific Science Center",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:42:41.124119",
+  "relationships": [
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Pacific Science Center Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Seattle Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Science Exhibits and Laser Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "IMAX Movies",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Film\"}"
+    },
+    {
+      "Node_1": "Pacific Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Tropical Butterfly House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

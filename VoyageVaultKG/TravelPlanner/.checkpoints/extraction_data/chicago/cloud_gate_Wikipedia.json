@@ -1,0 +1,129 @@
+{
+  "city": "Chicago",
+  "place": "Cloud Gate",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:58:59.049594",
+  "relationships": [
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Anish Kapoor",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Millennium Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Columbus Drive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Road",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Chicago Millennium Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Stainless steel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Tourism",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "REQUIRES_ACCESSIBILITY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Facility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Anish Kapoor",
+      "Relation": "DESIGNER_OF",
+      "Node_2": "Cloud Gate",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Landmark",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chase Promenade and McCormick Tribune Plaza & Ice Rink",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cloud Gate",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Loop Community Area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Area",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Anish Kapoor",
+      "Relation": "LIVES_IN",
+      "Node_2": "London, England",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Place",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

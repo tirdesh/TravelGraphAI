@@ -1,0 +1,129 @@
+{
+  "city": "Austin",
+  "place": "Zilker Metropolitan Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:29:39.791096",
+  "relationships": [
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "TYPE",
+      "Node_2": "Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Botanical Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Spring-fed Pool",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Theater",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Sports Facilities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Austin Parks and Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Austin landmark and cultural hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "REVIEW_COUNT",
+      "Node_2": "5871",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Number",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "RATING",
+      "Node_2": "4.7/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "WEBSITE",
+      "Node_2": "https://www.austintexas.gov/department/zilker-metropolitan-park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Zilker Metropolitan Park",
+      "Relation": "HOURS_OF_OPERATION",
+      "Node_2": "Monday: 5:00\u202fAM\u2009\u2013\u200910:00\u202fPM; Tuesday: 5:00\u202fAM\u2009\u2013\u200910:00\u202fPM; Wednesday: 5:00\u202fAM\u2009\u2013\u200910:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "TimePeriods",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Nashville",
+  "place": "Adventure Science Center",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:49:41.345088",
+  "relationships": [
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "TYPE_OF",
+      "Node_2": "Tourist Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.adventuresci.org/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 9:00\u202fAM\u2009\u2013\u20093:00\u202fPM; Tuesday: Closed; Wednesday: Closed",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.5/5.0 with 6017 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "800 Fort Negley Blvd, Nashville, TN 37203, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_NEIGHBORHOOD",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Hands-On Exhibits, Planetarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "CULTURAL_IMPORTANCE_OF",
+      "Node_2": "Educational Museum for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_FEATURED_ARCHITECTURE_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architectural Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Nashville Convention and Visitors Corporation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "HAS_ASSOCIATION_ORGANIZATION",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Atlanta",
+  "place": "Centennial Olympic Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:35:50.726709",
+  "relationships": [
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1996",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"as part of the infrastructure improvements for the 1996 Summer Olympics\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "EDAW",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Landscape Architect\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Bricks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{\"material_type\": \"many contributors ordered replica bricks to keep for themselves as souvenirs\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia World Congress Center Authority",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Summer Music Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia World Congress Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Imagine It! Children's Museum of Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "CNN Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "College Football Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mercedes-Benz Stadium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "State Farm Arena",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Georgia World Congress Center Authority",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Atlanta Convention and Visitors Bureau",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Atlanta Apparel Mart",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Olympic Park",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Omni Hotel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

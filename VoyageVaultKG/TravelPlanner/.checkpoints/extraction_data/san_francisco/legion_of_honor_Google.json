@@ -1,0 +1,161 @@
+{
+  "city": "San Francisco",
+  "place": "Legion of Honor",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:14:53.819962",
+  "relationships": [
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Golden Gate Bridge Sightseeing Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Fine Arts Museums of San Francisco (FAMSF)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "TypeOfPlace",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "BART (Bay Area Rapid Transit)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fisherman's Wharf",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alcatraz Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3.5 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Presidio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Palace of Fine Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The San Francisco Museum of Modern Art (SFMOMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The San Francisco Museum of Contemporary Art (SFMoCA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The San Francisco War Memorial and Performing Arts Center (War Memorial Auditorium)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The San Francisco Civic Auditorium (Civic Auditorium)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Legion of Honor",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The San Francisco Civic Auditorium (Civic Auditorium)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

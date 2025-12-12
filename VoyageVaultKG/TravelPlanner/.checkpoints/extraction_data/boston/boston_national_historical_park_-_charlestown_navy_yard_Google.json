@@ -1,0 +1,121 @@
+{
+  "city": "Boston",
+  "place": "Boston National Historical Park - Charlestown Navy Yard",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:31:13.379643",
+  "relationships": [
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Ranger-guided tours & talks about the city's history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "HAS_VISITOR_CENTER",
+      "Node_2": "Visitor Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "HAS_VISITOR_CENTER",
+      "Node_2": "Visitor Center 2",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.nps.gov/bost/index.htm",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: Open 24 hours; Tuesday: Open 24 hours; Wednesday: Open 24 hours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.7/5.0 with 11115 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service (NPS)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Charlestown Navy Yard (historical site)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Site",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "DESIGNATED_AS",
+      "Node_2": "National Historic Landmark District (NHD)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Designation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Boston National Historical Park - Charlestown Navy Yard",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Historical significance and maritime history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "ReasonForVisit",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 14
+}

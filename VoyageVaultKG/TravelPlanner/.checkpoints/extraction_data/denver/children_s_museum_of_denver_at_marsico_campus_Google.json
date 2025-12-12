@@ -1,0 +1,169 @@
+{
+  "city": "Denver",
+  "place": "Children's Museum of Denver at Marsico Campus",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:49:05.387802",
+  "relationships": [
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Denver Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Interactive Exhibits for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Characteristic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Education and Community Engagement",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Purpose",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation Hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Exhibits for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Stone, Wood, Brick",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Exhibits for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Exhibits for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Children's Museum of Denver at Marsico Campus",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Interactive Exhibits for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 20
+}

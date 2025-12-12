@@ -1,0 +1,185 @@
+{
+  "city": "Miami",
+  "place": "South Beach",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:15:52.548551",
+  "relationships": [
+    {
+      "Node_1": "South Beach",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Biscayne Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Waterbody",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlantic Ocean",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ocean",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1913",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Collins Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Bridge",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lummus Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Venetian Causeway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Bridge",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MacArthur Causeway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Bridge",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Gay Pride",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach Gay Pride",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chaz Bono",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Will Smith",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Martin Lawrence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "LeBron James",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Heat",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Sports_Club",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Joe's Stone Crab",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Restaurant",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Birdcage (film)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Film",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bad Boys (film)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Film",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bad Boys II (film)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Film",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Last Resort (film)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Film",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miamibeachgaypride",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 22
+}

@@ -1,0 +1,65 @@
+{
+  "city": "Chicago",
+  "place": "The Museum Campus",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:48:48.072739",
+  "relationships": [
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Adler Planetarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Shedd Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Field Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum Campus",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Park District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

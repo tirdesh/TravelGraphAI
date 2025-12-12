@@ -1,0 +1,169 @@
+{
+  "city": "New York",
+  "place": "Theodore Roosevelt Birthplace National Historic Site",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:18:10.303392",
+  "relationships": [
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"built in 1848 and bought by the Roosevelts in 1854\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Theodore Roosevelt Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Edith Roosevelt and her two sisters",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Historic Site, listed on the National Register of Historic Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Status",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Museum next door",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Row house next door (Roosevelt's)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Presidential memorial site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of residences of presidents of the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of museums and cultural institutions in New York City",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of New York City Designated Landmarks in Manhattan from 14th to 59th Streets",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Register of Historic Places listings in Manhattan from 14th to 59th Streets",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Presidential memorials in the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of residences of presidents of the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of museums and cultural institutions in New York City",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of New York City Designated Landmarks in Manhattan from 14th to 59th Streets",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Register of Historic Places listings in Manhattan from 14th to 59th Streets",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Presidential memorials in the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 20
+}

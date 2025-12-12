@@ -1,0 +1,185 @@
+{
+  "city": "Los Angeles",
+  "place": "Los Angeles State Historic Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:35:22.342939",
+  "relationships": [
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "TYPE",
+      "Node_2": "State Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Downtown Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Red Line",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "California Department of Parks and Recreation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Broad Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Watts Towers Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    }
+  ],
+  "relationship_count": 22
+}

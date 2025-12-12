@@ -1,0 +1,65 @@
+{
+  "city": "Boston",
+  "place": "Harvard University",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:40:56.781759",
+  "relationships": [
+    {
+      "Node_1": "Harvard University",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Harvard University",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1636",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Harvard University",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Harvard University",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Harvard University",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cultural Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Harvard University",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Harvard University",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Cambridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Miami",
+  "place": "Phillip & Patricia Frost Museum of Science",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:12:18.801978",
+  "relationships": [
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Weather and Technology Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Planetarium Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Aquarium Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Pavilion",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bayside Park Playground",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science Festival",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science Lectures and Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science Summer Camps",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science Teacher Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science After-School Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science Family Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science Night Out Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Frost Science Virtual Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

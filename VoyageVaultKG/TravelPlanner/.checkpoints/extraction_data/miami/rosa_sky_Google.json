@@ -1,0 +1,41 @@
+{
+  "city": "Miami",
+  "place": "Rosa Sky",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:10:00.540109",
+  "relationships": [
+    {
+      "Node_1": "Rosa Sky",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Rosa Sky",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Rosa Sky",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Rosa Sky",
+      "Relation": "TYPE_OF_PLACE",
+      "Node_2": "Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "PlaceType",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 4
+}

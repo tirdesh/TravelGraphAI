@@ -1,0 +1,169 @@
+{
+  "city": "Portland",
+  "place": "Lan Su Chinese Garden",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:08:44.028953",
+  "relationships": [
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1999",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"groundbreaking occurred in July 1999, and construction was completed 14 months later\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Kuang Zhen",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Designer\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "65 artisans from Suzhou",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Group",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "NW Natural Land",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Land",
+      "Attributes": "{\"distance\": \"unknown\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Non-profit group that operates the garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Chinese gardens and the Four Arts of the Chinese Scholar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Old Town Chinatown neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Chinatown area",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Area",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence vandalism incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence hate crimes incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence visitors falling into Lake Zither incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence visitors drug use incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence racist pamphlets incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence red paint incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence visitors quitting incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lan Su Chinese Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland city officials security fence visitors COVID-19 pandemic incidents",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 20
+}

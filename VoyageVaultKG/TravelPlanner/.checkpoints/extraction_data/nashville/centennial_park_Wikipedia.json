@@ -1,0 +1,145 @@
+{
+  "city": "Nashville",
+  "place": "Centennial Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:59:02.120977",
+  "relationships": [
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1903",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"reopened in 1903\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Vanderbilt University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"two miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Music Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government_Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Athens of the South",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "PlaceName",
+      "Attributes": "{\"historical_significance\": \"status as 'The Athens of the South'\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Springs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Site",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Elliston Place",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "West End Avenue (U.S. Highway 70S)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Road",
+      "Attributes": "{\"distance\": \"two miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Mansion",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Springs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Site",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Springs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Site",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Springs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Site",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Springs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Site",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Springs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Site",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Centennial Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cockrill Springs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Natural_Site",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

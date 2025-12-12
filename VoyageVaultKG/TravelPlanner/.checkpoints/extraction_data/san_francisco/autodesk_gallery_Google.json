@@ -1,0 +1,49 @@
+{
+  "city": "San Francisco",
+  "place": "Autodesk Gallery",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:17:35.646361",
+  "relationships": [
+    {
+      "Node_1": "Autodesk Gallery",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Autodesk Gallery",
+      "Relation": "TYPE",
+      "Node_2": "Art Gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Autodesk Gallery",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.autodesk.com/gallery",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Autodesk Gallery",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.7/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Autodesk Gallery",
+      "Relation": "HAS_NUMBER_OF_REVIEWS",
+      "Node_2": "478",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Number",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 5
+}

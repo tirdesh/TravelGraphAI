@@ -1,0 +1,145 @@
+{
+  "city": "Washington DC",
+  "place": "Mary McLeod Bethune Council House National Historic Site",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:34:56.321949",
+  "relationships": [
+    {
+      "Node_1": "Mary McLeod Bethune Council House National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "African American History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Civil Rights Leader Mary McLeod Bethune",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "OPENING_HOURS",
+      "Node_2": "Monday: Closed; Tuesday: Closed; Wednesday: Closed",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "REQUIRES_RESERVATION",
+      "Node_2": "No",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Boolean",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "REQUIRES_ID",
+      "Node_2": "Yes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Boolean",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "REQUIRES_VISA",
+      "Node_2": "No",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Boolean",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "REQUIRES_CHILDREN",
+      "Node_2": "Yes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Boolean",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mary McLeod Bethome Council House National Historic Site",
+      "Relation": "REQUIRES_GROUP_SIZE_LIMITATION",
+      "Node_2": "No",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Boolean",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

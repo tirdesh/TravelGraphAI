@@ -1,0 +1,57 @@
+{
+  "city": "Seattle",
+  "place": "Connections Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:45:03.307165",
+  "relationships": [
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Seattle Department of Neighborhoods",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Telecommunications History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

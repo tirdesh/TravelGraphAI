@@ -1,0 +1,169 @@
+{
+  "city": "Nashville",
+  "place": "Grand Ole Opry",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:56:15.399804",
+  "relationships": [
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1925",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"November 28, 1925\"}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ryman Auditorium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Touring",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro Nashville/Davidson County line",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Opry Entertainment (a joint venture between NBCUniversal, Atairos and majority shareholder Ryman Hospitality Properties)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Nashville, Tennessee",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visiting Attractions in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Festivals in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Awards in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Tours in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Concerts in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Festivals in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Awards in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Tours in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Concerts in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Festivals in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Awards in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Tours in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Grand Ole Opry",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attend Country Music Concerts in Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 20
+}

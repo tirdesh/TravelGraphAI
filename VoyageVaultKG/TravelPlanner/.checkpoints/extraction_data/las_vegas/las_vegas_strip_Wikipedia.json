@@ -1,0 +1,145 @@
+{
+  "city": "Las Vegas",
+  "place": "Las Vegas Strip",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:58:25.351114",
+  "relationships": [
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1973",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"MGM Grand Hotel and Casino opened on December 4, 1973\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bonanza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Galaxy Motel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Three Coins Motel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MGM Grand Hotel and Casino (1973\u201386)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bally's Las Vegas (1986\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas (1999\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Horseshoe Las Vegas (2022\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Grand Bazaar Shops (2015\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Jubilee! (1981\u20132016)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Horseshoe Las Vegas (2022\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas (1999\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Horseshoe Las Vegas (2022\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Horseshoe Las Vegas (2022\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Horseshoe Las Vegas (2022\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    },
+    {
+      "Node_1": "Las Vegas Strip",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Horseshoe Las Vegas (2022\u2013present)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

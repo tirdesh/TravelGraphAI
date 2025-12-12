@@ -1,0 +1,153 @@
+{
+  "city": "Las Vegas",
+  "place": "Bellagio Hotel & Casino",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:46:49.508633",
+  "relationships": [
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1986",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay Resort and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Phil Ruffin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Owner and Operator\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MGM Grand Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Circus Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio All Suite Hotel by Meli\u00e1",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Casino Games",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Spa and Wellness",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Hotel & Casino",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts and Live Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    }
+  ],
+  "relationship_count": 18
+}

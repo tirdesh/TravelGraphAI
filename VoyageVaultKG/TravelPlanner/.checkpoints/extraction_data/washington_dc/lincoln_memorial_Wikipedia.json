@@ -1,0 +1,169 @@
+{
+  "city": "Washington DC",
+  "place": "Lincoln Memorial",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:30:06.677638",
+  "relationships": [
+    {
+      "Node_1": "Lincoln Memorial",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lincoln Memorial",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Henry Bacon",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1922",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"dedicated in 1893, constructed between 1922 and 1923\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Monument",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "World War II Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Henry Bacon",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1922",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"dedicated in 1893, constructed between 1922 and 1923\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Monument",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "World War II Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lincoln Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Tidal Basin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National World War II Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "March on Washington for Jobs and Freedom site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "March on the Pentagon site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National World War II Memorial site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "March on the Pentagon site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "March on Washington for Jobs and Freedom site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Lincoln Memorial Reflecting Pool",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "March on the Pentagon site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 20
+}

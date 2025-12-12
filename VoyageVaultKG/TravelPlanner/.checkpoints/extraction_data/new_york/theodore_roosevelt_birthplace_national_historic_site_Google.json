@@ -1,0 +1,129 @@
+{
+  "city": "New York",
+  "place": "Theodore Roosevelt Birthplace National Historic Site",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:18:35.071391",
+  "relationships": [
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1923",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Museum founded in 1923 offering guided tours of period rooms in historic home of the 26th president.\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"activity_type\": \"tours\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours of Period Rooms in Historic Home",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Not Specified Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEAREST_TRANSPORTATION",
+      "Node_2": "Not Specified Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Theodore Roosevelt",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Historical Landmark\"}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Home of Theodore Roosevelt",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Figure",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Preservation of Theodore Roosevelt's Home and Legacy",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "REQUIRES_ACCESSIBILITY_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEAREST_TRANSPORTATION",
+      "Node_2": "Subway Station (Not Specified)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEAREST_TRANSPORTATION",
+      "Node_2": "Bike Share Station (Not Specified)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEAREST_TRANSPORTATION",
+      "Node_2": "Walking Distance (Not Specified)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Theodore Roosevelt Birthplace National Historic Site",
+      "Relation": "NEAREST_TRANSPORTATION",
+      "Node_2": "Taxi Stand (Not Specified)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

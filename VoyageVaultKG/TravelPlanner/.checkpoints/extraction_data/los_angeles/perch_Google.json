@@ -1,0 +1,89 @@
+{
+  "city": "Los Angeles",
+  "place": "Perch",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:29:37.682803",
+  "relationships": [
+    {
+      "Node_1": "Perch",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "French Cuisine",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cuisine",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cocktails",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles County Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Perch",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Small Plates",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

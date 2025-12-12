@@ -1,0 +1,153 @@
+{
+  "city": "San Francisco",
+  "place": "Fisherman's Wharf",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:23:28.055464",
+  "relationships": [
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alcatraz Island",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "BART (Bay Area Rapid Transit)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"significance\": \"historical and cultural\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Granite Hill",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Embarcadero",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Public Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Public Market (North End)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Public Market (South End)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Public Market (East End)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Public Market (West End)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Public Market (South End)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Fisherman's Wharf",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Public Market (North End)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

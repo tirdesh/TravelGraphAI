@@ -1,0 +1,57 @@
+{
+  "city": "Chicago",
+  "place": "Time Out Market Chicago",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:52:56.579193",
+  "relationships": [
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Subway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Time Out Market Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Time Out Group",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

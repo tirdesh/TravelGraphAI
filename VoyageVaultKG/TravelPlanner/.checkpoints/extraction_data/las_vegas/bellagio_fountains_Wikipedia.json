@@ -1,0 +1,161 @@
+{
+  "city": "Las Vegas",
+  "place": "Bellagio Fountains",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:59:32.448901",
+  "relationships": [
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1998",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened with the resort on October 15, 1998\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Weddings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"occasion\": \"ceremony and reception\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay Resort and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian Resort Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Macau and Wynn Palace Resorts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Weddings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"occasion\": \"ceremony and reception\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian Resort Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Bellagio Fountains",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Macau and Wynn Palace Resorts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

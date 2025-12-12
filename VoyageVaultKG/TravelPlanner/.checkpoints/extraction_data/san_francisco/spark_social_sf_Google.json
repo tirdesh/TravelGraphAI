@@ -1,0 +1,137 @@
+{
+  "city": "San Francisco",
+  "place": "SPARK Social SF",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:15:20.334771",
+  "relationships": [
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "LOCATED_IN",
+      "Node_2": "San Francisco",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mission Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"BART\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Eventbrite",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "SPARK Social SF",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Aquatic Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Bike",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bike\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Food Truck Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "California Academy of Sciences",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Museum of Modern Art (SFMOMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Presidio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Golden Gate Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Francisco Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "SPARK Social SF",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Ferry Building Marketplace",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

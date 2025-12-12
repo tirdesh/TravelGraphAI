@@ -1,0 +1,65 @@
+{
+  "city": "Nashville",
+  "place": "Frist Art Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:50:40.403741",
+  "relationships": [
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Classes for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Frist Art Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The Frist Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

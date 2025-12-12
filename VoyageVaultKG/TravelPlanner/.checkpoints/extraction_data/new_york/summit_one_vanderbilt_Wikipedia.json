@@ -1,0 +1,129 @@
+{
+  "city": "New York",
+  "place": "SUMMIT One Vanderbilt",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:22:50.148253",
+  "relationships": [
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Kohn Pedersen Fox",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Grand Central Terminal",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lefcourt Colonial Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "One Grand Central Place",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MetLife Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Grand Hyatt New York hotel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chrysler Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pershing Square Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bowery Savings Bank Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chanin Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Observation Deck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Railroad Terminal",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 15
+}

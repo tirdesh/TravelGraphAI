@@ -1,0 +1,89 @@
+{
+  "city": "Portland",
+  "place": "Pittock Mansion",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:12:39.885826",
+  "relationships": [
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1914",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Portland Parks & Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Manager\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Historic Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Pittock Mansion",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

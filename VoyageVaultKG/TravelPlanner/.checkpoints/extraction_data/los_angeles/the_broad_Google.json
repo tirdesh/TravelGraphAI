@@ -1,0 +1,73 @@
+{
+  "city": "Los Angeles",
+  "place": "The Broad",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:27:27.522712",
+  "relationships": [
+    {
+      "Node_1": "The Broad",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Broad",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2015",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Broad",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Gehry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Broad",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "LACMA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Broad",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "The Broad",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Metro\"}"
+    },
+    {
+      "Node_1": "The Broad",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Los Angeles County Museum of Art (LACMA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Broad",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

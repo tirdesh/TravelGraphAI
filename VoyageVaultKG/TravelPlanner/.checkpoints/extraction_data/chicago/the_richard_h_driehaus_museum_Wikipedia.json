@@ -1,0 +1,145 @@
+{
+  "city": "Chicago",
+  "place": "The Richard H. Driehaus Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:52:15.957326",
+  "relationships": [
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Edward J. Burling",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Stone, Wood, Brick",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Edward J. Burling & Whitehouse",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Architectural Firm\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Near North Side, Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Neighborhood",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Magnificent Mile, Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Guided Tours, Public Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Servants\u2019 Tour, McCormickville Walking Tour, Twilight Tour",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Richard H. Driehaus, The American College of Surgeons, Chicago Landmark Committee",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Louis Comfort Tiffany, George A. Schastey & Co.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Louis Comfort Tiffany Objects, Decorative Arts Collection",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Artwork",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "John B. Murphy Memorial Auditorium, Chicago Landmark Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation, Walking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Preservation of Classical Architecture and Design, Gilded Age Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Jazz Concerts, Samuel M. Nickerson Lecture Series",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"\"}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Driehaus Gallery of Stained Glass, Navy Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Richard H. Driehaus Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Navy Pier, Chicago Landmark Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

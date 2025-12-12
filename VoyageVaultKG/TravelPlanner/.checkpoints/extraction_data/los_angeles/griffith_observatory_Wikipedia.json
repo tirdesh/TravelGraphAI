@@ -1,0 +1,129 @@
+{
+  "city": "Los Angeles",
+  "place": "Griffith Observatory",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:38:22.095007",
+  "relationships": [
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1935",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mount Hollywood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Griffith Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Observing the Night Sky",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Viewing the Hollywood Sign",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Viewing Space and Science Displays",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Griffith Observatory Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Support\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Ed Krupp",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Director\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Clifton's Cafeteria",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles City Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles County Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles State Historic Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Memorial Sports Arena",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Griffith Observatory",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Memorial Coliseum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    }
+  ],
+  "relationship_count": 15
+}

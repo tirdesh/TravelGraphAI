@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "Fenway Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:38:33.585473",
+  "relationships": [
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1912",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"first game was played April 20, 1912\"}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Kenmore Square",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Green Line subway",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\", \"route\": [\"B\", \"C\", \"D\"]}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "MBTA commuter rail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"route\": [\"D branch\"]}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Boston Red Sox",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Home Field\"}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Boston Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Register of Historic Places",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Boston Irish heritage trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Trail",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Boston Ballpark History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Historical Document",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Stadium site on MLB.com",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Fenway Park info, including information on visiting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Fenway Park facts, photos, statistics and trivia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Fenway Park at Stadium Journey",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Fenway Park at Sportlistings directory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fenway Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Fenway Park at Sportlistings directory",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

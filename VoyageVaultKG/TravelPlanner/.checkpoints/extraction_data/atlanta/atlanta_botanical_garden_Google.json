@@ -1,0 +1,145 @@
+{
+  "city": "Atlanta",
+  "place": "Atlanta Botanical Garden",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:31:01.458369",
+  "relationships": [
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Piedmont Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts, Cocktail Parties, and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"various\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Atlanta Botanical Garden Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Nonprofit Organization\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Atlanta's Cultural Hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Gardening Workshops and Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"various\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Bird Watching Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"various\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Iconic Landmark of Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Piedmont Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Atlanta Botanical Garden",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Photography Workshops and Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"various\"}"
+    }
+  ],
+  "relationship_count": 17
+}

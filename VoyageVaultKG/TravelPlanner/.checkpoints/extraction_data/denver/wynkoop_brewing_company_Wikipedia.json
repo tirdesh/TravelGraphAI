@@ -1,0 +1,161 @@
+{
+  "city": "Denver",
+  "place": "Wynkoop Brewing Company",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:18:23.729094",
+  "relationships": [
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Downtown Development Authority",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Craft Beer Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Preference",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Bike",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Cycling\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Historic Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architectural_Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Central Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Metro Light Rail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Rail\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Craft Beer Culture and History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Preference",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Craft Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Denver International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Drive\"}"
+    },
+    {
+      "Node_1": "Wynkoop Brewing Company",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Denver's Craft Beer Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Preference",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

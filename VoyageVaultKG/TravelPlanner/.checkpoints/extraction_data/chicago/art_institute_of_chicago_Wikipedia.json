@@ -1,0 +1,161 @@
+{
+  "city": "Chicago",
+  "place": "Art Institute of Chicago",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:01:39.305352",
+  "relationships": [
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1879",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded in 1879\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnic in Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Park District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Largest art museum in the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Cultural Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping in Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining in Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Shedd Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Camping in Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Museum of Science and Industry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Botanic Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching in Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago Cultural Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking in Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer\"}"
+    },
+    {
+      "Node_1": "Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Shedd Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

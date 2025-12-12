@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "Northeastern University Dining Services",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:35:58.563641",
+  "relationships": [
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1898",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "MBTA Silver Line",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"direction\": \"South Station\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Northeastern University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Copley Place",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Concerts and Performances",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Huntington Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.2 miles\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Dance Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Common",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Tea Party Ships & Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Gardening Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Children's Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Northeastern University Dining Services",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Science Workshops for Kids",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 17
+}

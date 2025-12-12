@@ -1,0 +1,105 @@
+{
+  "city": "Miami",
+  "place": "Scope Miami Beach - Art Fair",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:09:52.634234",
+  "relationships": [
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Airport",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami Beach Convention and Visitors Bureau",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Art Deco District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "District",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art and Design",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "FieldOfInterest",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art and Design Community",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Community",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining at nearby restaurants",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Museum",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami Beach Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "ConventionCenter",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Scope Miami Beach - Art Fair",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

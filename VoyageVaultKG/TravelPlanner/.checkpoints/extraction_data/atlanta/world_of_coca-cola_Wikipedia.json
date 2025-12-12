@@ -1,0 +1,169 @@
+{
+  "city": "Atlanta",
+  "place": "World of Coca-Cola",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:34:13.279855",
+  "relationships": [
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Olympic Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Center for Civil & Human Rights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pemberton Place",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 2",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 3",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 4",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 5",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 6",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 7",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 8",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 9",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 10",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 11",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 12",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 13",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 14",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "World of Coca-Cola",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark 15",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 20
+}

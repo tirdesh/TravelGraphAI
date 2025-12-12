@@ -1,0 +1,145 @@
+{
+  "city": "Seattle",
+  "place": "Pike Place Market",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:58:19.611161",
+  "relationships": [
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1907",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Belltown",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Central Waterfront",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Elliott Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Union Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Virginia Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Second Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Western Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "First Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Virginia Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington State Route 99",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Pike Place Market Preservation and Development Authority (PDA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Tourist Destination",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"annual_visitors\": \"more than 20 million\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Meeting the Producer",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"mission_statement\": \"from text\"}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Livingston Baker apartments",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pike Place Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "University of Washington Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Library",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

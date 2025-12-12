@@ -1,0 +1,161 @@
+{
+  "city": "Seattle",
+  "place": "Connections Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:44:53.444279",
+  "relationships": [
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1985",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Work started in 1985, and the museum opened to the public in Fall of 1989\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Duwamish Central Office",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visiting the Duwamish Central Office",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Telecommunications History Group (Denver)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Washington Telephone Pioneers (Seattle)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Vintage telephone equipment and history of telecommunications",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Characteristic",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgetown neighborhood",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation (Seattle Metro)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus, Light Rail\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Making calls between switches",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Duwamish Central Office (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visiting the museum's collection of vintage equipment and history",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle's Rainier/Parkway exchange (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle's Lakeview exchange (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Adams exchange on Mercer Island (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Crosby, WA (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lester, Washington (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "USS California (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Connections Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Huntsville, AL (by foot)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

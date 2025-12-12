@@ -1,0 +1,73 @@
+{
+  "city": "Atlanta",
+  "place": "Unexpected Atlanta",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:32:58.246766",
+  "relationships": [
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Peachtree Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Atlanta MARTA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Atlanta Convention & Visitors Bureau",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art Deco Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architectural_Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Art Deco Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Architectural_Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Unexpected Atlanta",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

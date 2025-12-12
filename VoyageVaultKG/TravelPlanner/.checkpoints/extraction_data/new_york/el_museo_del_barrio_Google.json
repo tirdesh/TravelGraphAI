@@ -1,0 +1,121 @@
+{
+  "city": "New York",
+  "place": "El Museo del Barrio",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:22:24.758591",
+  "relationships": [
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nonprofit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"The El Museo of the Americas\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Latino culture in the Americas, from the pre-Columbian era to modern times",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"name\": \"5th Avenue\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "CLOSED_IN",
+      "Node_2": "Monday, Tuesday, Wednesday",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Day of the Week",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cultural Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Other Nearby Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cultural Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "El Museo del Barrio",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cultural Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 14
+}

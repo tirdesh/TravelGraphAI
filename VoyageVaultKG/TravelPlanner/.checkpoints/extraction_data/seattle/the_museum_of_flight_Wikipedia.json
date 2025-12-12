@@ -1,0 +1,81 @@
+{
+  "city": "Seattle",
+  "place": "The Museum of Flight",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:43:58.813148",
+  "relationships": [
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1965",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Highline Public Schools",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Facility Owner\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Summer Education Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Largest Private Air and Space Museum in the World",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Flight",
+      "Relation": "REQUIRES_ACCESSIBILITY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 9
+}

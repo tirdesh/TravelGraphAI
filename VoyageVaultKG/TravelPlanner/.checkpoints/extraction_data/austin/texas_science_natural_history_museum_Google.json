@@ -1,0 +1,161 @@
+{
+  "city": "Austin",
+  "place": "Texas Science & Natural History Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:22:59.111980",
+  "relationships": [
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The University of Texas at Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Science and Technology in Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Nature and Science Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Children's Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Nature Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Lady Bird Lake",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Nature and Science Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Children's Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Nature Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Austin Lady Bird Lake",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

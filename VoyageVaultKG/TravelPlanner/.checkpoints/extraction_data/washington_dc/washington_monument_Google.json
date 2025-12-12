@@ -1,0 +1,57 @@
+{
+  "city": "Washington DC",
+  "place": "Washington Monument",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:30:57.612150",
+  "relationships": [
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1884",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Robert Mills",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Gallery of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

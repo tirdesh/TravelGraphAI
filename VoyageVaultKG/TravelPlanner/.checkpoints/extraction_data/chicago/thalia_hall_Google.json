@@ -1,0 +1,73 @@
+{
+  "city": "Chicago",
+  "place": "Thalia Hall",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:58:34.581841",
+  "relationships": [
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1892",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Website: http://thaliahallchicago.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Thalia Hall",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historical Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

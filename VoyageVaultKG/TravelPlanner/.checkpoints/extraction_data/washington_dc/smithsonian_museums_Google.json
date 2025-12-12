@@ -1,0 +1,57 @@
+{
+  "city": "Washington DC",
+  "place": "Smithsonian Museums",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:37:34.748006",
+  "relationships": [
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall and Memorial Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\", \"station_name\": \"McPherson Square Station\"}"
+    },
+    {
+      "Node_1": "Smithsonian Museums",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Smithsonian Institution",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

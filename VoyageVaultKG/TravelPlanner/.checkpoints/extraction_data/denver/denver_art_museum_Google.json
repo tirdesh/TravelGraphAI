@@ -1,0 +1,153 @@
+{
+  "city": "Denver",
+  "place": "Denver Art Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:53:35.690450",
+  "relationships": [
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus, Metro\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Art Museum Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field of Study",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Drive, Shuttle\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Central Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Walk, Shuttle\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Art Education",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field of Study",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver Union Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Walk, Shuttle\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Talks and Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Denver Art Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Drive, Shuttle\"}"
+    }
+  ],
+  "relationship_count": 18
+}

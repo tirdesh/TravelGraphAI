@@ -1,0 +1,161 @@
+{
+  "city": "Atlanta",
+  "place": "Martin Luther King Jr. National Historic Site",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:36:59.133649",
+  "relationships": [
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1980",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"first established on October 10, 1980\"}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Ebenezer Baptist Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "I Have a Dream International World Peace Rose Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "International Civil Rights Walk of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Fire Station No. 6",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "King Center for Nonviolent Social Change",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Auburn Avenue Research Library on African American Culture and History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Jimmy Carter Presidential Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Black History Month events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"February\"}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Martin Luther King Jr. Day events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"January\"}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Annual events celebrating Martin Luther King Jr.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Auburn Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Sweet Auburn community",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Community",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Triangle Building at the intersection of Old Wheat Street and Auburn Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Our Lady of Lourdes Catholic Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "ReligiousBuilding",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Baptist Preparatory Institute site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "EducationalInstitution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Martin Luther King Jr. National Historic Site",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "King Center for Nonviolent Social Change",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

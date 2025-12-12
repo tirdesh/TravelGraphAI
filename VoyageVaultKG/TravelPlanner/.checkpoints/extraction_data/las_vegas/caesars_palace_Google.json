@@ -1,0 +1,145 @@
+{
+  "city": "Las Vegas",
+  "place": "Caesars Palace",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:46:15.199708",
+  "relationships": [
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Tropicana Field",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ at Las Vegas Boulevard",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Venetian Resort Hotel Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay Resort and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Cosmopolitan of Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Palms Casino Resort",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Four Seasons Hotel Las Vegas at Mandalay Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Caesars Palace",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Cosmopolitan of Las Vegas (Mandalay Bay)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

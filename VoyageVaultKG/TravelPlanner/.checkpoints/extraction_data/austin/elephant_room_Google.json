@@ -1,0 +1,145 @@
+{
+  "city": "Austin",
+  "place": "Elephant Room",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:24:33.870748",
+  "relationships": [
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "TYPE",
+      "Node_2": "Night Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "http://www.elephantroom.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_HOURS_MONDAY",
+      "Node_2": "5:00 PM - 2:00 AM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_HOURS_TUESDAY",
+      "Node_2": "5:00 PM - 2:00 AM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_HOURS_WEDNESDAY",
+      "Node_2": "5:00 PM - 2:00 AM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_HOURS_THURSDAY",
+      "Node_2": "",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_HOURS_FRIDAY",
+      "Node_2": "",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_HOURS_SATURDAY",
+      "Node_2": "",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_HOURS_SUNDAY",
+      "Node_2": "",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Time Period",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_REVIEW_COUNT",
+      "Node_2": "2470",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Count",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "HAS_AVERAGE_RATING",
+      "Node_2": "4.6/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Swift Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dance Parties",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Elephant Room",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Wine Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 17
+}

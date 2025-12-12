@@ -1,0 +1,145 @@
+{
+  "city": "Los Angeles",
+  "place": "Los Angeles State Historic Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:34:47.521486",
+  "relationships": [
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Los Angeles Department of Water and Power",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Water History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{\"historical_significance\": true}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "St. Francis Dam",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"4 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mono Lake",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ecosystem",
+      "Attributes": "{\"distance\": \"50 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "William Mulholland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Chief Engineer\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Los Angeles Aqueduct",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Infrastructure",
+      "Attributes": "{\"distance\": \"3.5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Water Infrastructure History",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Topic",
+      "Attributes": "{\"historical_significance\": true}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Owens Valley",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Geographical Feature",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "San Fernando Dam",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Infrastructure",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Monolith Quarry",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Geological Feature",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Olancha",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Geographical Feature",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Los Angeles State Historic Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mono Lake Committee Office",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"50 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

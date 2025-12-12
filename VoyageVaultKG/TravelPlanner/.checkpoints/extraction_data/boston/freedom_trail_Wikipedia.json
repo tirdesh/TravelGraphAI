@@ -1,0 +1,145 @@
+{
+  "city": "Boston",
+  "place": "Freedom Trail",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:37:37.345492",
+  "relationships": [
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Massachusetts State House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Park Street Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Granary Burying Ground",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "King's Chapel and King's Chapel Burying Ground",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Latin School Site/Statue of Benjamin Franklin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old Corner Bookstore",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old South Meeting House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old State House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Massacre Site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Faneuil Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paul Revere House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old North Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Copp's Hill Burying Ground",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "USS Constitution",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bunker Hill Monument",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Freedom Trail",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Boston's Freedom Trail Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

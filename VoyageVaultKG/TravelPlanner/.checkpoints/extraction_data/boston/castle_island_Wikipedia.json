@@ -1,0 +1,105 @@
+{
+  "city": "Boston",
+  "place": "Castle Island",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:36:56.270571",
+  "relationships": [
+    {
+      "Node_1": "Castle Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1634",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"In 1634, Boston sought defenses farther out in the harbor, on one of the numerous islands which protected the port. In July 1634, the town decided to build a fortification on Castle Island.\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Massachusetts Department of Conservation and Recreation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Pedestrian and vehicle causeways",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Fort Independence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"historical_context\": \"The present structure, built between 1833 and 1851, is the eighth generation of forts. Castle Island was originally some distance offshore, but land reclamation for expansion of port facilities has extended the mainland towards it, and it is now connected to the mainland by pedestrian and vehicle causeways.\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Pleasure Bay",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "M Street Beach and Carson Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Sullivan's Restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Swimming Access",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Castle Island",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Playground",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

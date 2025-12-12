@@ -1,0 +1,89 @@
+{
+  "city": "Washington DC",
+  "place": "US Capitol Grounds",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:14:21.377926",
+  "relationships": [
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Mall and Memorial Parks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Congress of the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Capitol Hill",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Green Line",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Picnic Areas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "US Capitol Grounds",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

@@ -1,0 +1,73 @@
+{
+  "city": "Nashville",
+  "place": "Adventure Science Center",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:49:14.406912",
+  "relationships": [
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1945",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Children's Museum of Nashville, opened in 1945\"}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old Saint Cloud Hill",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Adventure Science Center Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"non-profit\"}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{\"role\": \"science museum\"}"
+    },
+    {
+      "Node_1": "Adventure Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Hands-On Interactive Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

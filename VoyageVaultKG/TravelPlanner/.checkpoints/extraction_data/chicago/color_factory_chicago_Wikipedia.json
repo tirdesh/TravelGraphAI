@@ -1,0 +1,137 @@
+{
+  "city": "Chicago",
+  "place": "Color Factory Chicago",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:49:15.445945",
+  "relationships": [
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2017",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded by Jordan Ferney, Leah Rosenberg, and Erin Jang\"}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Museum of Ice Cream",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Museum of Pizza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Selfie Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Instagram Sharing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Jordan Ferney, Leah Rosenberg, Erin Jang",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Founders\"}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cooper Hewitt, Smithsonian Design Museum (New York City)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Maybelline (New York City)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Gymboree (New York City)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "SoHo neighborhood (New York City)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Houston (Texas, USA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Selfie Photography in Houston (Texas, USA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Instagram Sharing in Houston (Texas, USA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Interactive Art Exhibition and Selfie Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Color Factory Chicago",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Instagram Museums Trend",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attribute",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

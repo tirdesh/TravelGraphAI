@@ -1,0 +1,177 @@
+{
+  "city": "Austin",
+  "place": "South by Southwest",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:35:37.519957",
+  "relationships": [
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Zach Theatre",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Hyatt Regency Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rollins Theatre at The Long Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Alamo Drafthouse Lamar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Violet Crown Cinema",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "AFS Cinema (satellite venue)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cycling Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music Venues",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Theater Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Galleries",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Museums",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping Districts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historic Sites",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Natural Parks and Reserves",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "South by Southwest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Centers",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    }
+  ],
+  "relationship_count": 21
+}

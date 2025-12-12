@@ -1,0 +1,137 @@
+{
+  "city": "Portland",
+  "place": "Hoyt Arboretum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:08:08.301345",
+  "relationships": [
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "4000 SW Fairview Blvd, Portland, OR 97221, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Bird Watching",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus, Metro\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Portland Parks & Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland's Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Native and Global Trees",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Endangered Trees",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Picnic Areas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Educational Programs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Bird Watching Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Photography Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Bird Watching Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    },
+    {
+      "Node_1": "Hoyt Arboretum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Photography Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring, summer, fall\"}"
+    }
+  ],
+  "relationship_count": 16
+}

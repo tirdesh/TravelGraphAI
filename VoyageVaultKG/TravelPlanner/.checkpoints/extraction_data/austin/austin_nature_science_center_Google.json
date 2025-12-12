@@ -1,0 +1,129 @@
+{
+  "city": "Austin",
+  "place": "Austin Nature & Science Center",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:23:54.080858",
+  "relationships": [
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Educational Exhibits on Fossils and Dinosaur Tracks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Educational Programs for Children and Families",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Austin Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Zilker Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "The University of Texas at Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "The Texas State Capitol",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "The Congress Avenue Bridge",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "The Austin Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Austin Nature & Science Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "The Austin City Limits Music Festival Venue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    }
+  ],
+  "relationship_count": 15
+}

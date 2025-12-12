@@ -1,0 +1,169 @@
+{
+  "city": "Nashville",
+  "place": "Musicians Hall of Fame and Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:43:45.524400",
+  "relationships": [
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2006",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened to the public on June 6, 2006\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Musicians Hall of Fame and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Country Music Hall of Fame",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 20
+}

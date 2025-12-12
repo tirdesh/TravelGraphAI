@@ -1,0 +1,105 @@
+{
+  "city": "Nashville",
+  "place": "Belmont Mansion",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:52:11.809249",
+  "relationships": [
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1853",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Acklen Ave",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nashville Tourism and Convention Board",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic House Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"transport_mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Metro Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Cotton Heiress Residence",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{\"historical_significance\": \"from text\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Belmont Mansion",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

@@ -1,0 +1,65 @@
+{
+  "city": "Philadelphia",
+  "place": "Spruce Street Harbor Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:16:10.132255",
+  "relationships": [
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "TYPE",
+      "Node_2": "Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "HAS_FEATURE",
+      "Node_2": "Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "HAS_FEATURE",
+      "Node_2": "Urban Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Spruce Street Harbor Park",
+      "Relation": "HAS_FEATURE",
+      "Node_2": "Hammocks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

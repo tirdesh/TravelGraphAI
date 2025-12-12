@@ -1,0 +1,153 @@
+{
+  "city": "Denver",
+  "place": "Cohesion Brewing",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T09:17:52.997976",
+  "relationships": [
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Pairings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Pairings with Food",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tastings with Food",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Pairings with Food and Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Cohesion Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Pairings with Food and Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all seasons\"}"
+    }
+  ],
+  "relationship_count": 18
+}

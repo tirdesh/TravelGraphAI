@@ -1,0 +1,193 @@
+{
+  "city": "Chicago",
+  "place": "Willis Tower",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:00:52.673287",
+  "relationships": [
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Bruce Graham and Fazlur Rahman Khan of Skidmore, Owings & Merrill (SOM)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1973",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago's skyline and tourism",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Willis Tower Skydeck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "MANAGED_BY",
+      "Node_2": "United Airlines, Willis Towers Watson, ArentFox Schiff and Seyfarth Shaw",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Observation Deck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"type\": \"Tourist Destination\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Films and Television Shows Set in Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Observation Deck Visits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago's skyline and tourism",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Willis Tower Skydeck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "MANAGED_BY",
+      "Node_2": "United Airlines, Willis Towers Watson, ArentFox Schiff and Seyfarth Shaw",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Observation Deck Visits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago's skyline and tourism",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Willis Tower Skydeck",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "MANAGED_BY",
+      "Node_2": "United Airlines, Willis Towers Watson, ArentFox Schiff and Seyfarth Shaw",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Observation Deck Visits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Willis Tower",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Chicago's skyline and tourism",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 23
+}

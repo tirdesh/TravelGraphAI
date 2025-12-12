@@ -1,0 +1,113 @@
+{
+  "city": "Atlanta",
+  "place": "Ponce City Market",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:32:45.310137",
+  "relationships": [
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "TYPE",
+      "Node_2": "Shopping Mall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Atlanta MARTA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Public Transit\"}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Atlanta Development Authority (ADA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Urban Revitalization Project",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Stone, Wood, Brick",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "REOPENED_IN",
+      "Node_2": "2016",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Food and Drink",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ponce City Market",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Accessibility",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 13
+}

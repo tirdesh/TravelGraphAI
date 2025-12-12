@@ -1,0 +1,145 @@
+{
+  "city": "Atlanta",
+  "place": "Fernbank Museum | 3D Theater | Forest",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:29:30.097715",
+  "relationships": [
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Georgia Institute of Technology",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Georgia Tech Research Institute",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Natural Sciences Education",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Atlanta International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"drive\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Atlanta Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"drive\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Atlanta History Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"drive\"}"
+    },
+    {
+      "Node_1": "Fernbank Museum | 3D Theater | Forest",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Atlanta Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"drive\"}"
+    }
+  ],
+  "relationship_count": 17
+}

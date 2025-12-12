@@ -1,0 +1,161 @@
+{
+  "city": "Chicago",
+  "place": "Millennium Park",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:54:00.948640",
+  "relationships": [
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2004",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened in July 2004, four years behind schedule\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"northwestern corner of Grant Park\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lake Michigan",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "WaterBody",
+      "Attributes": "{\"distance\": \"northwestern corner of Grant Park\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Michigan Avenue",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"northwestern corner of Grant Park\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Randolph Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"northwestern corner of Grant Park\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Columbus Drive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"northwestern corner of Grant Park\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "East Monroe Drive",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"northwestern corner of Grant Park\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Music Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnics",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Department of Cultural Affairs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus, train\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "AccessibilityFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Civic Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Role",
+      "Attributes": "{\"description\": \"prominent civic center\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Public Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{\"description\": \"Features a variety of public art\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Outdoor Spaces and Venues",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{\"description\": \"outdoor spaces and venues\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Rooftop Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{\"description\": \"considered the world's largest rooftop garden\"}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Department of Cultural Affairs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

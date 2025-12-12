@@ -1,0 +1,145 @@
+{
+  "city": "Denver",
+  "place": "16th Street Mall",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:58:09.994440",
+  "relationships": [
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1970s",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Decade",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Frank Lloyd Wright",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "16th Street Mall",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Denver International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Department of Parks and Recreation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Denver's Main Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Central Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Central Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Performing Arts Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "16th Street Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Central Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

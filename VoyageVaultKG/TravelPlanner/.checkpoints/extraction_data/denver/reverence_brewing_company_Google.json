@@ -1,0 +1,89 @@
+{
+  "city": "Denver",
+  "place": "Reverence Brewing Company",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:46:08.527914",
+  "relationships": [
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "TYPE",
+      "Node_2": "Pub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.reverencebrewingcompany.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 4:00\u2009\u2013\u20098:00\u202fPM; Tuesday: 4:00\u2009\u2013\u20099:00\u202fPM; Wednesday: 4:00\u2009\u2013\u20099:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "HAS_RATING",
+      "Node_2": "5/5.0 with 276 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "1604 E 17th Ave, Denver, CO 80218, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Tourism and Convention Bureau",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Reverence Brewing Company",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Denver Beer Week",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Event",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

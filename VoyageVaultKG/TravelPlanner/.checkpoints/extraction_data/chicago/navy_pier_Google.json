@@ -1,0 +1,65 @@
+{
+  "city": "Chicago",
+  "place": "Navy Pier",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:00:10.499485",
+  "relationships": [
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Chicago River",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Fireworks Display",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cabrini Green Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Navy Pier",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Park District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

@@ -1,0 +1,145 @@
+{
+  "city": "New York",
+  "place": "SUMMIT One Vanderbilt",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:23:17.309281",
+  "relationships": [
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "TYPE",
+      "Node_2": "Tourist Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://summitov.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 8:00\u202fAM\u2009\u2013\u200912:00\u202fAM; Tuesday: 8:00\u202fAM\u2009\u2013\u200912:00\u202fAM; Wednesday: 8:00\u202fAM\u2009\u2013\u200912:00\u202fAM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.7/5.0 with 31167 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "LOCATED_AT",
+      "Node_2": "45 E 42nd St, New York, NY 10017, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://summitov.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_REVIEW_COUNT",
+      "Node_2": "31167 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Review Count",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_REVIEW_RATING",
+      "Node_2": "4.7/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Review Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "45 E 42nd St, New York, NY 10017, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://summitov.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_REVIEW_COUNT",
+      "Node_2": "31167 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Review Count",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_REVIEW_RATING",
+      "Node_2": "4.7/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Review Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://summitov.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_REVIEW_COUNT",
+      "Node_2": "31167 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Review Count",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SUMMIT One Vanderbilt",
+      "Relation": "HAS_REVIEW_RATING",
+      "Node_2": "4.7/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Review Rating",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

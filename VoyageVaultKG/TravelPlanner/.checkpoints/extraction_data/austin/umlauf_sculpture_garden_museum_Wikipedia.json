@@ -1,0 +1,153 @@
+{
+  "city": "Austin",
+  "place": "Umlauf Sculpture Garden + Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:26:02.633333",
+  "relationships": [
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1985",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"In 1985, Charles and Angeline Umlauf donated their home, studio, and 168 Umlauf sculptures to the City of Austin\"}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Contemporary Art Exhibitions",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Umlauf Prize",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Prize",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Emerging Artist Award",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Award",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Zilker Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Umlauf Sculpture Garden + Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "University of Texas at Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "University of Texas at Austin Art Department",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "University of Texas at Austin Art Museum",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin City Council",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Government_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Parks and Recreation Department",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Government_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin City Library",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Government_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Independent School District",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Government_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Community College",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Community Foundation",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Nonprofit_Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Area Arts Council",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Nonprofit_Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Chamber of Commerce",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Business_Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "UMLAUF Prize Expanded",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Austin Convention and Visitors Bureau",
+      "Node_1_Type": "Organization",
+      "Node_2_Type": "Business_Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 18
+}

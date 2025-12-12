@@ -1,0 +1,73 @@
+{
+  "city": "Chicago",
+  "place": "Millennium Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:54:16.021617",
+  "relationships": [
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "TYPE",
+      "Node_2": "Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Category",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "HAS_WEB_PAGE",
+      "Node_2": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 6:00\u202fAM\u2009\u2013\u200911:00\u202fPM, Tuesday: 6:00\u202fAM\u2009\u2013\u200911:00\u202fPM, Wednesday: 6:00\u202fAM\u2009\u2013\u200911:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "HAS_RATING",
+      "Node_2": "4.8/5.0 with 90536 reviews",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Text",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "HAS_ADDRESS",
+      "Node_2": "Chicago, IL 60602, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Millennium Park",
+      "Relation": "HAS_NAME",
+      "Node_2": "Millennium Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 8
+}

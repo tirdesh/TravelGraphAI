@@ -1,0 +1,169 @@
+{
+  "city": "Portland",
+  "place": "Powell's City of Books",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:14:22.980494",
+  "relationships": [
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1970",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Book Sales",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Book Club Meetings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland International Airport (PDX)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Crown Publishers Inc.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Bookstore Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Book Talks and Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Public Library",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Book Fairs and Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Book Sales and Exchanges",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Book Club Meetings and Study Groups",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Book Sales and Exchanges",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland Japanese Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Powell's City of Books",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Book Club Meetings and Study Groups",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    }
+  ],
+  "relationship_count": 20
+}

@@ -1,0 +1,137 @@
+{
+  "city": "Los Angeles",
+  "place": "Mothers Beach",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:29:03.207890",
+  "relationships": [
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Los Angeles",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Del Rey",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Surfing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Village Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Yacht Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Marina Del Rey Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"air\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Los Angeles County Department of Beaches and Harbors",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Surfing and Beach Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Marina Del Rey Community",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Community",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Yacht Club",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Del Rey Marina",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Del Rey Harbor",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Del Rey Pier",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Del Rey Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Mothers Beach",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Marina Del Rey Marina",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

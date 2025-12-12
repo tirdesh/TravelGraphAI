@@ -1,0 +1,113 @@
+{
+  "city": "Las Vegas",
+  "place": "Red Rock Canyon",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:02:48.918844",
+  "relationships": [
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Spring Mountain Ranch State Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Blue Diamond",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Town",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bonnie Springs Ranch",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Ranch",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Cottonwood Valley",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Valley",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Trout Canyon",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Canyon",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "La Madre Mountains Wilderness",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Wilderness",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Old Spanish Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Trail",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Hiking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Rock Climbing",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Biking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Red Rock Canyon",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Bureau of Land Management",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 13
+}

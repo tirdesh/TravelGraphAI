@@ -1,0 +1,49 @@
+{
+  "city": "Austin",
+  "place": "State Capitol",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:32:44.697679",
+  "relationships": [
+    {
+      "Node_1": "State Capitol",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "State Capitol",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1888",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "State Capitol",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "State Capitol",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "State Capitol",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Granite & Marble",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 5
+}

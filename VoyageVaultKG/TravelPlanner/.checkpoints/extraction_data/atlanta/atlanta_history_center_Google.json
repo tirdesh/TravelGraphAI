@@ -1,0 +1,65 @@
+{
+  "city": "Atlanta",
+  "place": "Atlanta History Center",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:28:27.377050",
+  "relationships": [
+    {
+      "Node_1": "Atlanta History Center",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta History Center",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Atlanta History Center",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Atlanta History Center",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Atlanta History Center Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta History Center",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Antebellum South Exhibits",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Atlanta History Center",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Paces Ferry Road Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Subway\", \"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Atlanta History Center",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Guided Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

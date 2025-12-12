@@ -1,0 +1,49 @@
+{
+  "city": "Denver",
+  "place": "Museum of Outdoor Arts",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:46:49.833566",
+  "relationships": [
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Greenwood Village Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Denver Botanic Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Outdoor Arts",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Denver Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 5
+}

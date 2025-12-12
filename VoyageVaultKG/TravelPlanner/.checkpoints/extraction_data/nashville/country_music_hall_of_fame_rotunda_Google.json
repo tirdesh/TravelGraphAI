@@ -1,0 +1,113 @@
+{
+  "city": "Nashville",
+  "place": "Country music hall of fame rotunda",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:46:01.880903",
+  "relationships": [
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "LOCATED_AT",
+      "Node_2": "401 Demonbreun St, Nashville, TN 37203, USA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Address",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RATED_BY",
+      "Node_2": "TripAdvisor",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"rating\": \"4.8/5.0\", \"review_count\": \"68\"}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "TYPE_OF",
+      "Node_2": "Tourist Attraction",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "HAS_WEBSITE",
+      "Node_2": "https://www.countrymusichalloffame.org/hall-of-fame/rotunda",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Website",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "HAS_HOURS",
+      "Node_2": "Monday: 9:00\u202fAM\u2009\u2013\u20095:00\u202fPM; Tuesday: 9:00\u202fAM\u2009\u2013\u20095:00\u202fPM; Wednesday: 9:00\u202fAM\u2009\u2013\u20095:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Country Music Hall of Fame and Museum Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Country Music Hall of Fame and Museum Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Preserving Country Music History and Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural Importance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Country music hall of fame rotunda",
+      "Relation": "HAS_FEATURE",
+      "Node_2": "Rotunda",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 13
+}

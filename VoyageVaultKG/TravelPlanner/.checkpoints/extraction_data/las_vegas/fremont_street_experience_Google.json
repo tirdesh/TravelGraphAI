@@ -1,0 +1,161 @@
+{
+  "city": "Las Vegas",
+  "place": "Fremont Street Experience",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:57:15.976821",
+  "relationships": [
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Casino Games",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay Resort and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Buses, Shuttles, and Taxis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention and Visitors Authority (LVVCA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Cosmopolitan of Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Entertainment Venues Nearby",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Buses, Shuttles, and Taxis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention and Visitors Authority (LVVCA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Nightlife Venues Nearby",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Buses, Shuttles, and Taxis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention and Visitors Authority (LVVCA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food and Beverage Options Nearby",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Buses, Shuttles, and Taxis",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Fremont Street Experience",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention and Visitors Authority (LVVCA)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

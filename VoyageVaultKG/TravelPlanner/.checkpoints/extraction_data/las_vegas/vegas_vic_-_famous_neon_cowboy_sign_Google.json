@@ -1,0 +1,161 @@
+{
+  "city": "Las Vegas",
+  "place": "Vegas Vic - Famous Neon Cowboy Sign",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:57:50.955181",
+  "relationships": [
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Tropicana Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MGM Grand Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Rio All Suite Hotel & Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Excalibur Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wynn Las Vegas Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luxor Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.1 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Venetian Las Vegas Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.2 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Mandalay Bay Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.3 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bellagio Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.4 miles\"}"
+    },
+    {
+      "Node_1": "Vegas Vic - Famous Neon Cowboy Sign",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Paris Las Vegas Hotel and Casino",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.5 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

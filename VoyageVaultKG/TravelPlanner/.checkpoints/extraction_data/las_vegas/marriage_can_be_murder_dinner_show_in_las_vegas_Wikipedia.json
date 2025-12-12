@@ -1,0 +1,161 @@
+{
+  "city": "Las Vegas",
+  "place": "Marriage Can Be Murder Dinner Show in Las Vegas",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:48:49.079673",
+  "relationships": [
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Car",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Dinner Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Las Vegas Strip",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Modernist",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "CONSTRUCTED_USING",
+      "Node_2": "Stone, Wood, Brick",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Material",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Dinner Shows",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Marriage Can Be Murder Dinner Show in Las Vegas",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 19
+}

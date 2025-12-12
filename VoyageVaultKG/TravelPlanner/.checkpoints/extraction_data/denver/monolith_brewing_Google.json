@@ -1,0 +1,105 @@
+{
+  "city": "Denver",
+  "place": "Monolith Brewing",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:52:01.589097",
+  "relationships": [
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "REVIEW_COUNT",
+      "Node_2": "203",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Count",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "RATING",
+      "Node_2": "4.9/5.0",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Rating",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "TYPE_OF_PLACE",
+      "Node_2": "Wine Bar",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Type",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "WEBSITE_URL",
+      "Node_2": "https://www.monolithbrewing.com/",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "URL",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "HOURS_OF_OPERATION_MONDAY",
+      "Node_2": "12:00\u2009\u2013\u20099:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "HOURS_OF_OPERATION_TUESDAY",
+      "Node_2": "12:00\u2009\u2013\u200910:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "HOURS_OF_OPERATION_WEDNESDAY",
+      "Node_2": "12:00\u2009\u2013\u200910:00\u202fPM",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Hours",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Monolith Brewing",
+      "Relation": "NEAREST_TRANSPORTATION",
+      "Node_2": "Subway Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Station",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 12
+}

@@ -1,0 +1,161 @@
+{
+  "city": "Philadelphia",
+  "place": "Elfreth's Alley Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:14:41.010496",
+  "relationships": [
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Philadelphia",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Wheelchair Accessible",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "FacilityFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nonprofit Organization",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"Historic Philadelphia Foundation\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historical Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "LandmarkType",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Georgian Architecture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "ArchitectureStyle",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Other Nearby Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Accessible Parking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "FacilityFeature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Local Government",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"name\": \"City of Philadelphia\"}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Historic District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "LandmarkType",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Federal Style",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "ArchitectureStyle",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Elfreth's Alley Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Other Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

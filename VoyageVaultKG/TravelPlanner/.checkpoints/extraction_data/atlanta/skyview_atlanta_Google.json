@@ -1,0 +1,57 @@
+{
+  "city": "Atlanta",
+  "place": "SkyView Atlanta",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:33:08.361114",
+  "relationships": [
+    {
+      "Node_1": "SkyView Atlanta",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SkyView Atlanta",
+      "Relation": "TYPE",
+      "Node_2": "Ferris Wheel",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SkyView Atlanta",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "SkyView Atlanta",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "SkyView Atlanta",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "SkyView Atlanta",
+      "Relation": "MANAGED_BY",
+      "Node_2": "SkyView Atlanta Management Co.",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}

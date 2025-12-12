@@ -1,0 +1,153 @@
+{
+  "city": "Nashville",
+  "place": "The Local Nashville",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:46:31.148409",
+  "relationships": [
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dinner and a Show",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Symphony Hall",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dance Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Farmers Market",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Aquarium",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.7 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Ballet",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.8 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Opera House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.9 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Craft Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nashville Aquarium at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"1.0 miles\"}"
+    },
+    {
+      "Node_1": "The Local Nashville",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    }
+  ],
+  "relationship_count": 18
+}

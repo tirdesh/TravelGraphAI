@@ -1,0 +1,153 @@
+{
+  "city": "Chicago",
+  "place": "The Art Institute of Chicago",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T03:50:51.623624",
+  "relationships": [
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1879",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"founded in 1879\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Grant Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnic",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Chicago Park District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Art Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Institution",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Cermak-Chinatown Metra Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Academy of Design",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"former member\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Academy of Fine Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"successor\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "School of the Art Institute of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"part of\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Classes",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Institute of Chicago Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Ryerson and Burnham Libraries",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Library",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Chicago Academy of Fine Arts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"successor\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "University of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"director\"}"
+    },
+    {
+      "Node_1": "The Art Institute of Chicago",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Metropolitan Museum of Art in New York City",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"comparison\"}"
+    }
+  ],
+  "relationship_count": 18
+}

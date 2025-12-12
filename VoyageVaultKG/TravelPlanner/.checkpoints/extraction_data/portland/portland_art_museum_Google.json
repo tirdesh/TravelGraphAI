@@ -1,0 +1,65 @@
+{
+  "city": "Portland",
+  "place": "Portland Art Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:13:18.872726",
+  "relationships": [
+    {
+      "Node_1": "Portland Art Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Art Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Portland Art Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Portland State University",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Educational_Institution",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Portland Art Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnic in Forest Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    },
+    {
+      "Node_1": "Portland Art Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Film Screenings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Portland Art Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Portland International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Airport",
+      "Attributes": "{\"distance\": \"15 miles\"}"
+    },
+    {
+      "Node_1": "Portland Art Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "City of Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Government_Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

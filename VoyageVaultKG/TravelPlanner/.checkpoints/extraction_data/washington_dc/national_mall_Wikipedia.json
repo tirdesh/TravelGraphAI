@@ -1,0 +1,145 @@
+{
+  "city": "Washington DC",
+  "place": "National Mall",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:27:48.225458",
+  "relationships": [
+    {
+      "Node_1": "National Mall",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Pierre L'Enfant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "National Mall",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Smithsonian Institution Building",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

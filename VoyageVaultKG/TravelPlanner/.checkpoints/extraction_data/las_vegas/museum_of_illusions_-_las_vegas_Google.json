@@ -1,0 +1,201 @@
+{
+  "city": "Las Vegas",
+  "place": "Museum of Illusions - Las Vegas",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:44:43.381727",
+  "relationships": [
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Las Vegas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Owner Corporation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Illusion Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Dining",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Las Vegas Convention Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Shopping",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cafes and Restaurants",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Galleries and Museums",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Entertainment Venues",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Nightlife",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Casinos and Gambling",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food and Drink",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions - Las Vegas",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The LINQ Hotel and Experience",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    }
+  ],
+  "relationship_count": 24
+}

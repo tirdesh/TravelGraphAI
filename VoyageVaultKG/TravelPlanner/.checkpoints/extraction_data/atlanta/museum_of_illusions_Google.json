@@ -1,0 +1,161 @@
+{
+  "city": "Atlanta",
+  "place": "Museum of Illusions",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:30:02.091681",
+  "relationships": [
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Atlanta Convention & Visitors Bureau",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro Atlanta MARTA",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"station_name\": \"West End Station\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Art Exhibitions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta History Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Symphony Orchestra House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta History Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Symphony Orchestra House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "High Museum of Art",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta History Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Botanical Garden",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Museum of Illusions",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Atlanta Symphony Orchestra House",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    }
+  ],
+  "relationship_count": 19
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Seattle",
+  "place": "Barboza",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:52:24.467617",
+  "relationships": [
+    {
+      "Node_1": "Barboza",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2009",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"moved to the United States\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "UFC Arena",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "UFC Experience Tour",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "UFC on FX",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"role\": \"Fighter\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "UFC Fighter",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Occupation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Seattle Center Events",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Seattle Center Transportation",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"free shuttle\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Seattle Center Events",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"role\": \"Attendee\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Muay Thai Fighter and Kickboxer",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Occupation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Seattle Center Events",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Seattle Center Events",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all year\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Seattle Center Transportation",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"free shuttle\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Seattle Center Events",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Event",
+      "Attributes": "{\"role\": \"Attendee\"}"
+    },
+    {
+      "Node_1": "Barboza",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Professional Mixed Martial Artist",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Occupation",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

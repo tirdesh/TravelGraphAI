@@ -1,0 +1,145 @@
+{
+  "city": "Chicago",
+  "place": "House of Blues Chicago",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:57:52.469018",
+  "relationships": [
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music Concerts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wrigley Field",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Art Institute of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "MANAGED_BY",
+      "Node_2": "T Bone Burnett",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Owner\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Magnificent Mile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Chicago History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Art Institute of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Chicago History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Magnificent Mile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wrigley Field",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Art Institute of Chicago",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Magnificent Mile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Chicago History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Wrigley Field",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Magnificent Mile",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.4 miles\"}"
+    },
+    {
+      "Node_1": "House of Blues Chicago",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Chicago History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.6 miles\"}"
+    }
+  ],
+  "relationship_count": 17
+}

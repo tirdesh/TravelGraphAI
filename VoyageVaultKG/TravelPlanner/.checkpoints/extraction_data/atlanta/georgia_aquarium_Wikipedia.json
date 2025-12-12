@@ -1,0 +1,137 @@
+{
+  "city": "Atlanta",
+  "place": "Georgia Aquarium",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T06:34:51.788614",
+  "relationships": [
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "2005",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"opened in 2005\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Olympic Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Bernard Marcus and Billi Marcus Foundation",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"Founders\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Coca-Cola Company Headquarters",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Smithsonian Affiliations program and Association of Zoos and Aquariums",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Aquarium Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"year-round\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"transport_mode\": \"Metro Atlanta MARTA\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Whale Shark Exhibit",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Atlanta's Cultural Hub",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Place",
+      "Attributes": "{\"role\": \"Tourist Attraction\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Whale Sharks and Belugas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Specimen",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The Home Depot Headquarters",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Olympic Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coca-Cola Plaza",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Peachtree Center",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Georgia Aquarium",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Olympic Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

@@ -1,0 +1,137 @@
+{
+  "city": "Austin",
+  "place": "Texas Science & Natural History Museum",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T07:22:27.449858",
+  "relationships": [
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1936",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "John F. Staub, Paul Cret",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "The University of Texas at Austin Campus",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Science Exhibits, Nature Walks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The University of Texas at Austin",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Educational Programs, Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation, Walking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Austin Convention Center, Austin Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Natural History, Paleontology, Geology",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Field of Study",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Austin, Texas",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "REOPENED_IN",
+      "Node_2": "September 23, 2023",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "CLOSED_IN",
+      "Node_2": "2022",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Texas Science & Natural History Museum",
+      "Relation": "REBRANDING_TO",
+      "Node_2": "Texas Science & Natural History Museum",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Name Change",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Linda Hicke",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Texas Science & Natural History Museum",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"role\": \"Dean\"}"
+    },
+    {
+      "Node_1": "Linda Hicke",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The University of Texas at Austin",
+      "Node_1_Type": "Person",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

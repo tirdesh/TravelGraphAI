@@ -1,0 +1,129 @@
+{
+  "city": "Miami",
+  "place": "Maurice A. Ferr\u00e9 Park",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:11:18.347373",
+  "relationships": [
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1893",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Biscayne Boulevard",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beach Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnics",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami Parks and Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Iconic Miami Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Miami Beach",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Sunset Cruises",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"fall\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnics with Friends and Family",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"all\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"bus\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Miami's Waterfront Gem",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Significance",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Art Deco Historic District",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Maurice A. Ferr\u00e9 Park",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Kayaking",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"spring\"}"
+    }
+  ],
+  "relationship_count": 15
+}

@@ -1,0 +1,65 @@
+{
+  "city": "Miami",
+  "place": "Jungle Island",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T05:14:11.558210",
+  "relationships": [
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Parrot Jungle Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Miami International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"30 miles\"}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Miami-Dade County Park & Recreation Department",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Animal, Bird & Plant Species",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Feature",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Jungle Island",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Petting Zoo",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 7
+}

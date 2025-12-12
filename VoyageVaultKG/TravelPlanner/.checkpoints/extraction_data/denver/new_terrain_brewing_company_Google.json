@@ -1,0 +1,153 @@
+{
+  "city": "Denver",
+  "place": "New Terrain Brewing Company",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T06:45:26.958326",
+  "relationships": [
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Denver",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Live Music",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Bike Trails",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Food Trucks",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Business",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Food Truck Dinners",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Adjacent Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Outdoor Activities",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Cultural Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tastings",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Craft Beer Festivals",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Pairing Dinners",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer and Food Pairing Events",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer Tasting Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer and Music Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer and Food Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer and Art Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer and Dance Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    },
+    {
+      "Node_1": "New Terrain Brewing Company",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Beer and Comedy Nights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"any\"}"
+    }
+  ],
+  "relationship_count": 18
+}

@@ -1,0 +1,153 @@
+{
+  "city": "Boston",
+  "place": "Old State House",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T04:34:49.751796",
+  "relationships": [
+    {
+      "Node_1": "Old State House",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1713",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Boston Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"landmark_status\": \"designated as a Boston Landmark in 1994\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "National Historic Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"landmark_status\": \"designated as a National Historic Landmark in 1960\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Washington Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "State Street",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Street",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Freedom Trail",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Trail",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Bostonian Society",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"operated by\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Revolutionary Spaces",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"role\": \"merged with in 2020\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Trinity Anglican Church",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Building",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Landmarks Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Freedom Trail Foundation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston Historical Society",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Boston National Historical Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Park",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "City of Boston, Boston Landmarks Commission",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "National Register of Historic Places listings in northern Boston, Massachusetts",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of National Historic Landmarks in Boston",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Old State House",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "List of members of the colonial Massachusetts House of Representatives",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "List",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 18
+}

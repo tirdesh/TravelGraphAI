@@ -1,0 +1,145 @@
+{
+  "city": "New York",
+  "place": "The Museum of Modern Art",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T03:21:31.234854",
+  "relationships": [
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "LOCATED_IN",
+      "Node_2": "New York",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1913",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking in Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Subway (B, D, F, M lines)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Grand Central Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "MANAGED_BY",
+      "Node_2": "The New York City Department of Cultural Affairs",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Modern art movement",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Concept",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Van Gogh and Warhol works",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Artwork",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Cafes and restaurant",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "MoMA PS1",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "59th Street \u2013 Columbus Avenue station (B, D, F, M lines)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "57th Street station (B, D, F, M lines)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "57th Street \u2013 Lexington Avenue station (B, D, F, M lines)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "57th Street \u2013 Eighth Avenue station (B, D, F, M lines)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "The Museum of Modern Art",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "57th Street \u2013 Madison Avenue station (B, D, F, M lines)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

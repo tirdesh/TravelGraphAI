@@ -1,0 +1,137 @@
+{
+  "city": "Washington DC",
+  "place": "Washington Monument",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:30:47.279424",
+  "relationships": [
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Washington DC",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1848",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Construction began in 1848\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Robert Mills",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Reflecting Pool, Lincoln Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "ARCHITECTURAL_STYLE",
+      "Node_2": "Egyptian-style stone obelisk",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Style",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Lincoln Memorial",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Picnicking, Photography",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Metro, Smithsonian Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"subway\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "MANAGED_BY",
+      "Node_2": "National Park Service (NPS)",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "George Washington, Founding Fathers of the United States",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Honored\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "REOPENED_IN",
+      "Node_2": "2014",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Closed for repairs in 2011 and reopened in 2014\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "CLOSED_IN",
+      "Node_2": "2016",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"Closed from 2016 to 2019\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Observing the monument's interior and exterior features",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Attending the monument's dedication ceremony on February 21, 1885",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"historical_event\": true}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Taking a boat tour of the Potomac River from nearby points",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Washington Monument",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Visiting the nearby Washington National Cathedral and Smithsonian Institution museums",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 16
+}

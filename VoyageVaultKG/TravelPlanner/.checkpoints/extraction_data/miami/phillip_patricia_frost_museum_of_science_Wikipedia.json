@@ -1,0 +1,145 @@
+{
+  "city": "Miami",
+  "place": "Phillip & Patricia Frost Museum of Science",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T05:11:50.100061",
+  "relationships": [
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Miami",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "DESIGNED_BY",
+      "Node_2": "Grimshaw Architects and Rodriguez & Quiroga Architects Chartered",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Vizcaya Museum and Gardens",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Sun Spot",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The River of Grass",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Everglades",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Keys",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Panhandle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Gulf Coast",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Atlantic Coast",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Coastal Islands",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Keys National Marine Sanctuary",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Keys National Marine Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Keys National Marine Sanctuary and the Florida Keys National Marine Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Keys National Marine Sanctuary and the Florida Keys National Marine Park combined",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Phillip & Patricia Frost Museum of Science",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "The Florida Keys National Marine Sanctuary and the Florida Keys National Marine Park combined with other nearby attractions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Exhibit",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

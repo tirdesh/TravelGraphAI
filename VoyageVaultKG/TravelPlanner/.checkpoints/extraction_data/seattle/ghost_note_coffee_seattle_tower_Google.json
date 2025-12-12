@@ -1,0 +1,89 @@
+{
+  "city": "Seattle",
+  "place": "Ghost Note Coffee (Seattle Tower)",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T04:51:14.878946",
+  "relationships": [
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Seattle",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "ACCESSIBLE_BY",
+      "Node_2": "Public Transportation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transportation Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Coffee Tasting",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Coffee Culture",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Cultural_Place",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Ghost Note Coffee Company",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Frank Lloyd Wright",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Architect\"}"
+    },
+    {
+      "Node_1": "Ghost Note Coffee (Seattle Tower)",
+      "Relation": "RECOMMENDED_BY",
+      "Node_2": "Travel Guides",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 10
+}

@@ -1,0 +1,145 @@
+{
+  "city": "Nashville",
+  "place": "Travellers Rest Historic House and Museum",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:53:10.677396",
+  "relationships": [
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Nashville",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "ESTABLISHED_IN",
+      "Node_2": "1799",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Year",
+      "Attributes": "{\"historical_context\": \"from text\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Civil War History Site",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Antique Furniture Exhibition",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Nashville Convention & Visitors Corporation",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "ASSOCIATED_WITH",
+      "Node_2": "Andrew Jackson",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Person",
+      "Attributes": "{\"role\": \"Historical Figure\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Pre-1840 Antiques",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Item",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville International Airport",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"5 miles\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Downtown Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Nashville Zoo at Central Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Dinner with a View",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"winter\"}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Historical Artifacts Workshop",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Historical Costumes Rental",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Historical Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Historical Furniture Restoration Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Travellers Rest Historic House and Museum",
+      "Relation": "OFFERS_ACTIVITY",
+      "Node_2": "Historical Artifacts Restoration Workshops",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 17
+}

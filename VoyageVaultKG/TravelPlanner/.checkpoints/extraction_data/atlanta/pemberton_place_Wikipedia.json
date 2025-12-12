@@ -1,0 +1,137 @@
+{
+  "city": "Atlanta",
+  "place": "Pemberton Place",
+  "source_type": "Wikipedia",
+  "extracted_at": "2025-12-02T09:16:55.463650",
+  "relationships": [
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Atlanta",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Olympic Park",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Luckie Marietta district",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "District",
+      "Attributes": "{\"distance\": \"0.3 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Coca-Cola Company",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "FAMOUS_FOR",
+      "Node_2": "Georgia Aquarium, World of Coca-Cola, Center for Civil and Human Rights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia Aquarium, World of Coca-Cola, Center for Civil and Human Rights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Olympic Park, Luckie Marietta district",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark or District",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmarks and Attractions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark or Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Centennial Olympic Park, Luckie Marietta district, Nearby Landmarks and Attractions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark or Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coca-Cola Olympic City",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "World of Coca-Cola, Center for Civil and Human Rights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Georgia Aquarium, Center for Civil and Human Rights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coca-Cola Olympic City, World of Coca-Cola, Center for Civil and Human Rights",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark or Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coca-Cola Olympic City, World of Coca-Cola, Center for Civil and Human Rights, Nearby Landmarks and Attractions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark or Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coca-Cola Olympic City, World of Coca-Cola, Center for Civil and Human Rights, Nearby Landmarks and Attractions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark or Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Pemberton Place",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Coca-Cola Olympic City, World of Coca-Cola, Center for Civil and Human Rights, Nearby Landmarks and Attractions",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark or Attraction",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    }
+  ],
+  "relationship_count": 16
+}

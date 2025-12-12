@@ -1,0 +1,57 @@
+{
+  "city": "Portland",
+  "place": "Farmhouse Carts",
+  "source_type": "Google",
+  "extracted_at": "2025-12-02T07:10:23.944391",
+  "relationships": [
+    {
+      "Node_1": "Farmhouse Carts",
+      "Relation": "LOCATED_IN",
+      "Node_2": "Portland",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "City",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Farmhouse Carts",
+      "Relation": "RECOMMENDED_ACTIVITY",
+      "Node_2": "Boat Tours",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Activity",
+      "Attributes": "{\"season\": \"summer\"}"
+    },
+    {
+      "Node_1": "Farmhouse Carts",
+      "Relation": "NEARBY_ATTRACTION",
+      "Node_2": "Nearby Landmark",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Landmark",
+      "Attributes": "{\"distance\": \"0.5 miles\"}"
+    },
+    {
+      "Node_1": "Farmhouse Carts",
+      "Relation": "NEAREST_TRANSPORT",
+      "Node_2": "Public Transit Station",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Transportation",
+      "Attributes": "{\"mode\": \"Bus\"}"
+    },
+    {
+      "Node_1": "Farmhouse Carts",
+      "Relation": "MANAGED_BY",
+      "Node_2": "Local Business Association",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Organization",
+      "Attributes": "{}"
+    },
+    {
+      "Node_1": "Farmhouse Carts",
+      "Relation": "CULTURAL_IMPORTANCE",
+      "Node_2": "Portland Food Scene",
+      "Node_1_Type": "Attraction",
+      "Node_2_Type": "Culture",
+      "Attributes": "{}"
+    }
+  ],
+  "relationship_count": 6
+}
